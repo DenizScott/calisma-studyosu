@@ -340,8 +340,9 @@ button { cursor: pointer; }
   border-bottom-color: var(--primary);
 }
 
-/* Mobil Alt Gezinme Çubuğu (7 sekme, taşmasız) */
+/* Mobil Alt Gezinme Çubuğu (7 sekme, yalnızca mobilde görünür) */
 .mobile-nav {
+  display: none;
   position: fixed;
   left: 0;
   right: 0;
