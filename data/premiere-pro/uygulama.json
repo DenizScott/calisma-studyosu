@@ -1,9 +1,9 @@
 {
   "id": "premiere-pro_uygulama",
-  "courseId": "premiere-pro",
-  "periodId": "uygulama",
-  "periodLabel": "Uygulamalar",
-  "code": "Premiere Pro",
+  "courseId": "iki-boyutlu-tasarim",
+  "periodId": "premiere-pro",
+  "periodLabel": "Premiere Pro",
+  "code": "GİT 305",
   "title": "Adobe Premiere Pro",
   "subtitle": "İki kısa planı baştan sona kurgula. İlk turda adımları uygula, ikinci turda aynı işi ipucuna bakmadan tekrarla. Alıştırmalar Adobe Premiere Pro masaüstü uygulaması içindir.",
   "project": {
@@ -45,5 +45,6 @@
     "data/premiere-pro/video-gecisleri.json",
     "data/premiere-pro/text-efekt-gecis.json",
     "data/premiere-pro/video-export.json"
-  ]
+  ],
+  "tutorialFile": "data/iki-boyutlu-tasarim/video.json"
 }

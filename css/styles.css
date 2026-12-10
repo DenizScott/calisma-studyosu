@@ -887,6 +887,11 @@ th { background: var(--surface-2); font-weight: 700; }
 }
 .practice-project { grid-column: 1 / -1; }
 .practice-project p, .practice-recall details p { margin-top: 8px; }
+.practice-tutorial summary { cursor: pointer; min-height: 44px; padding: 10px 0; font: 700 16px var(--font-mono); }
+.practice-tutorial > p { margin: 8px 0; }
+.practice-tutorial .video-frame-wrap { max-width: 960px; }
+.practice-video-chapters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.practice-video-chapters .btn { text-align: start; }
 .practice-layout {
   display: grid;
   grid-template-columns: minmax(210px, 285px) minmax(0, 1fr);

@@ -5,7 +5,7 @@
  *   3) #<courseId>/<periodId> -> Dönem Çalışma Stüdyosu veya konu bazlı uygulamalı eğitim
  */
 
-import { loadManifest, loadPeriodBundle } from './dataLoader.js';
+import { loadManifest, loadPeriodBundle } from './dataLoader.js?v=2.5';
 import {
   getTheme,
   setTheme,
@@ -14,7 +14,7 @@ import {
   resetCourseState
 } from './storage.js';
 import { renderCoursesHome, renderPeriodPicker } from './ui/home.js?v=2.4';
-import { renderPractice } from './ui/practice.js';
+import { renderPractice } from './ui/practice.js?v=2.5';
 import { esc } from './utils.js';
 import { renderDashboard } from './ui/dashboard.js';
 import { createVideoController } from './ui/video.js';
@@ -284,7 +284,10 @@ async function showPeriodStudio(courseMeta, periodMeta) {
 
 async function handleRoute() {
   if (!manifest) return;
-  const raw = (window.location.hash || '#home').replace(/^#/, '').trim();
+  const requested = (window.location.hash || '#home').replace(/^#/, '').trim();
+  const redirects = manifest.redirects || {};
+  const raw = Object.hasOwn(redirects, requested) ? redirects[requested] : requested;
+  if (raw !== requested) window.history.replaceState(window.history.state, '', `#${raw}`);
   if (!raw || raw === 'home') {
     showPortalHome();
     return;

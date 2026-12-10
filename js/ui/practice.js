@@ -1,4 +1,4 @@
-import { esc } from '../utils.js';
+import { esc, formatDuration } from '../utils.js';
 
 export function renderPractice(container, { course, modules, state, onSave }) {
   const files = new Map((course.files || []).map((file) => [file.id, file]));
@@ -11,6 +11,7 @@ export function renderPractice(container, { course, modules, state, onSave }) {
     return;
   }
 
+  const tutorial = course.tutorial;
   container.innerHTML = `
     <section class="card practice-overview" aria-labelledby="practiceTitle">
       <div>
@@ -24,6 +25,21 @@ export function renderPractice(container, { course, modules, state, onSave }) {
         <ul>${course.project.checks.map((check) => `<li>${esc(check)}</li>`).join('')}</ul>
       </details>
     </section>
+
+    ${tutorial ? `
+    <details class="card practice-tutorial">
+      <summary>Uygulamalı eğitim videosu · ${formatDuration(tutorial.duration)}</summary>
+      <p>${esc(tutorial.title)}</p>
+      <div class="video-frame-wrap">
+        <video controls playsinline preload="none" poster="${esc(tutorial.poster)}" aria-label="${esc(tutorial.title)}">
+          <source src="${esc(tutorial.video)}" type="video/mp4">
+          <track src="${esc(tutorial.captions)}" kind="captions" srclang="tr" label="Türkçe">
+        </video>
+      </div>
+      <div class="practice-video-chapters">
+        ${tutorial.chapters.map((chapter) => `<button class="btn btn-sm" type="button" data-time="${esc(chapter.start)}">${formatDuration(chapter.start)} · ${esc(chapter.title)}</button>`).join('')}
+      </div>
+    </details>` : ''}
 
     <div class="practice-layout">
       <aside class="card practice-index">
@@ -44,6 +60,20 @@ export function renderPractice(container, { course, modules, state, onSave }) {
       <article class="card practice-lesson" aria-labelledby="practiceLessonTitle"></article>
     </div>
   `;
+
+  if (tutorial) {
+    const player = container.querySelector('.practice-tutorial');
+    const video = player.querySelector('video');
+    player.querySelectorAll('[data-time]').forEach((button) => {
+      button.addEventListener('click', () => {
+        video.currentTime = Number(button.dataset.time);
+        video.play().catch(() => {});
+      });
+    });
+    player.addEventListener('toggle', () => {
+      if (!player.open) video.pause();
+    });
+  }
 
   const article = container.querySelector('.practice-lesson');
   const progress = container.querySelector('.practice-progress');

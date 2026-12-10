@@ -1,7 +1,7 @@
 {
   "appName": "Çalışma Stüdyosu",
   "appSubtitle": "Sınav hazırlığı ve uygulamalı eğitimler",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "courses": [
     {
       "id": "tar2002",
@@ -28,40 +28,35 @@
       ]
     },
     {
-      "id": "premiere-pro",
-      "code": "Premiere Pro",
-      "name": "Adobe Premiere Pro",
-      "fullTitle": "Adobe Premiere Pro",
-      "icon": "🎬",
-      "format": "practice",
-      "description": "İki planı kes, okunaklı bir başlık ve ses ekle, geçişleri ayarla ve paylaşılabilir bir MP4 çıkar.",
-      "periods": [
-        {
-          "id": "uygulama",
-          "label": "Uygulamalar",
-          "badge": "7 konu · Adım adım",
-          "description": "Her konu için adımları izle, beklenen sonucu kontrol et ve aynı işi ipucuna bakmadan tekrar yap.",
-          "courseFile": "data/premiere-pro/uygulama.json"
-        }
-      ]
-    },
-    {
-      "id": "after-effects",
-      "code": "After Effects",
-      "name": "Adobe After Effects",
-      "fullTitle": "Adobe After Effects",
+      "id": "iki-boyutlu-tasarim",
+      "code": "GİT 305",
+      "name": "İki Boyutlu Tasarım",
+      "fullTitle": "GİT 305 İki Boyutlu Tasarım",
       "icon": "✦",
       "format": "practice",
-      "description": "Katmanlarla çalış, kar ve yağmur oluştur, yeşil perdeyi temizle, karakteri ve yıldızları hareketlendir.",
+      "description": "Premiere Pro ile kurgu, After Effects ile animasyon ve efekt. 18 uygulama, örnek dosyalar ve bir eğitim videosu.",
       "periods": [
         {
-          "id": "uygulama",
-          "label": "Uygulamalar",
+          "id": "premiere-pro",
+          "label": "Premiere Pro",
+          "badge": "7 konu · Adım adım",
+          "description": "İki planı kes, okunaklı bir başlık ve ses ekle, geçişleri ayarla ve paylaşılabilir bir MP4 çıkar.",
+          "courseFile": "data/premiere-pro/uygulama.json"
+        },
+        {
+          "id": "after-effects",
+          "label": "After Effects",
           "badge": "11 konu · Adım adım",
-          "description": "Her konu için adımları izle, beklenen sonucu kontrol et ve aynı işi ipucuna bakmadan tekrar yap.",
+          "description": "Katmanlarla çalış, kar ve yağmur oluştur, yeşil perdeyi temizle, karakteri ve yıldızları hareketlendir.",
           "courseFile": "data/after-effects/uygulama.json"
         }
       ]
     }
-  ]
+  ],
+  "redirects": {
+    "premiere-pro": "iki-boyutlu-tasarim/premiere-pro",
+    "premiere-pro/uygulama": "iki-boyutlu-tasarim/premiere-pro",
+    "after-effects": "iki-boyutlu-tasarim/after-effects",
+    "after-effects/uygulama": "iki-boyutlu-tasarim/after-effects"
+  }
 }

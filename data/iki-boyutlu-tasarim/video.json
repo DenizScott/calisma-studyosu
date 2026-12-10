@@ -1,0 +1,33 @@
+{
+  "title": "İki plandan animasyonlu sahneye",
+  "video": "video/iki-boyutlu-tasarim/uygulama.mp4",
+  "captions": "video/iki-boyutlu-tasarim/uygulama-tr.vtt",
+  "poster": "video/iki-boyutlu-tasarim/uygulama-kapak.jpg",
+  "duration": 175,
+  "chapters": [
+    {
+      "title": "Dosyalar ve hedef",
+      "start": 0
+    },
+    {
+      "title": "Premiere Pro · Kurgu",
+      "start": 21
+    },
+    {
+      "title": "Premiere Pro · Başlık, geçiş ve ses",
+      "start": 52
+    },
+    {
+      "title": "After Effects · Yeşil perde",
+      "start": 85
+    },
+    {
+      "title": "After Effects · Tek yıldızdan animasyon",
+      "start": 115
+    },
+    {
+      "title": "Çıktı ve bakmadan tekrar",
+      "start": 147
+    }
+  ]
+}
