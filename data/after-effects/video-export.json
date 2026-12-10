@@ -1,0 +1,34 @@
+{
+  "id": "video-export",
+  "title": "Kompozisyonu MP4 dışa aktarma",
+  "minutes": 7,
+  "outcome": "8 saniyelik kompozisyonu doğru süre ve sesle H.264 MP4 olarak dışa aktaracaksın.",
+  "concept": "Render Settings nelere ve hangi aralığa render uygulanacağını belirler. Output Module dosya biçimini, Output To dosyanın konumunu belirler. Proje dosyası tek başına oynatılabilir bir video değildir.",
+  "files": [],
+  "steps": [
+    "Çıktısını almak istediğin kompozisyonu etkinleştir, 1280 × 720 ve 24 fps ayarlarını ve doğru süreyi kontrol et.",
+    "Composition > Add to Render Queue seç. Render Settings içinde tüm kompozisyonu veya bilinçli olarak ayarladığın Work Area’yı seç.",
+    "Output Module’e gir, Format olarak H.264 seç ve gerekiyorsa Audio Output’u açık tut. H.264 seçeneği olmayan eski sürümlerde Adobe Media Encoder kuruluysa kompozisyonu onun kuyruğuna ekleyip H.264 seç.",
+    "Output To ile MP4 adını ve konumu belirle, Render’a bas. Çıktıyı ayrı oynatıcıda açıp görüntü, yazı hareketi ve sesi baştan sona kontrol et."
+  ],
+  "checks": [
+    ".mp4 görüntü ve sesle açılıyor, beklediğin süreyi kapsıyor.",
+    "Metin ve efekt ilk ve son karelerde beklediğin gibi. MP4’te şeffaflık beklenmiyor."
+  ],
+  "fix": "Çıktı kısa kaldıysa Render Settings’te Time Span seçimine bak. Ses yoksa ses katmanlarının ve Output Module ses çıkışının açık olduğundan emin ol.",
+  "recall": {
+    "task": "İkinci bir çıktı alırken hangi üç Render Queue bölümüne hangi amaçla baktığını ayarlara dönmeden hatırla.",
+    "hint": "Render Settings aralık; Output Module biçim ve ses; Output To dosya adı ve konum."
+  },
+  "sources": [
+    {
+      "label": "Adobe · After Effects’te H.264 dışa aktarma",
+      "url": "https://helpx.adobe.com/after-effects/desktop/using/video/how-to-export-h264-mp4-files-in-after-effects.html"
+    },
+    {
+      "label": "Adobe · Render Queue ve çıktı ayarları",
+      "url": "https://helpx.adobe.com/my_en/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+    }
+  ],
+  "order": 9
+}

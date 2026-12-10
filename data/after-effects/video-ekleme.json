@@ -1,0 +1,37 @@
+{
+  "id": "video-ekleme",
+  "title": "Video ekleme ve kompozisyon oluşturma",
+  "minutes": 6,
+  "outcome": "Plan A’dan bir kompozisyon oluşturacak ve bir video kaynağının ne zaman katmana dönüştüğünü göreceksin.",
+  "concept": "Project paneli içe aktarılan kaynakları tutar. Composition, görüntüyü oluşturan katmanların bulunduğu tuval ve zaman çizelgesidir. Üstteki opak katman, aynı anda alttakini örter.",
+  "files": [
+    "plan-a",
+    "plan-b"
+  ],
+  "steps": [
+    "File > Import > File üzerinden Plan A ve Plan B’yi ekle. Project panelinde Plan A’yı alttaki New Composition simgesine sürükle.",
+    "Composition > Composition Settings üzerinden 1280 × 720, 24 fps ve 8 saniyeyi gör. Bu değerler Plan A ile başladığın için klibe uyuyor.",
+    "Plan B’yi Timeline’a, Plan A’nın üstüne sürükle. Katmanın solundaki göz simgesini açıp kapatıp sıranın görüntüye etkisini gör.",
+    "Katman adlarını Arka Plan ve Üst Plan olarak değiştir. Preview ile baştan oynat ve proje dosyasını kaydet."
+  ],
+  "checks": [
+    "Project panelinde iki video ve bir kompozisyon var.",
+    "Üst Plan kapalıyken turuncu nesneli Plan A, açıkken gece şehirli Plan B görünüyor."
+  ],
+  "fix": "Project panelinde dosyayı görmek yeterli değil. Kompozisyonu aç ve dosyayı Timeline’a katman olarak sürükle.",
+  "recall": {
+    "task": "Plan B’yi temel alarak yeni bir kompozisyon kur ve Plan A’yı üste yerleştir. Üst sıranın neden önemli olduğunu anlat.",
+    "hint": "Kaynaklar Project’te, görünürlük ve sıra Timeline’daki katmanlarda."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Görüntüleri içe aktarma",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html"
+    },
+    {
+      "label": "Adobe · Kompozisyon temelleri",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html"
+    }
+  ],
+  "order": 1
+}

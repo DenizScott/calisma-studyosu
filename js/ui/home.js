@@ -11,7 +11,7 @@ export function renderCoursesHome(container, manifest, handlers) {
     <div class="course-portal">
       <section class="portal-intro" aria-labelledby="portalTitle">
         <h2 id="portalTitle">Dersini seç.<br><span>Dönemine gir.</span><br>Çalışmaya başla.</h2>
-        <p>Videolar, podcastler, bilgi kartları ve deneme sınavlarıyla hazırlan.</p>
+        <p>Ders notlarını tekrar et veya örnek dosyalarla video ve animasyon çalış.</p>
         <p class="portal-note">İlerlemen kendi tarayıcında saklanır.</p>
       </section>
       <section class="course-directory" aria-labelledby="directoryTitle">
@@ -36,7 +36,7 @@ export function renderCoursesHome(container, manifest, handlers) {
         <p>${esc(course.description || '')}</p>
       </div>
       <div class="course-hub-actions">
-        <button class="btn js-open-course" type="button">Dönemleri Gör →</button>
+        <button class="btn js-open-course" type="button">${course.format === 'practice' ? 'Eğitimi Gör →' : 'Dönemleri Gör →'}</button>
         <div class="course-shortcuts"></div>
       </div>
     `;
@@ -44,7 +44,7 @@ export function renderCoursesHome(container, manifest, handlers) {
     card.querySelector('.js-open-course').addEventListener('click', () => handlers.onOpenCourse(course.id));
 
     const shortcuts = card.querySelector('.course-shortcuts');
-    (course.periods || []).forEach((period) => {
+    (course.format === 'practice' ? [] : course.periods || []).forEach((period) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'btn btn-sm';
@@ -65,7 +65,7 @@ export function renderPeriodPicker(container, course, handlers) {
         <div>
           <span class="badge badge-high">${esc(course.code)}</span>
           <h2 style="margin:6px 0 4px; font-size:22px;">${esc(course.fullTitle || `${course.code} ${course.name}`)}</h2>
-          <p class="small muted" style="margin:0;">Çalışmak istediğin dönemi seç:</p>
+          <p class="small muted" style="margin:0;">${course.format === 'practice' ? 'Konu anlatımlarına ve uygulama dosyalarına geç.' : 'Çalışmak istediğin dönemi seç:'}</p>
         </div>
         <button class="btn btn-sm" id="backToHomeBtn" type="button">← Tüm Dersler</button>
       </div>
@@ -85,7 +85,7 @@ export function renderPeriodPicker(container, course, handlers) {
       <span class="badge ${idx === 0 ? 'badge-high' : 'badge-accent'}">${esc(p.badge || p.label)}</span>
       <h2 style="margin:10px 0 6px; font-size:21px;">${esc(p.label)}</h2>
       <p class="small muted" style="margin:0 0 16px;">${esc(p.description || '')}</p>
-      <button class="btn ${idx === 0 ? 'btn-primary' : 'btn-accent'} js-enter-period" type="button">${esc(p.label)} Stüdyosunu Aç →</button>
+      <button class="btn ${idx === 0 ? 'btn-primary' : 'btn-accent'} js-enter-period" type="button">${course.format === 'practice' ? 'Konulara Başla →' : `${esc(p.label)} Stüdyosunu Aç →`}</button>
     `;
     card.querySelector('.js-enter-period').addEventListener('click', () => handlers.onOpenPeriod(course.id, p.id));
     grid.appendChild(card);

@@ -1,0 +1,37 @@
+{
+  "id": "video-gecisleri",
+  "title": "İki video arasına geçiş ekleme",
+  "minutes": 6,
+  "outcome": "Plan A ile B arasına kısa bir Cross Dissolve uygulayacak ve geçişte gereken klip payını göreceksin.",
+  "concept": "Geçiş iki planı bir süre üst üste gösterir. Keskiden sonra ilk planın, keskiden önce ikinci planın kaynakta kullanılmamış kareleri gerekir. Bu fazlalığa handle, yani klip payı denir.",
+  "files": [
+    "plan-a",
+    "plan-b"
+  ],
+  "steps": [
+    "Kırpma dersindeki gibi iki planda da kaynak başından ve sonundan yaklaşık bir saniye pay bırak. Klipleri V1’de yan yana diz.",
+    "Effects panelinde Video Transitions altında Cross Dissolve’u ara ve iki klibin kesişim çizgisine sürükle.",
+    "Geçiş bloğunu seç. Effect Controls içinde süreyi yaklaşık 12 kareye (24 fps’de yarım saniye) ayarla. İki klipte de pay varsa Center at Cut hizasını kullan.",
+    "Geçişli ve geçişsiz hâli sırayla izle. Plan değişimini yumuşatması gereken yerde kullan. Hızlı ritim istiyorsan sert kesmeye dön."
+  ],
+  "checks": [
+    "Geçiş klibin tamamında değil, iki planın birleşiminde görünüyor.",
+    "Yarım saniyelik karışmada görünür donma ya da kararma yok."
+  ],
+  "fix": "Insufficient Media uyarısı varsa kaynakta daha fazla pay aç, süreyi kısalt veya uygun hizayı seç. Kaynak sonundaki donmuş kareyi geçiş sanma.",
+  "recall": {
+    "task": "Bir test sekansında pay bırakarak yarım saniyelik dissolve’u yeniden kur.",
+    "hint": "Effects panelinden iki klibin kesişimine sürükle. Klip uçları, kaynak uçlarına yapışık olmamalı."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Klip payıyla video geçişi",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/add-video-effects/apply-video-transitions/video-transitions-using-clip-handles.html"
+    },
+    {
+      "label": "Adobe · Geçişi hizalama",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-transitions/align-transitions.html"
+    }
+  ],
+  "order": 5
+}

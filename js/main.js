@@ -2,7 +2,7 @@
  * Uygulama giriş noktası:
  *   1) #home -> Ana Dersler Portalı (örn. TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi)
  *   2) #<courseId> -> Ders içi Dönem Seçimi (örn. Final Dönemi / Vize Dönemi)
- *   3) #<courseId>/<periodId> -> Dönem Çalışma Stüdyosu (Rota, Video, Podcast, Harita, Kart, Sınav, Özet)
+ *   3) #<courseId>/<periodId> -> Dönem Çalışma Stüdyosu veya konu bazlı uygulamalı eğitim
  */
 
 import { loadManifest, loadPeriodBundle } from './dataLoader.js';
@@ -13,7 +13,9 @@ import {
   saveCourseState,
   resetCourseState
 } from './storage.js';
-import { renderCoursesHome, renderPeriodPicker } from './ui/home.js';
+import { renderCoursesHome, renderPeriodPicker } from './ui/home.js?v=2.4';
+import { renderPractice } from './ui/practice.js';
+import { esc } from './utils.js';
 import { renderDashboard } from './ui/dashboard.js';
 import { createVideoController } from './ui/video.js';
 import { createPodcastController } from './ui/podcast.js';
@@ -107,7 +109,7 @@ function renderPeriodBar(course) {
     return;
   }
   bar.style.display = 'flex';
-  bar.innerHTML = `<span class="period-lbl">Dönem:</span>`;
+  bar.innerHTML = `<span class="period-lbl">${course.format === 'practice' ? 'Eğitim' : 'Dönem'}:</span>`;
   (course.periods || []).forEach((p) => {
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -166,7 +168,7 @@ function showCoursePeriods(course) {
   document.title = `${course.fullTitle || course.name} | Çalışma Stüdyosu`;
   document.getElementById('courseCodeBadge').textContent = course.code;
   document.getElementById('courseTitleHeading').textContent = course.fullTitle || `${course.code} ${course.name}`;
-  document.getElementById('courseSubtitleHeading').textContent = 'Çalışmak istediğin dönemi seç';
+  document.getElementById('courseSubtitleHeading').textContent = course.format === 'practice' ? 'Uygulama dersine başla' : 'Çalışmak istediğin dönemi seç';
 
   renderTopCourseBar();
   renderPeriodBar(course);
@@ -184,7 +186,9 @@ function showCoursePeriods(course) {
 }
 
 async function showPeriodStudio(courseMeta, periodMeta) {
+  const route = window.location.hash;
   stopActiveMedia();
+  setStudioChromeVisible(false);
   currentCourseId = courseMeta.id;
   currentPeriodId = periodMeta.id;
 
@@ -195,15 +199,35 @@ async function showPeriodStudio(courseMeta, periodMeta) {
   document.getElementById('view-studio').style.display = 'none';
   const loading = document.getElementById('loadingBanner');
   loading.style.display = 'block';
-  loading.innerHTML = `<div style="font-size:26px; margin-bottom:6px;">📚</div><h2>${periodMeta.label} Yükleniyor...</h2><p class="muted small">Videolar, podcastler, bilgi kartları ve soru havuzu hazırlanıyor.</p>`;
+  loading.innerHTML = `<div style="font-size:26px; margin-bottom:6px;">📚</div><h2>${esc(periodMeta.label)} Yükleniyor...</h2>`;
 
   const { course, modules } = await loadPeriodBundle(periodMeta);
+  if (window.location.hash !== route) return;
   const state = loadCourseState(course.id);
 
   document.title = `${courseMeta.fullTitle} — ${periodMeta.label}`;
   document.getElementById('courseCodeBadge').textContent = course.code;
   document.getElementById('courseTitleHeading').textContent = `${courseMeta.fullTitle} • ${periodMeta.label}`;
   document.getElementById('courseSubtitleHeading').textContent = course.subtitle || '';
+
+  if (courseMeta.format === 'practice') {
+    const portal = document.getElementById('view-portal');
+    renderPractice(portal, {
+      course,
+      modules,
+      state,
+      onSave(update) {
+        const latest = loadCourseState(course.id);
+        const checklist = { ...state.checklist, ...latest.checklist, ...update.checklist };
+        Object.assign(state, latest, update, { checklist });
+        saveCourseState(course.id, state);
+      }
+    });
+    loading.style.display = 'none';
+    portal.style.display = 'block';
+    window.scrollTo({ top: 0 });
+    return;
+  }
 
   ['dashboard', 'video', 'podcast', 'mindmap', 'flashcards', 'quiz', 'cheat'].forEach((p) => {
     document.getElementById(`panel-${p}`).innerHTML = '';
@@ -280,7 +304,12 @@ async function handleRoute() {
     showCoursePeriods(course);
     return;
   }
-  await showPeriodStudio(course, period);
+  const route = window.location.hash;
+  try {
+    await showPeriodStudio(course, period);
+  } catch (error) {
+    if (window.location.hash === route) showLoadError(error);
+  }
 }
 
 async function init() {
@@ -289,12 +318,17 @@ async function init() {
     window.addEventListener('hashchange', handleRoute);
     await handleRoute();
   } catch (err) {
-    document.getElementById('loadingBanner').innerHTML = `
-      <div style="font-size:26px;">⚠️</div>
-      <h2>Veriler Yüklenemedi</h2>
-      <p class="small muted">${err.message}</p>
-    `;
+    showLoadError(err);
   }
+}
+
+function showLoadError(error) {
+  const loading = document.getElementById('loadingBanner');
+  loading.style.display = 'block';
+  loading.innerHTML = `
+    <h2>Veriler Yüklenemedi</h2>
+    <p class="small muted">${esc(error.message)}</p>
+  `;
 }
 
 init();

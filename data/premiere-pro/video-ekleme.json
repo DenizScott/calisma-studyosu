@@ -1,0 +1,33 @@
+{
+  "id": "video-ekleme",
+  "title": "Videoyu projeye ve zaman çizelgesine ekleme",
+  "minutes": 5,
+  "outcome": "Plan A ile 1280 × 720, 24 fps bir sekans oluşturacak ve Plan B’yi onun arkasına yerleştireceksin.",
+  "concept": "Project paneli kaynakları tutar. Timeline ise bu kaynakların hangi sırada ve ne kadar görüneceğini belirleyen sekansı düzenler. Bir dosyayı içe aktarmak tek başına videoda görünmesini sağlamaz.",
+  "files": [
+    "plan-a",
+    "plan-b"
+  ],
+  "steps": [
+    "New Project ile bir kurgu projesi aç. File > Import üzerinden plan-a.mp4 ve plan-b.mp4 dosyalarını içe aktar.",
+    "Project panelinde Plan A’ya sağ tıklayıp New Sequence From Clip seç. İlk klibin boyutu ve kare hızı, yeni sekansa başlangıç ayarı olur.",
+    "Plan B’yi Project panelinden V1 kanalına, Plan A’nın tam bittiği yere sürükle. Kenarlar zor birleşiyorsa Timeline’da Snap mıknatısını aç.",
+    "Program Monitor’de kurguyu baştan oynat. Project panelindeki kaynakları taşıma veya silme; proje bu dosyalara bağlantı verir."
+  ],
+  "checks": [
+    "V1’de birbirine değen iki klip var.",
+    "Turuncu nesneli Plan A’dan gece şehirli Plan B’ye sırayla geçiliyor."
+  ],
+  "fix": "Klip Project panelinde görünüp Timeline’da yoksa içe aktarma tamamlanmıştır. Planı sekansa ayrıca sürükle.",
+  "recall": {
+    "task": "Boş bir projede Plan B ile başlayıp Plan A’yı sonuna ekle. Hangi panelde kaynak, hangi panelde kurgu sırası var?",
+    "hint": "Project bir depo, Timeline bir sıra. İlk klipten sekans oluştur, sonra diğer klibi V1’e ekle."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Premiere’da proje ve sekans",
+      "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/video-editing-project.html"
+    }
+  ],
+  "order": 1
+}

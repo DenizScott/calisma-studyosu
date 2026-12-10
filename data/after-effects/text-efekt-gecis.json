@@ -1,0 +1,36 @@
+{
+  "id": "text-efekt-gecis",
+  "title": "Metne efekt ve giriş animasyonu verme",
+  "minutes": 9,
+  "outcome": "Bir başlığı karakter karakter ortaya çıkaracak, sona yumuşak bir çıkış ekleyeceksin.",
+  "concept": "Katmanın Opacity değeri metnin tamamını etkiler. Text Animator ise Range Selector’ın seçtiği karakterlere uygulanır. Aynı başlığa hem harf bazlı giriş hem tüm katmana çıkış verebilirsin.",
+  "files": [
+    "plan-b"
+  ],
+  "steps": [
+    "Plan B üzerinde bir metin katmanı oluştur. Timeline’da yazının Text grubunu genişlet ve Animate menüsünden Opacity ekle.",
+    "Animator 1 içindeki Opacity değerini %0 yap. Range Selector 1 altında End değerini %100 bırak. Başlangıç karesinde Start değerini %0 yapıp saat simgesini aç.",
+    "Yaklaşık 1 saniye ilerle ve Start’ı %100 yap. Aralık küçüldükçe sıfır opaklık uygulanan karakter sayısı azalır, yazı soldan görünür.",
+    "Çıkış için Text grubunun dışındaki Transform > Opacity’ye git. Son yarım saniyenin başında %100, son kareden önce %0 olacak iki anahtar kare koy."
+  ],
+  "checks": [
+    "Girişte harfler sırayla beliriyor, çıkışta bütün kelime birlikte soluyor.",
+    "Alttaki video normal oynuyor ve opaklığı değişmiyor."
+  ],
+  "fix": "Giriş ters yöndeyse hangi Range Selector değerini hareketlendirdiğine bak. Bu örnekte End sabit, Start 0’dan 100’e gider.",
+  "recall": {
+    "task": "İkinci başlığın harflerini bu kez daha hızlı aç ve çıkışı biraz geciktir. Zamanlamayı nereden kontrol ettiğini söyle.",
+    "hint": "Start anahtar karelerinin arası giriş süresidir. Katmanın Opacity kareleri çıkışı belirler."
+  },
+  "sources": [
+    {
+      "label": "Adobe · After Effects’te metin animasyonu",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+    },
+    {
+      "label": "Adobe · After Effects çalışma akışı",
+      "url": "https://helpx.adobe.com/after-effects/desktop/get-started/understand-after-effects-workflow/workflows.html"
+    }
+  ],
+  "order": 6
+}

@@ -1,0 +1,63 @@
+{
+  "id": "after-effects_uygulama",
+  "courseId": "after-effects",
+  "periodId": "uygulama",
+  "periodLabel": "Uygulamalar",
+  "code": "After Effects",
+  "title": "Adobe After Effects",
+  "subtitle": "Küçük kompozisyonlar kurarak birer birer dene. Basit görüntüyle başla, her efektin sonucunu tek başına gör ve ardından aynı tekniği farklı bir sahnede uygula. Alıştırmalar Adobe After Effects masaüstü uygulaması içindir.",
+  "project": {
+    "title": "Mini proje · 8 saniyelik efekt sahnesi",
+    "task": "Bir arka plan, temizlenmiş yeşil perde klibi ve kısa bir hareketli başlıkla 8 saniyelik bir sahne oluştur. Kar veya yağmurdan birini seç. İlk kareleri yıldızlarla açabilir ya da karakteri ayrı bir kompozisyonda canlandırabilirsin. Ses işaretlerini ekleyip MP4 çıkar.",
+    "checks": [
+      "Arka plan, oyuncu ve yazı ayrı katmanlarda kontrol ediliyor.",
+      "Hava efekti konuyu örtmüyor. Koyu ve açık fonda yeşil saçak veya boşluk dikkati çekmiyor.",
+      "MP4’te sahne, başlık hareketi ve ses baştan sona beklenen aralıkta."
+    ]
+  },
+  "files": [
+    {
+      "id": "plan-a",
+      "label": "Plan A · MP4",
+      "path": "assets/practice/adobe/plan-a.mp4"
+    },
+    {
+      "id": "plan-b",
+      "label": "Plan B · MP4",
+      "path": "assets/practice/adobe/plan-b.mp4"
+    },
+    {
+      "id": "yesil-perde",
+      "label": "Yeşil perde · MP4",
+      "path": "assets/practice/adobe/yesil-perde.mp4"
+    },
+    {
+      "id": "muzik",
+      "label": "Müzik · WAV",
+      "path": "assets/practice/adobe/muzik.wav"
+    },
+    {
+      "id": "ses-isaretleri",
+      "label": "Ses işaretleri · WAV",
+      "path": "assets/practice/adobe/ses-isaretleri.wav"
+    },
+    {
+      "id": "cocuk-parcalari",
+      "label": "Çocuk çizimi · SVG",
+      "path": "assets/practice/adobe/cocuk-parcalari.svg"
+    }
+  ],
+  "modules": [
+    "data/after-effects/video-ekleme.json",
+    "data/after-effects/video-kirpma.json",
+    "data/after-effects/kar-efekti.json",
+    "data/after-effects/yagmur-efekti.json",
+    "data/after-effects/text-ekleme.json",
+    "data/after-effects/text-efekt-gecis.json",
+    "data/after-effects/yesil-perde.json",
+    "data/after-effects/ses-ekleme-duzenleme.json",
+    "data/after-effects/video-export.json",
+    "data/after-effects/illustrator-karakter.json",
+    "data/after-effects/yildiz-repeater.json"
+  ]
+}

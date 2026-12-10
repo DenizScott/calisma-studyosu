@@ -1,0 +1,34 @@
+{
+  "id": "yildiz-repeater",
+  "title": "Yıldız çizme, çoğaltma ve döndürme",
+  "minutes": 10,
+  "outcome": "Tek bir yıldızdan ardışık yıldızlar oluşturup her yıldızı aynı anda döndürecek ve sıranın tamamını kaydıracaksın.",
+  "concept": "Repeater tek şekli parametrelerle çoğaltır. Repeater dönüşü kopyalar arasındaki farkı, Polystar Path dönüşü her yıldızın kendi eksenindeki hareketini, katman dönüşü ise bütün sıranın birlikte dönüşünü belirler.",
+  "files": [],
+  "steps": [
+    "Boş bir kompozisyon aç. Seçili katman kalmasın. Araç çubuğunda Rectangle Tool’a basılı tutup Star Tool’u seç. Sol tarafa küçük bir beş köşeli yıldız çiz, Fill ver.",
+    "Shape Layer > Contents satırının Add menüsünden Repeater ekle. Repeater 1 içinde Copies değerini 5 yap. Transform: Repeater 1 > Position değerini 105, 0 civarına getir; Rotation başlangıçta 0° olsun.",
+    "Contents > Polystar 1 > Polystar Path 1 > Rotation’ı aç. 0. saniyede 0°, 2. saniyede 1 tam tur (1x + 0°) için iki anahtar kare koy. Konum hatalıysa tüm shape layer’ı biraz sola çek.",
+    "Sıranın ekranda kayması için katmanın Transform > Position’ına başlangıç ve bitiş kareleri ekle. Ardından katman Rotation’da az bir değişim deneyip sıra dönüşüyle yıldızların kendi dönüşlerini karşılaştır."
+  ],
+  "checks": [
+    "Timeline’da 5 ayrı şekil katmanı oluşturmadan ekranda 5 yıldız var.",
+    "Her yıldız kendi merkezinde dönerken sıranın aralıkları korunuyor. Katman Position değişince sıra birlikte kayıyor."
+  ],
+  "fix": "Yıldız yerine maske oluştuysa önce katman seçimini boşalt. Kopyalar aynı noktadaysa Transform: Repeater içindeki Position’ın X değerini artır.",
+  "recall": {
+    "task": "Tek yıldızdan 7 kopyalık dikey bir sıra kur. Yıldızlar yerinde dönsün, sıra sağa doğru aksın.",
+    "hint": "Repeater Position’da X sıfıra yakın, Y sıfırdan büyük. Path Rotation bireysel dönüş, katman Position toplu hareket."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Yıldız ve diğer şekilleri çizme",
+      "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/creating-shapes-masks.html"
+    },
+    {
+      "label": "Adobe · Repeater ve şekil özellikleri",
+      "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+    }
+  ],
+  "order": 11
+}

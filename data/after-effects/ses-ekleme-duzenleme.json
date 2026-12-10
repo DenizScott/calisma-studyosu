@@ -1,0 +1,38 @@
+{
+  "id": "ses-ekleme-duzenleme",
+  "title": "Ses ekleme, dalga biçimi ve fade",
+  "minutes": 8,
+  "outcome": "Müziği ve ses işaretlerini ayrı katmanlarda zamanlayacak ve müziği son saniyede düşüreceksin.",
+  "concept": "Dalga biçimi yüksek sesin hangi saniyede olduğunu gösterir. Audio Levels duyulan seviyeyi dB olarak değiştirir. Görüntü kesilmese bile bir ses katmanı zaman çizelgesinde kırpılabilir.",
+  "files": [
+    "muzik",
+    "ses-isaretleri",
+    "plan-a"
+  ],
+  "steps": [
+    "İki WAV dosyasını içe aktar ve açık kompozisyonun Timeline’ına sürükle. İki katmanı görüntünün bittiği yere kadar kırp.",
+    "Ses işaretleri katmanını seç ve L’ye art arda iki kez basıp Waveform’u göster. Çubuğu kaydırarak belirgin bir tepeyi görüntüdeki istediğin ana denk getir.",
+    "Müzik katmanını seç ve bir kez L’ye basarak Audio Levels’ı aç. Başlangıç için seviyeyi bir miktar düşür, ses işaretleri belirgin kalacak şekilde kulakla ayarla.",
+    "Müzik bitmeden 1 saniye önce Audio Levels anahtar karesini kur. Son karelerden birinde seviyeyi çok aşağı çek (örneğin −50 dB). Window > Audio ölçeri ve Preview ile birlikte kontrol et."
+  ],
+  "checks": [
+    "Dalga biçimindeki tepe ile görüntüde hedeflenen an çakışıyor.",
+    "İşaretler duyuluyor, ölçer tavan yapmıyor, müzik çıkışta azalıyor."
+  ],
+  "fix": "Ses duymuyorsan katmanın hoparlör anahtarını, Preview panelinde sesin açık olduğunu ve doğru zaman aralığını kontrol et.",
+  "recall": {
+    "task": "Aynı işareti bir saniye ileri al. Sesin zamanını değiştirirken ses yüksekliğine dokunma.",
+    "hint": "Zaman için Timeline’da katmanı kaydır; seviye için Audio Levels gerekir."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Katman özellikleri ve ses seviyesi",
+      "url": "https://helpx.adobe.com/lu_en/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+    },
+    {
+      "label": "Adobe · After Effects klavye kısayolları",
+      "url": "https://helpx.adobe.com/ie/after-effects/desktop/get-started/keyboard-shortcuts/keyboard-shortcuts-reference.html"
+    }
+  ],
+  "order": 8
+}

@@ -1,0 +1,36 @@
+{
+  "id": "text-ekleme",
+  "title": "Video üzerine yazı ekleme",
+  "minutes": 6,
+  "outcome": "İlk planın üzerine 2–3 saniye duran, mobil ekranda da okunaklı bir başlık yerleştireceksin.",
+  "concept": "Başlık kendi grafik klibinde durur. Grafik V2’de, görüntü V1’de olduğunda ikisi aynı saniyelerde görünür; başlığın zamanını görüntüden bağımsız ayarlayabilirsin.",
+  "files": [
+    "plan-a"
+  ],
+  "steps": [
+    "Timeline’da playhead’i ilk planın başına getir ve Type Tool’u seç. Program Monitor’de görüntünün üzerinde bir kez tıklayıp AKŞAMDAN GECEYE yaz.",
+    "Selection Tool’a dön ve grafik klibini seç. Window > Properties panelinde yazıyı, boyutunu, hizasını ve dolgu rengini ayarla. Premiere 25.0 ve sonrasında bu ayarlar Properties panelindedir.",
+    "Grafik klibini görüntünün üstünde V2’ye yerleştir. Kenarlarını sürükleyerek 2–3 saniyeye indir.",
+    "Başlığı kenarlardan uzak tut. Metnin açık ve koyu görüntü üzerinde nasıl göründüğünü kontrol edip gerekirse koyu dolgu kutusu veya hafif gölge kullan."
+  ],
+  "checks": [
+    "Başlık düzgün okunuyor ve kenarlardan taşmıyor.",
+    "V2’yi kapatınca yazı kayboluyor, V1’deki görüntü devam ediyor."
+  ],
+  "fix": "Properties metin ayarlarını göstermiyorsa önce Timeline’daki grafik klibini, ardından gerektiğinde Program Monitor’deki yazıyı seç.",
+  "recall": {
+    "task": "İkinci plana kendi başlığını ekle. Yazıyı sadece Plan B’nin son iki saniyesinde göster.",
+    "hint": "Type Tool ile Program Monitor’e yaz. Süreyi V2 klibinden, görünümü Properties panelinden ayarla."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Premiere’da başlık oluşturma",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/stylize-text/create-titles.html"
+    },
+    {
+      "label": "Adobe · Properties paneli",
+      "url": "https://helpx.adobe.com/in/premiere/desktop/add-text-images/stylize-text/about-properties-panel.html"
+    }
+  ],
+  "order": 3
+}

@@ -1,0 +1,36 @@
+{
+  "id": "text-ekleme",
+  "title": "Metin katmanı oluşturma",
+  "minutes": 5,
+  "outcome": "Kompozisyonun üstüne düzenlenebilir ve 2–3 saniye görünen bir başlık ekleyeceksin.",
+  "concept": "After Effects’te yazı ayrı bir katmandır. Character görünümü, Paragraph hizalamayı, katmanın Transform özellikleri ise kompozisyon içindeki konumunu değiştirir.",
+  "files": [
+    "plan-a"
+  ],
+  "steps": [
+    "Kompozisyonu aç, Layer > New > Text ile bir metin katmanı oluştur ve Composition panelinde GECE SAHNESİ yaz.",
+    "Window > Character aç. Boyutu, kalınlığı ve dolgu rengini ayarla. Paragraf hizası gerekiyorsa Paragraph panelini kullan.",
+    "Selection Tool ile yazıyı güvenli bir boşluğa taşı. Konumu değiştirmek için Transform > Position da kullanılabilir.",
+    "Timeline’da metin katmanını görüntünün üstünde tut. Katman kenarlarını yaklaşık 1–4. saniye aralığına kırp."
+  ],
+  "checks": [
+    "Başlık düzenlenebilir bir Text katmanı olarak duruyor.",
+    "0 ve 5. saniyede yok, 2. saniyede okunuyor."
+  ],
+  "fix": "Yazı görünmezse playhead metin katmanının süre aralığında mı, katman görüntünün üstünde mi ve göz simgesi açık mı kontrol et.",
+  "recall": {
+    "task": "Başa ikinci bir metin ekle ve yalnız 0–2. saniyede göster. Yazı rengini hangi panelden, süresini nereden değiştirirsin?",
+    "hint": "Görünüm Character, süre Timeline’daki katman kenarları."
+  },
+  "sources": [
+    {
+      "label": "Adobe · After Effects çalışma akışı",
+      "url": "https://helpx.adobe.com/after-effects/desktop/get-started/understand-after-effects-workflow/workflows.html"
+    },
+    {
+      "label": "Adobe · After Effects’te metin animasyonu",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+    }
+  ],
+  "order": 5
+}

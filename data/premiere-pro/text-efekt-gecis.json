@@ -1,0 +1,36 @@
+{
+  "id": "text-efekt-gecis",
+  "title": "Yazıya hareket ve yumuşak geçiş verme",
+  "minutes": 8,
+  "outcome": "Grafik klibindeki yazıyı kısa bir kayma ve opaklık animasyonuyla açıp kapatacaksın.",
+  "concept": "Anahtar kare belirli bir anda bir değeri kaydeder. Aradaki hareketi Premiere hesaplar. Position hareketi, Opacity görünürlüğü belirler. İkisini ayrı düşünüp birlikte zamanlayabilirsin.",
+  "files": [
+    "plan-a"
+  ],
+  "steps": [
+    "V2’deki yazı klibini seç. Effect Controls panelinde Opacity ve grafik klibinin Motion veya Vector Motion > Position alanını bul.",
+    "Grafik klibinin ilk karesinde Opacity saat simgesini aç ve değeri %0 yap. Position’da da ilk anahtar kareyi oluşturup yazıyı hedef yerin az altına al.",
+    "8–12 kare ilerle. Opacity’yi %100 yap, Position ile yazıyı okunacağı yere getir. Saat simgesi açıkken değer değişikliği yeni kareyi oluşturur.",
+    "Başlığı ortada en az iki saniye sabit tut. Son 8–12 karede %100’den %0’a ikinci bir opaklık geçişi ekle. Çıkıştan önce son sabit anahtar kareyi unutma."
+  ],
+  "checks": [
+    "Yazı önce kayarak beliriyor, bir süre sabit kalıyor ve sonra kayboluyor.",
+    "Alttaki video yer değiştirmiyor. Yalnız V2 grafiği animasyonlu."
+  ],
+  "fix": "Yazı tüm süre boyunca yavaşça kayboluyorsa çıkışa geçmeden hemen önce yeni bir %100 anahtar karesi ekle.",
+  "recall": {
+    "task": "Aynı başlığı yeniden aç. Bu kez hareket olmadan sadece görünürlük geçişi yap ve hangi özelliği değiştirmediğini söyle.",
+    "hint": "Opacity yeterli. Yüzde 0, yüzde 100, yüzde 100, yüzde 0 sırası ortada sabit görüntü verir."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Opacity anahtar kareleri",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/add-video-effects/commonly-used-effects/create-fade-in-video-effects.html"
+    },
+    {
+      "label": "Adobe · Properties paneli",
+      "url": "https://helpx.adobe.com/in/premiere/desktop/add-text-images/stylize-text/about-properties-panel.html"
+    }
+  ],
+  "order": 6
+}

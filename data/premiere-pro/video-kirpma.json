@@ -1,0 +1,38 @@
+{
+  "id": "video-kirpma",
+  "title": "Klip kırpma ve kesme",
+  "minutes": 8,
+  "outcome": "Her plandan yaklaşık altışar saniye seçip iki planı arada boşluk kalmadan birleştireceksin.",
+  "concept": "Kırpma klibin görünen başlangıç ve bitişini değiştirir. Kesme aynı klibi iki düzenlenebilir parçaya böler. Ripple düzenleme süreyi değiştirirken sonraki klipleri de kaydırır. Kadrajı kesen Crop ise ayrı bir işlemdir.",
+  "files": [
+    "plan-a",
+    "plan-b"
+  ],
+  "steps": [
+    "Project panelinde Plan A’ya çift tıkla. Source Monitor’de yaklaşık 00:01 noktasında Mark In, 00:07 noktasında Mark Out seç. Plan B için de aynı aralığı işaretle.",
+    "İki seçili aralığı, sırayla boş bir sekansa ekle. Kaynaktaki baş ve son paylar ileride geçişte kullanılacak.",
+    "Timeline’da Selection Tool ile bir klibin kenarını bir miktar içeri sürükle. Boşluk oluşursa boşluğa sağ tıklayıp Ripple Delete seç veya Ripple Edit Tool ile kenarı yeniden ayarla.",
+    "Bir deneme kopyasında playhead’i Plan B’nin ortasına getirip Razor Tool ile klibe tıkla. İki parçadan birini seçip kesmenin farkını gör, sonra Undo ile eski hâline döndür.",
+    "Kadrajı da daraltman gerekiyorsa Effects kutusunda Crop ara, klibe uygula ve Effect Controls’ta Left, Right, Top veya Bottom değerini artır. Bu, görüntünün kenarını gizler; klibin süresi aynı kalır."
+  ],
+  "checks": [
+    "Planlar yaklaşık 12 saniyelik bir sekans oluşturuyor ve arada siyah kare yok.",
+    "Project panelindeki kaynaklar hâlâ 8 saniye. Kırpma kaynak dosyayı değiştirmedi."
+  ],
+  "fix": "Ripple bütün kurgunu kaydırıyorsa önce tek kanallı deneme sekansında çalış. Asıl kurguda kilitleri ve Sync Lock durumunu kontrol et.",
+  "recall": {
+    "task": "Adımları açmadan Plan B’nin başından bir saniye çıkar ve sonraki klibi boşluk bırakmadan sola taşı.",
+    "hint": "Bir kenarı uzatıp kısaltmak trim. Boşluğu kapatmak için ripple kullan."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Source Monitor In ve Out",
+      "url": "https://helpx.adobe.com/premiere/desktop/get-started/source-and-program-monitor-adjustments/set-in-and-out-points-in-the-source-monitor.html"
+    },
+    {
+      "label": "Adobe · Ripple Edit",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-ripple-edits.html"
+    }
+  ],
+  "order": 2
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <g id="sol-bacak" stroke="#252644" stroke-width="9" stroke-linejoin="round">
+    <path d="M247 338h49l-4 141h-50z" fill="#426399"/>
+    <path d="M243 467h50v27h-76v-10q0-17 26-17z" fill="#f9b24f"/>
+  </g>
+  <g id="sag-bacak" stroke="#252644" stroke-width="9" stroke-linejoin="round">
+    <path d="M304 338h49l5 141h-50z" fill="#426399"/>
+    <path d="M307 467h50q26 0 26 17v10h-76z" fill="#f9b24f"/>
+  </g>
+  <g id="sol-kol" stroke="#252644" stroke-width="9" stroke-linejoin="round">
+    <path d="M249 229q-19-19-36 5l-49 83q-8 14 5 24l14 9q14 6 22-9l56-87z" fill="#f2a979"/>
+    <path d="M249 229q-19-19-36 5l-14 25 40 24 22-29z" fill="#ee6e62"/>
+  </g>
+  <g id="sag-kol" stroke="#252644" stroke-width="9" stroke-linejoin="round">
+    <path d="M351 229q19-19 36 5l49 83q8 14-5 24l-14 9q-14 6-22-9l-56-87z" fill="#f2a979"/>
+    <path d="M351 229q19-19 36 5l14 25-40 24-22-29z" fill="#ee6e62"/>
+  </g>
+  <g id="govde" stroke="#252644" stroke-width="9">
+    <path d="M279 196h42v49h-42z" fill="#f2a979"/>
+    <path d="M257 221q43 22 86 0 16 8 16 30v108H241V251q0-22 16-30z" fill="#ee6e62"/>
+    <path d="M255 302h90" fill="none" stroke="#f9b24f"/>
+  </g>
+  <g id="bas" stroke="#252644" stroke-width="9" stroke-linecap="round">
+    <circle cx="300" cy="157" r="68" fill="#f2a979"/>
+    <path d="M235 143q-4-63 65-64 56 0 69 51-43-3-67-29-19 34-67 42z" fill="#342d4d"/>
+    <path d="M276 158v5m48-5v5m-39 18q15 13 30 0" fill="none"/>
+  </g>
+</svg>

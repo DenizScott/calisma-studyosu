@@ -1,0 +1,49 @@
+{
+  "id": "premiere-pro_uygulama",
+  "courseId": "premiere-pro",
+  "periodId": "uygulama",
+  "periodLabel": "Uygulamalar",
+  "code": "Premiere Pro",
+  "title": "Adobe Premiere Pro",
+  "subtitle": "İki kısa planı baştan sona kurgula. İlk turda adımları uygula, ikinci turda aynı işi ipucuna bakmadan tekrarla. Alıştırmalar Adobe Premiere Pro masaüstü uygulaması içindir.",
+  "project": {
+    "title": "Mini proje · 12 saniyelik tanıtım",
+    "task": "Plan A ve Plan B ile yaklaşık 12 saniyelik bir sekans kur. İlk planda bir başlık, iki plan arasında kısa bir geçiş kullan. Müziği ayarla, başlığı yumuşak biçimde çıkar ve MP4 olarak dışa aktar.",
+    "checks": [
+      "Gereksiz boşluk veya siyah kare yok.",
+      "Başlık en az iki saniye okunuyor ve kesmeyi kapatmıyor.",
+      "Ses ölçeri kırmızıya vurmuyor. MP4’ü kapatıp açınca görüntü ve ses birlikte geliyor."
+    ]
+  },
+  "files": [
+    {
+      "id": "plan-a",
+      "label": "Plan A · MP4",
+      "path": "assets/practice/adobe/plan-a.mp4"
+    },
+    {
+      "id": "plan-b",
+      "label": "Plan B · MP4",
+      "path": "assets/practice/adobe/plan-b.mp4"
+    },
+    {
+      "id": "muzik",
+      "label": "Müzik · WAV",
+      "path": "assets/practice/adobe/muzik.wav"
+    },
+    {
+      "id": "ses-isaretleri",
+      "label": "Ses işaretleri · WAV",
+      "path": "assets/practice/adobe/ses-isaretleri.wav"
+    }
+  ],
+  "modules": [
+    "data/premiere-pro/video-ekleme.json",
+    "data/premiere-pro/video-kirpma.json",
+    "data/premiere-pro/text-ekleme.json",
+    "data/premiere-pro/ses-ekleme-duzenleme.json",
+    "data/premiere-pro/video-gecisleri.json",
+    "data/premiere-pro/text-efekt-gecis.json",
+    "data/premiere-pro/video-export.json"
+  ]
+}

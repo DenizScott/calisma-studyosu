@@ -1,0 +1,32 @@
+{
+  "id": "kar-efekti",
+  "title": "CC Snowfall ile kar efekti",
+  "minutes": 7,
+  "outcome": "Plan A üzerinde yoğunluğu ve hareketi ayarlanmış bir kar katmanı oluşturacaksın.",
+  "concept": "Kar taneleri zaman içinde üretilen parçacıklardır. Az ve küçük taneler uzağı, birkaç büyük ve hızlı tane yakını düşündürür. Etkinin inandırıcılığı sahnenin ölçeğine bağlıdır.",
+  "files": [
+    "plan-a"
+  ],
+  "steps": [
+    "Plan A’yı kompozisyona al. Katmanı Edit > Duplicate ile çoğalt, üsttekini Kar diye adlandır. Orijinali altta yedek tut.",
+    "Effects & Presets panelinde CC Snowfall ara ve Kar katmanına uygula. Etkiyi Effect Controls’ta aç.",
+    "Küçük boyut, düşük hız ve düşük yoğunlukla başla. Rüzgârı hafifçe değiştirip tanelerin yönüne bak. Ayarları birer birer değiştirerek neyi etkilediklerini gör.",
+    "En az 3 saniye oynat. Üstteki kar katmanını kapatıp açarak önce ve sonrayı karşılaştır. Arka plan efekt altında görünmüyorsa Composite With Original seçeneğini aç."
+  ],
+  "checks": [
+    "Taneler farklı noktalardan yavaşça akıyor. Sahnenin önemli ayrıntıları seçiliyor.",
+    "Kar katmanını kapatınca alttaki temiz plan görülüyor."
+  ],
+  "fix": "Efekt bulunamadıysa güncel adı CC Snowfall. Eski CC Snow efektini aramak yerine Effects & Presets arama kutusunu kullan.",
+  "recall": {
+    "task": "Yeni bir kompozisyonda önce hafif kar, sonra gözü rahatsız etmeyen daha yoğun bir kar yap. Değiştirdiğin iki ayarı hatırla.",
+    "hint": "Yoğunluk ve tane boyutuyla görünürlüğü kur; hız ve rüzgârla hareketi ayarla."
+  },
+  "sources": [
+    {
+      "label": "Adobe · CC Snowfall ve CC Rainfall",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html"
+    }
+  ],
+  "order": 3
+}

@@ -1,0 +1,30 @@
+{
+  "id": "video-export",
+  "title": "Videoyu MP4 olarak dışa aktarma",
+  "minutes": 7,
+  "outcome": "Kurgunun tamamını H.264 MP4 olarak kaydedecek ve doğru dosyanın çıktığını doğrulayacaksın.",
+  "concept": "Sekans proje içinde düzenlenebilir kalır. Export, seçili zaman aralığını belirtilen boyut, kare hızı ve sesle oynatılabilir bir dosyaya dönüştürür.",
+  "files": [],
+  "steps": [
+    "Timeline’da doğru sekansı etkinleştir. Önce baştan sona oynat, son kareyi ve ses seviyesini kontrol et.",
+    "Üstteki Export bölümünü aç. Format olarak H.264 seç. Çıktı ayarlarını kaynak sekansla eşleştiren bir preset seçip bu alıştırmada 1280 × 720 ve 24 fps göründüğünü doğrula.",
+    "Çıktı adını ve kaydedileceği klasörü belirle. Export Video ve Export Audio açık olsun. Range alanında yanlışlıkla yalnız In/Out aralığı seçili kalmasın, tüm sekansı seç.",
+    "Export’a bas. Çıkan MP4’ü ayrı bir oynatıcıda aç. İlk kare, başlık, kesim, son kare ve iki ses katmanının duyulmasını kontrol et."
+  ],
+  "checks": [
+    "Çıktı .mp4 ve yaklaşık 12 saniye, iki plan da var.",
+    "Çıktıda ses var ve görüntü beklediğin boyut ile kare hızında."
+  ],
+  "fix": "Videonun bir bölümü eksikse genellikle yanlış sekans veya yanlış Range seçilmiştir. Export’taki önizleme alanından süreyi tekrar kontrol et.",
+  "recall": {
+    "task": "Aynı sekansı ikinci bir dosya adına yeniden dışa aktar. Sadece kaydetmeden önce denetleyeceğin dört ayarı say.",
+    "hint": "Sekans aralığı, H.264 MP4, görüntü ayarları ve ses çıkışı."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Premiere’da video dışa aktarma",
+      "url": "https://helpx.adobe.com/uk/premiere/desktop/render-and-export/export-files/export-video-and-audio-files.html"
+    }
+  ],
+  "order": 7
+}

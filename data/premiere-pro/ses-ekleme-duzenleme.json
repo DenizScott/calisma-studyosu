@@ -1,0 +1,37 @@
+{
+  "id": "ses-ekleme-duzenleme",
+  "title": "Ses ekleme ve seviyeleri düzenleme",
+  "minutes": 8,
+  "outcome": "Müziği ve ses işaretlerini ayrı kanallara koyacak, aralarındaki dengeyi ve müziğin çıkışını ayarlayacaksın.",
+  "concept": "Bir klibin sesini değiştirmek yalnız o klibi etkiler; kanal seviyesi o kanaldaki her klibi etkiler. dB ölçerinde 0 dBFS dijital tavandır. Sesleri birlikte dinleyip ayrı ölçmelisin.",
+  "files": [
+    "muzik",
+    "ses-isaretleri"
+  ],
+  "steps": [
+    "İki WAV’ı File > Import ile içe aktar. Müziği A1’e, ses işaretlerini A2’ye koy. Klipleri görüntünün sonuna kadar kırp.",
+    "Müzik klibini seçip Properties panelindeki Volume kontrolünü düşür. İlk denemede yaklaşık −18 dB değişim uygula, sonra iki kanalı birlikte dinleyerek düzelt.",
+    "Effect Controls > Volume > Level altında çıkış için iki anahtar kare oluştur. Son bir saniyenin başında mevcut ses seviyesini, son karede çok düşük bir seviye (örneğin −50 dB) kullan.",
+    "Audio Meters açıkken geçişleri ve işaretlerin olduğu anları dinle. Tepe göstergeleri kırmızıya vuruyorsa önce en baskın kanalı azalt."
+  ],
+  "checks": [
+    "İşaretler arka planın üzerinde ayırt ediliyor ve ölçer kırmızıya vurmuyor.",
+    "Müzik görüntü sonunda aniden kesilmek yerine azalıyor."
+  ],
+  "fix": "Klip hareket ediyor ama ses gelmiyorsa A1/A2 Mute veya Solo durumuna ve doğru ses çıkış aygıtına bak.",
+  "recall": {
+    "task": "Müziği ayarlara bakmadan geri plana al ve son saniyede yumuşakça kapat.",
+    "hint": "Müzik klibindeki Volume > Level özelliğine iki anahtar kare koy ve sonuncuyu düşür."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Properties ile ses düzenleme",
+      "url": "https://helpx.adobe.com/sg/premiere/desktop/add-audio-effects/basic-audio-editing/edit-audio-using-the-properties-panel.html"
+    },
+    {
+      "label": "Adobe · Ses ve seviye kavramları",
+      "url": "https://helpx.adobe.com/ca/premiere/desktop/add-audio-effects/basic-audio-editing/audio-editing-concepts.html"
+    }
+  ],
+  "order": 4
+}

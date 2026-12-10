@@ -1,0 +1,32 @@
+{
+  "id": "yagmur-efekti",
+  "title": "CC Rainfall ile yağmur efekti",
+  "minutes": 7,
+  "outcome": "Plan B’ye yönü ve yoğunluğu ayarlanmış bir yağmur ekleyeceksin.",
+  "concept": "Yağmurun çizgileri kar tanelerinden daha hızlı ve ince görünür. Rüzgâr çizgileri yatırır. Yoğunluk ve opaklık arttıkça yağmur görünür olur ama özne kaybolabilir.",
+  "files": [
+    "plan-b"
+  ],
+  "steps": [
+    "Plan B’yi kompozisyona alıp katmanı çoğalt. Üst kopyaya Yağmur adını ver.",
+    "Effects & Presets içinden CC Rainfall’ı üst kopyaya sürükle. Effect Controls’ta az damla ve kısa, ince çizgilerle başla.",
+    "Rüzgârı az değiştirip damlaları bir yöne eğ. Hız ile yoğunluğu iki ayrı turda ayarla. Arka plan gizlenirse varsa Composite With Original ayarını aç.",
+    "Görüntüyü normal hızda 3–4 saniye izle. Yağmuru hafifletip şehir ışıklarının ne kadar görünür kaldığını karşılaştır."
+  ],
+  "checks": [
+    "Çizgiler genel olarak aynı yönde hareket ediyor ve bina ayrıntıları hâlâ okunuyor.",
+    "Yağmur katmanının gözünü kapatınca planın düz hâli geliyor."
+  ],
+  "fix": "Yağmur sis gibi görünüyorsa önce yoğunluğu azalt, sonra damla boyutunu ve görünürlüğünü ayarla. Koyu bölgelerin yanında açık bölgeleri de incele.",
+  "recall": {
+    "task": "İki kopya oluştur. Birinde hafif dik yağmur, diğerinde kısa ve rüzgârlı yağmur yap.",
+    "hint": "Farkı önce yoğunluk ve rüzgârla kur. Yönü değiştirmek için görüntüyü döndürmene gerek yok."
+  },
+  "sources": [
+    {
+      "label": "Adobe · CC Snowfall ve CC Rainfall",
+      "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html"
+    }
+  ],
+  "order": 4
+}

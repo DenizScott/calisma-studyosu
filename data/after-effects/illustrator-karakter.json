@@ -1,0 +1,46 @@
+{
+  "id": "illustrator-karakter",
+  "title": "Illustrator’dan karakter alıp uzuvlarını oynatma",
+  "minutes": 15,
+  "outcome": "Altı parçalı bir çocuk çizimini After Effects’e katmanlarıyla getirip kolları ve bacakları eklem noktalarından hareket ettireceksin.",
+  "concept": "Ayrı Illustrator katmanları AE’de ayrı katmanlara dönüşür. Anchor Point uzvun döneceği eklemdir. Parenting, gövde hareket ettiğinde bağlı uzuvları beraber taşır; her uzuv kendi dönüşünü yine yapabilir.",
+  "files": [
+    "cocuk-parcalari"
+  ],
+  "steps": [
+    "cocuk-parcalari.svg dosyasını Illustrator’da aç. Layers panelinden parça gruplarını gör. Ana katmanın panel menüsünde Release to Layers (Sequence) kullan. Oluşan alt katmanları ana katmanın dışına, en üst seviyeye çıkar ve baş, gövde, iki kol, iki bacak olarak adlandır.",
+    "Katman sırasını bozma. Şeffaf çevreyi koru. File > Save As ile Adobe Illustrator (.ai) kaydet ve Create PDF Compatible File açık olsun.",
+    "After Effects’te File > Import > File ile .ai dosyasını Composition – Retain Layer Sizes olarak içe aktar. Oluşan karakter kompozisyonunu aç ve Timeline’da altı katmanı gör.",
+    "Pan Behind (Anchor Point) aracıyla kol anchor’larını omuzlara, bacak anchor’larını kalçalara taşı. Transform > Rotation değerini az değiştirerek eklemin yerini kontrol et.",
+    "Parent & Link sütununda başı, kolları ve bacakları gövdeye bağla. Bir kol için Rotation’da 0, 0,5 ve 1. saniyelere örneğin 0°, −25°, 0° kareleri koy. Diğer kolu ve bir bacağı farklı yönde küçük açılarla dene.",
+    "Gövdeyi biraz sağa taşıyıp bütün parçaların beraber geldiğini doğrula. Dirseği bükmek istersen ayrı ön kol katmanı oluşturabilir veya esnek çizim için Puppet Position Pin deneyebilirsin."
+  ],
+  "checks": [
+    "AI içe aktarımından sonra zaman çizelgesinde altı katman var.",
+    "Uzuv merkezden değil, eklemden dönüyor. Gövde taşındığında parçalar kopmuyor."
+  ],
+  "fix": "AE’de tek katman geldiyse Illustrator’da grupların üst seviye katman olup olmadığını ve Import As ayarını kontrol et. Uzuv yörüngede dönüyorsa Anchor Point’i ekleme yaklaştır.",
+  "recall": {
+    "task": "İpucuna bakmadan diğer kolu selam verecek şekilde oynat ve bütün karakteri ekranda kaydır.",
+    "hint": "Önce omuz pivotu, sonra gövdeye parent, en sonda ilgili kolun Rotation anahtar kareleri."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Illustrator nesnelerini ayrı katmanlara çıkarma",
+      "url": "https://helpx.adobe.com/illustrator/desktop/manage-layers/create-and-organize-layers/release-objects-to-separate-layers.html"
+    },
+    {
+      "label": "Adobe · Illustrator dosyalarını hazırlama ve içe aktarma",
+      "url": "https://helpx.adobe.com/th_en/after-effects/desktop/import-files/import-still-images/preparing-importing-still-images.html"
+    },
+    {
+      "label": "Adobe · Katmanları düzenleme ve bölme",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/select-and-arrange-layers/selecting-arranging-layers.html"
+    },
+    {
+      "label": "Adobe · Puppet ile esnek hareket",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-with-puppet-tools/animating-puppet-tools.html"
+    }
+  ],
+  "order": 10
+}

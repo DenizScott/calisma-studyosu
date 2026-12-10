@@ -1,0 +1,38 @@
+{
+  "id": "yesil-perde",
+  "title": "Yeşil perdeyi kaldırma ve arka plan ekleme",
+  "minutes": 12,
+  "outcome": "Yeşil perdedeki çizimi ayıracak, alfa matını kontrol edip Plan B’nin üzerine yerleştireceksin.",
+  "concept": "Keying belirli bir renk aralığını şeffaf yapar. Alfa matında beyaz ön planı, siyah şeffaf alanı, gri ise kısmen şeffaf kenarları gösterir. Rengi seçtikten sonra matı incelemek, göze çarpan delikleri yakalar.",
+  "files": [
+    "yesil-perde",
+    "plan-b"
+  ],
+  "steps": [
+    "Plan B’yi alta, yesil-perde.mp4 dosyasını üstte bir katman olarak koy. Üst klibe Effects & Presets aracılığıyla Keylight (1.2) uygula.",
+    "Effect Controls’ta Screen Colour damlalığıyla nesnenin kenarından uzak, orta tonlu bir yeşil seç.",
+    "Keylight View değerini Screen Matte yap. Arka planı siyaha, karakterin içini beyaza yaklaştırmak için gerekiyorsa Screen Matte içindeki Clip Black’i az artır, Clip White’ı az azalt. Kenar boyunca ince griyi koru.",
+    "View’ı Final Result’a döndür. Karakterin kenarları yeşilimsi kalıyorsa Keylight sonrasında Advanced Spill Suppressor’u deneyip karşılaştır.",
+    "Kompozisyonu birkaç farklı saniyede izle. Alt katmanı geçici olarak kapat, şeffaflık ızgarasıyla da kontrol et ve sonra arka planı geri aç."
+  ],
+  "checks": [
+    "Plan B karakterin arkasından görünüyor, karakterin açık renkli yüzünde delik yok.",
+    "Kol hareket ederken kenarda yoğun yeşil şerit veya sert kesik görünmüyor."
+  ],
+  "fix": "Çevrenin bir kısmı kalıyorsa yeşil damlayı yeniden seç veya kaba bir maske kullan. Matı tek karede aşırı sıkıştırmak diğer karelerde kenar kaybı oluşturabilir.",
+  "recall": {
+    "task": "Arka planı Plan A ile değiştir. Karakteri incele ve mat sorunu ile kenardaki renk bulaşmasını ayrı ayrı teşhis et.",
+    "hint": "Önce Screen Matte, sonra Final Result. Yeşil renk sızıntısı varsa spill suppression düşün."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Keylight ve yeşil perde",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/work-with-keying-effects/keying-effects.html"
+    },
+    {
+      "label": "Adobe · Keying çalışma akışı",
+      "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/keying/keying.html"
+    }
+  ],
+  "order": 7
+}

@@ -853,6 +853,7 @@ th { background: var(--surface-2); font-weight: 700; }
   .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 768px) {
+  .course-tab { padding-inline: 7px; font-size: 11.5px; }
   .course-tab-code { display: inline; }
   .course-tab-code + .course-tab-title { display: none; }
   .desktop-tabs { display: none !important; }
@@ -866,6 +867,117 @@ th { background: var(--surface-2); font-weight: 700; }
   .fc-main { font-size: 16.5px; }
   .optical-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .search-input { max-width: 100%; font-size: 16px; }
+}
+
+/* Uygulamalı dersler */
+.practice-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px 16px;
+  border-top: 4px solid var(--highlight);
+}
+.practice-overview p, .practice-lesson p { margin: 0; }
+.practice-progress {
+  align-self: start;
+  width: fit-content;
+  padding: 6px 9px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font: 700 13px var(--font-mono);
+}
+.practice-project { grid-column: 1 / -1; }
+.practice-project p, .practice-recall details p { margin-top: 8px; }
+.practice-layout {
+  display: grid;
+  grid-template-columns: minmax(210px, 285px) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+.practice-index ol, .practice-files ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.practice-index li + li { margin-top: 5px; }
+.practice-topic {
+  display: grid;
+  grid-template-columns: 2ch minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 7px 9px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-align: start;
+}
+.practice-topic:hover { background: var(--surface-2); }
+.practice-topic[aria-current] {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+}
+.practice-topic-number, .practice-position {
+  color: var(--muted);
+  font: 700 13px var(--font-mono);
+}
+.practice-topic-status { color: var(--success); font-weight: 800; }
+.practice-picker { display: none; }
+.practice-lesson {
+  display: grid;
+  gap: 18px;
+  overflow-wrap: anywhere;
+}
+.practice-lesson #practiceLessonTitle {
+  margin: 5px 0 8px;
+  font-size: clamp(22px, 4vw, 32px);
+}
+.practice-lesson header { padding-bottom: 14px; border-bottom: 2px solid var(--border-strong); }
+.practice-lesson :is(ol, ul), .practice-project ul { margin: 0; padding-inline-start: 22px; }
+.practice-project ul { margin-top: 8px; }
+.practice-guide summary { margin-bottom: 8px; font: 700 16px var(--font-mono); }
+.practice-steps li + li, .practice-checks li + li { margin-top: 7px; }
+.practice-steps li::marker { color: var(--primary); font: 700 14px var(--font-mono); }
+.practice-concept, .practice-recall {
+  padding: 12px;
+  border-inline-start: 4px solid var(--primary);
+  background: var(--surface-2);
+}
+.practice-files ul { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; }
+.practice-lesson .practice-fix { margin-top: 10px; color: var(--muted); }
+.practice-recall details { margin-top: 10px; }
+.practice-project summary, .practice-lesson summary { width: fit-content; cursor: pointer; font-weight: 700; }
+.practice-sources ul { margin-top: 8px; }
+.practice-sources a { color: var(--primary); text-underline-offset: 2px; }
+.practice-footer, .practice-pagination { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.practice-footer { justify-content: space-between; border-top: 1px solid var(--border); padding-top: 10px; }
+.practice-complete { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.practice-complete input { width: 19px; height: 19px; accent-color: var(--primary); }
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .practice-overview, .practice-layout { grid-template-columns: minmax(0, 1fr); }
+  .practice-layout { gap: 0; }
+  .practice-index nav { display: none; }
+  .practice-picker { display: grid; gap: 5px; font-weight: 700; }
+  .practice-picker select {
+    min-height: 44px;
+    min-width: 0;
+    width: 100%;
+    padding: 6px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-size: 16px;
+  }
 }
 
 @media print {

@@ -1,0 +1,38 @@
+{
+  "id": "video-kirpma",
+  "title": "Video katmanını kırpma ve bölme",
+  "minutes": 7,
+  "outcome": "Bir katmanı yalnız istediğin saniyelerde görünür yapacak, aynı kaynağı iki bağımsız katmana böleceksin.",
+  "concept": "In/Out noktaları katmanın sahnede görünür olduğu zamanı sınırlar. Split Layer katmanı ikiye böler. Work Area önizleme ve uygun render ayarlarında çıktı aralığı belirler. Bunlar kaynak videoyu değiştirmez.",
+  "files": [
+    "plan-a",
+    "plan-b"
+  ],
+  "steps": [
+    "Plan A altta ve Plan B üstte olacak şekilde iki katmanı 0. saniyeden başlat.",
+    "Timeline’da Plan B çubuğunun sol kenarını tutup 2. saniyeye, sağ kenarını 6. saniyeye sürükle. Çubuğun ortasından çekersen katmanın zamanını kaydırırsın.",
+    "Playhead’i 4. saniyeye getirip Plan B’yi seç. Edit > Split Layer ile iki katmana böl. İlk yarının gözünü kapatıp sadece ikinci yarının görünmesini izle.",
+    "Bölme işlemini geri al. Sırasıyla yaklaşık 1, 3 ve 7. saniyede önizleme yap. Katman sınırlarının ve toplam kompozisyon süresinin ayrı kaldığını doğrula.",
+    "Kadrajı daraltmayı denemek için Plan B katmanı seçiliyken Rectangle Tool ile Composition panelinde dikdörtgen maske çiz. Maskenin dışı gizlenir. Katmanın süresini değiştirmez."
+  ],
+  "checks": [
+    "Yaklaşık 2–6. saniyede Plan B, diğer saniyelerde Plan A görünüyor.",
+    "Kompozisyon hâlâ 8 saniye. Plan B dosyasının kaynak süresi de değişmedi."
+  ],
+  "fix": "Plan B’nin içeriği zaman çizelgesinde baştan kaydıysa kenar yerine katmanın gövdesini sürükledin. Undo ile dön ve ucundan tut.",
+  "recall": {
+    "task": "Plan B’yi bu kez sadece son 3 saniyede göster, kompozisyon süresine dokunma.",
+    "hint": "Üst katmanın In noktasını ileri al. Alttaki video diğer zamanları doldurur."
+  },
+  "sources": [
+    {
+      "label": "Adobe · Katmanları düzenleme ve bölme",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/select-and-arrange-layers/selecting-arranging-layers.html"
+    },
+    {
+      "label": "Adobe · Kompozisyon temelleri",
+      "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html"
+    }
+  ],
+  "order": 2
+}

@@ -1,7 +1,7 @@
 {
   "appName": "Çalışma Stüdyosu",
-  "appSubtitle": "Ders & Dönem Bazlı İnteraktif Sınav Hazırlık Platformu",
-  "version": "2.0.0",
+  "appSubtitle": "Sınav hazırlığı ve uygulamalı eğitimler",
+  "version": "2.4.0",
   "courses": [
     {
       "id": "tar2002",
@@ -24,6 +24,42 @@
           "badge": "İlk Yarı (Sunum 1–5)",
           "description": "Ara sınav kapsamı (s. 3–125): Osmanlı çöküşünden İstanbul'un işgali ve Misak-ı Millî'ye kadar 2 uzun video, 2 uzun podcast, 47 kart ve vize denemesi.",
           "courseFile": "data/tar2002/vize.json"
+        }
+      ]
+    },
+    {
+      "id": "premiere-pro",
+      "code": "Premiere Pro",
+      "name": "Adobe Premiere Pro",
+      "fullTitle": "Adobe Premiere Pro",
+      "icon": "🎬",
+      "format": "practice",
+      "description": "İki planı kes, okunaklı bir başlık ve ses ekle, geçişleri ayarla ve paylaşılabilir bir MP4 çıkar.",
+      "periods": [
+        {
+          "id": "uygulama",
+          "label": "Uygulamalar",
+          "badge": "7 konu · Adım adım",
+          "description": "Her konu için adımları izle, beklenen sonucu kontrol et ve aynı işi ipucuna bakmadan tekrar yap.",
+          "courseFile": "data/premiere-pro/uygulama.json"
+        }
+      ]
+    },
+    {
+      "id": "after-effects",
+      "code": "After Effects",
+      "name": "Adobe After Effects",
+      "fullTitle": "Adobe After Effects",
+      "icon": "✦",
+      "format": "practice",
+      "description": "Katmanlarla çalış, kar ve yağmur oluştur, yeşil perdeyi temizle, karakteri ve yıldızları hareketlendir.",
+      "periods": [
+        {
+          "id": "uygulama",
+          "label": "Uygulamalar",
+          "badge": "11 konu · Adım adım",
+          "description": "Her konu için adımları izle, beklenen sonucu kontrol et ve aynı işi ipucuna bakmadan tekrar yap.",
+          "courseFile": "data/after-effects/uygulama.json"
         }
       ]
     }
