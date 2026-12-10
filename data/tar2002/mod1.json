@@ -1,0 +1,1292 @@
+{
+  "id": "mod1",
+  "order": 1,
+  "priority": "vize_oncesi",
+  "title": "Osmanlı Çöküşü, Islahatlar ve Savaşlar",
+  "subtitle": "Sunum 1–3: Çöküş Nedenleri, Tanzimat, Meşrutiyetler, Fikir Akımları, Trablusgarp, Balkan ve I. Dünya Savaşı, Mondros",
+  "source_pdfs": [
+    "01_tar_2002_sunum.pdf",
+    "02_tar-2002_sunum.pdf",
+    "03_tar_2002_sunum.pdf"
+  ],
+  "estimated_minutes": 30,
+  "audio_file": "audio/tar2002/01_Osmanli_Islahat_Savaslar.mp3",
+  "podcast_title": "Bölüm 1: Osmanlı'nın Çöküşünden Mondros'a (Sunum 1–3)",
+  "podcast_script": [
+    {
+      "speaker": "Ahmet",
+      "text": "İlk üç sunum, Osmanlı'nın çöküş nedenlerini, ıslahat arayışlarını ve Mondros Mütarekesi'yle fiilen sona erişini kapsıyor. Süreç Avrupa'daki dört büyük dönüşümle başlıyor: Coğrafi Keşifler, Rönesans, Reform ve Fransız İhtilali."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Sınavda Coğrafi Keşifler iki etkide sorulur: İpek ve Baharat yollarının zayıflaması ve Yeni Dünya altınlarıyla oluşan fiyat devrimi. Bu enflasyon doğrudan tımar sistemini ve Osmanlı maliyesini sarstı."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Rönesans skolastik düşünceyi kırdı; Martin Luther'in bin beş yüz on yedide astığı doksan beş maddelik bildiriyle başlayan Reform ise Kilise tekelini sarstı ve eğitimin laikleşmesini gündeme taşıdı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Fransız İhtilali'nin Osmanlı'ya getirdiği fikirler slaytlarda üç kelimeyle özetlenir: hürriyet, eşitlik ve milliyet. Özellikle milliyetçilik, çok uluslu imparatorlukta Balkan isyanlarını ateşledi."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "İçeride tımar düzeninin bozulması ve on yedinci yüzyıl Celâli isyanları merkezi sarstı. Ekonomik bağımlılık ise bin beş yüz otuz altıda Fransa'ya verilen kapitülasyonlarla başlayıp on dokuzuncu yüzyılda hızlandı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Kritik ticari kırılma bin sekiz yüz otuz sekiz Baltalimanı Antlaşması'dır. Kavalalı Mehmet Ali Paşa krizinde İngiliz desteği için imzalandı, tekeller kaldırıldı ve Osmanlı yarı sömürgeye dönüştü."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Mali bağımlılık Kırım Savaşı'nda başladı. İlk fiilî dış borç dört Ağustos bin sekiz yüz elli dörtte Londra ve Paris borsalarından alındı; borçlar üretime gitmeyince bin sekiz yüz yetmiş beşte ödemeler durdu."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Tuzak nokta şurası: ilk dış borç girişimi bin yedi yüz seksen üçte Fas'tan yapıldı ama sonuçsuz kaldı. Mali iflasın sonucu ise bin sekiz yüz seksen bir Muharrem Kararnamesi ile kurulan Düyun-u Umumiye oldu."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Düyun-u Umumiye vergi gelirlerine el koyarken, bağlı kuruluşu Tütün Rejisi silahlı kolcularıyla köylüyü ezdi. Devlet bu çöküşü durdurmak için on yedinci yüzyıldan itibaren ıslahatlara girişti."
+    },
+    {
+      "speaker": "Emel",
+      "text": "On yedinci yüzyılda Koçi Bey Risalesi ve Köprülüler Batı'yı örnek almadı, Kanun-ı Kadim'e dönmeye çalıştı. Batı'nın teknik üstünlüğünün ilk kabulü ve ilk sivil reformlar Lale Devri'nde gerçekleşti."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Lale Devri, Pasarofça Antlaşması ile başlayıp Patrona Halil İsyanı ile bitti. Müteferrika matbaası kuruldu, ilk eser Vankulu Lügatı basıldı, Tulumbacı Ocağı açıldı, çiçek aşısı uygulandı ve Avrupa'ya geçici elçiler gönderildi."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Elçilik ayrımına dikkat: Paris'e giden Yirmisekiz Mehmed Çelebi Lale Devri'nin geçici elçisidir; Avrupa'ya ilk daimi elçiler ise Üçüncü Selim'in Nizam-ı Cedit döneminde gönderilmiştir."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Üçüncü Selim yetmiş iki maddelik programla Nizam-ı Cedit ordusunu, İrad-ı Cedit hazinesini ve Mühendishane-i Berr-i Hümayun'u kurdu ama Kabakçı Mustafa İsyanı ile tahttan indirildi. Köklü kurumsal reformu İkinci Mahmut yaptı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "İkinci Mahmut'ta iki dönüm noktası var: bin sekiz yüz sekiz Sened-i İttifak ayanlarla imzalanıp padişah yetkisini ilk kez sınırladı; bin sekiz yüz yirmi altı Vak'a-i Hayriye ise Yeniçeri Ocağı'nı kaldırıp Asâkir-i Mansure-i Muhammediye'yi kurdu."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Ayrıca bakanlıklar açıldı, tımar kaldırıldı, ilk nüfus sayımı yapıldı ve ilk resmi gazete Takvim-i Vekayi çıktı. Ardından üç Kasım bin sekiz yüz otuz dokuzda Sultan Abdülmecit döneminde Tanzimat Fermanı ilan edildi."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Tanzimat Fermanı'nda padişah hukukun üstünlüğünü kendi iradesiyle tanıdı. Ama sınav tuzağına düşmeyelim: Tanzimat'ta ifade özgürlüğü, siyasal haklar ve basın özgürlüğü yoktur. Bin sekiz yüz elli altı Islahat Fermanı ise bu eşitlik düzenini genişletti."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Parlamenter sisteme geçişi Yeni Osmanlılar hazırladı. Yirmi üç Aralık bin sekiz yüz yetmiş altıda, Tersane Konferansı'nın ilk günü Mithat Paşa öncülüğünde Kanun-ı Esasi ve Birinci Meşrutiyet ilan edildi; ertesi yıl Meclis-i Umumi açıldı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "İkinci Meşrutiyet, Resneli Niyazi Bey'in hareketi ve İttihat ve Terakki baskısıyla yirmi üç Temmuz bin dokuz yüz sekizde geldi. Beş Ekim kayıpları sık sorulur: Bosna-Hersek ilhak edildi, Bulgaristan bağımsız oldu ve Girit Yunanistan'a bağlandı."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Kurtuluş için dört fikir akımı doğdu: Osmanlıcılık ortak vatandaşlığı, İslamcılık İkinci Abdülhamit'te halife birliğini, Türkçülük önce dil-tarih çalışmalarını sonra İttihat ve Terakki siyasetini, Batıcılık ise aşırı ve ılımlı kollarıyla modernleşmeyi savundu."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Üçüncü sunumda savaşlar başlıyor. Bin dokuz yüz on birde İtalya Trablusgarp'a saldırdı. Mustafa Kemal, Mustafa Şerif takma adı ve gazeteci kimliğiyle Mısır üzerinden cepheye gidip Tobruk ve Derne'de direnişi örgütledi."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "İtalya On İki Ada'yı işgal edince ve Balkan Savaşı çıkınca on sekiz Ekim bin dokuz yüz on ikide Uşi Antlaşması imzalandı. Kuzey Afrika'daki son toprak gitti; On İki Ada geçici olarak İtalya'ya bırakıldı ama geri alınamadı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Birinci Balkan Savaşı'nda ilk saldıran devlet Karadağ'dı; denizde tek başarı Rauf Orbay'ın Hamidiye kruvazörü oldu. Londra Antlaşması'yla Midye-Enez hattının batısı, Girit ve bağımsız olan Arnavutluk kaybedildi."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Bu yenilgide Enver Paşa ve İttihatçılar Bab-ı Ali Baskını ile yönetime el koydu. Balkan devletleri Makedonya için birbirine düşünce İkinci Balkan Savaşı çıktı; Osmanlı fırsat bilip Edirne'yi kurtardı ve Meriç sınırına ulaştı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Saraybosna suikastıyla Birinci Dünya Savaşı patlayınca Osmanlı Almanya ile gizli ittifak imzaladı. Yavuz ve Midilli adlarını alan Goeben ile Breslau'nun Amiral Souchon komutasında Rus limanlarını bombalamasıyla savaşa girdi."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Cepheleri üç grupta ezberlemek gerekir. Taarruz cepheleri Kafkas ve Kanal'dır: Kafkas'ta Enver Paşa'nın Sarıkamış Harekâtı ağır kayıpla sonuçlandı; Kanal Cephesi ise dört yıl sürerek Osmanlı'nın en uzun cephesi oldu."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Savunma cepheleri Irak ve Çanakkale'dir. Irak'ta Kût'ül-Amâre'de General Townshend dahil on üç bini aşkın İngiliz askeri esir alındı. Çanakkale'de on sekiz Mart'ta Nusrat mayınları ve Seyit Onbaşı deniz zaferini, yirmi beş Nisan'dan itibaren Mustafa Kemal Conkbayırı ve Anafartalar'da kara zaferini kazandı."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Çanakkale Zaferi savaşı üç yıl uzattı, Rusya'ya yardım gitmesini önleyerek Bolşevik İhtilali'ni hızlandırdı ve Bulgaristan'ı İttifak safına çekti. Müttefiklere destek verilen yardım cepheleri ise Galiçya, Romanya ve Makedonya'dır."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Savaşta beş gizli paylaşım antlaşması yapıldı: İstanbul Boğazları Rusya'ya, Londra Antalya ve On İki Ada'yı İtalya'ya, Sykes-Picot Orta Doğu'yu İngiltere ve Fransa'ya, Petrograd Doğu Anadolu'yu Rusya'ya verdi. İzmir'i İtalya'ya vadeden Saint-Jean-de-Maurienne ise Bolşevik İhtilali yüzünden yürürlüğe girmedi."
+    },
+    {
+      "speaker": "Ahmet",
+      "text": "Wilson İlkeleri'nin on ikinci maddesi Türk çoğunluklu bölgelere egemenlik vadetti. Bulgaristan Selanik Ateşkesi ile çekilince Almanya bağı koptu ve Ahmet İzzet Paşa hükümeti adına Rauf Bey, otuz Ekim bin dokuz yüz on sekizde Agamemnon zırhlısında Mondros'u imzaladı."
+    },
+    {
+      "speaker": "Emel",
+      "text": "Sınavın en kritik iki maddesiyle bitirelim: Mondros'un yedinci maddesi güvenlik bahanesiyle her stratejik noktanın işgaline kapı açtı ve Musul böyle işgal edildi. Yirmi dördüncü madde ise Sivas, Erzurum, Harput, Diyarbakır, Bitlis ve Van'da Ermeni devleti projesine zemin hazırladı; Osmanlı Devleti fiilen sona erdi."
+    }
+  ],
+  "mindmap": {
+    "root": "Osmanlı'nın Son Yüzyılı ve I. Dünya Savaşı",
+    "branches": [
+      {
+        "title": "Osmanlı'nın Çöküş Nedenleri",
+        "tag": "15.–19. Yüzyıl",
+        "nodes": [
+          {
+            "label": "Coğrafi Keşifler ve Fiyat Devrimi",
+            "detail": "Ümit Burnu (1488–1498) ve Amerika'nın keşfiyle (1492) ticaret denizlere kaydı; İpek-Baharat yolları zayıfladı, Yeni Dünya altın ve gümüşü enflasyona yol açarak tımar düzenini bozdu.",
+            "source": "Sunum 01, s. 26–36"
+          },
+          {
+            "label": "Rönesans ve Protestan Reformu",
+            "detail": "Floransa'da doğan Rönesans skolastik düşünceyi kırdı; Martin Luther'in 31 Ekim 1517'deki 95 maddelik bildirisiyle başlayan Reform, Kilise tekelini zayıflatıp eğitimin laikleşmesini savundu.",
+            "source": "Sunum 01, s. 37–43"
+          },
+          {
+            "label": "Fransız İhtilali (1789)",
+            "detail": "14 Temmuz 1789 Bastille Hücumu ve İnsan ve Yurttaş Hakları Bildirisi ile yayılan 'Hürriyet, Eşitlik, Milliyet' ilkeleri çok uluslu Osmanlı'da ayrılıkçı hareketleri hızlandırdı.",
+            "source": "Sunum 01, s. 44–49"
+          },
+          {
+            "label": "Kapitülasyonlar ve 1838 Baltalimanı",
+            "detail": "1536'da Fransa'ya diplomasi aracı olarak verilen imtiyazlar, 1838 Baltalimanı Ticaret Antlaşması ile tüm tekellerin kaldırılmasıyla Osmanlı'yı yarı-sömürge açık pazara dönüştürdü.",
+            "source": "Sunum 01, s. 73–78"
+          },
+          {
+            "label": "Dış Borçlanma, Düyun-u Umumiye ve Reji",
+            "detail": "4 Ağustos 1854'te Kırım Savaşı için alınan ilk dış borç, 1875 iflasına ve 1881 Muharrem Kararnamesi ile Düyun-u Umumiye ile Tütün Rejisi'nin maliyeye el koymasına yol açtı.",
+            "source": "Sunum 01, s. 58–69"
+          },
+          {
+            "label": "Tımar Bozulması ve Celâli İsyanları",
+            "detail": "I. Murat'tan beri uygulanan dirlik/tımar sisteminin bozulması, ayanların güçlenmesi ve 17. yüzyıldaki Celâli ayaklanmaları merkez-taşra dengesini ve tarımsal üretimi sarstı.",
+            "source": "Sunum 01, s. 57, 88–91"
+          }
+        ]
+      },
+      {
+        "title": "Klasik Islahatlardan II. Mahmut'a",
+        "tag": "17.–19. Yüzyıl (1600–1839)",
+        "nodes": [
+          {
+            "label": "17. Yüzyıl Islahatları ve Köprülüler",
+            "detail": "Koçi Bey Risalesi (IV. Murat) ve Köprülüler Devri (1656–1683) Batı'yı örnek almadan 'Kanun-ı Kadim'e dönüşü hedefledi; II. Viyana bozgunuyla (1683) duraklama bitip gerileme başladı.",
+            "source": "Sunum 02, s. 2–9"
+          },
+          {
+            "label": "Lale Devri (1718–1730)",
+            "detail": "Pasarofça ile başlayıp Patrona Halil İsyanı ile bitti. Batı'nın teknik üstünlüğü ilk kez kabul edildi; Müteferrika matbaası (1727), Tulumbacı Ocağı (1720), çiçek aşısı (1717) ve geçici elçiler öne çıktı.",
+            "source": "Sunum 02, s. 20–39"
+          },
+          {
+            "label": "III. Selim ve Nizam-ı Cedit (1789–1807)",
+            "detail": "72 maddelik programla Nizam-ı Cedit ordusu, İrad-ı Cedit hazinesi, 1795 Mühendishane-i Berr-i Hümayun ve Avrupa'ya ilk daimi elçiler kuruldu; 1807 Kabakçı Mustafa İsyanı ile sona erdi.",
+            "source": "Sunum 02, s. 42–43"
+          },
+          {
+            "label": "Sened-i İttifak (7 Ekim 1808)",
+            "detail": "Alemdar Mustafa Paşa öncülüğünde II. Mahmut ile ayanlar arasında imzalandı. İlk Amme Hukuku Kaidesi ve Magna Carta benzeri belge olarak padişah otoritesini ilk kez sınırladı.",
+            "source": "Sunum 02, s. 48–49"
+          },
+          {
+            "label": "II. Mahmut Reformları ve Vak'a-i Hayriye",
+            "detail": "1826'da Yeniçeri Ocağı kaldırılıp Asâkir-i Mansure-i Muhammediye kuruldu; nezaretler, 1831 nüfus sayımı, Takvim-i Vekayi, tımarın ilgası ve modern okullar (kültür ikiliği) hayata geçirildi.",
+            "source": "Sunum 02, s. 51–57"
+          }
+        ]
+      },
+      {
+        "title": "Tanzimat, Meşrutiyetler ve Fikir Akımları",
+        "tag": "1839–1908",
+        "nodes": [
+          {
+            "label": "Tanzimat Fermanı (3 Kasım 1839)",
+            "detail": "Gülhane'de okunan fermanla hukukun üstünlüğü ve can-mal güvenliği tanındı, padişah yetkisini kendi sınırladı; ancak ifade, basın ve siyasal haklar metinde yer almadı.",
+            "source": "Sunum 02, s. 59–63"
+          },
+          {
+            "label": "Islahat Fermanı (18 Şubat 1856)",
+            "detail": "Kırım Savaşı sonrası müttefik devletlerin desteği ve baskısı ortamında ilan edildi; Tanzimat düzenini genişleterek tebaanın vatandaşlık bağlarını güçlendirmeyi amaçladı.",
+            "source": "Sunum 02, s. 64"
+          },
+          {
+            "label": "I. Meşrutiyet ve Kanun-ı Esasi (23 Aralık 1876)",
+            "detail": "Yeni Osmanlıların mücadelesi ve Mithat Paşa'nın girişimiyle Tersane Konferansı'nın ilk gününde ilan edildi; 1877'de Asya'nın ilk demokratik parlamentosu Meclis-i Umumi açıldı.",
+            "source": "Sunum 02, s. 65–67"
+          },
+          {
+            "label": "II. Meşrutiyet ve 5 Ekim 1908 Kayıpları",
+            "detail": "Resneli Niyazi Bey'in hareketi ve İttihat ve Terakki baskısıyla 23 Temmuz 1908'de ilan edildi; 5 Ekim'de Bosna-Hersek ilhak edildi, Bulgaristan bağımsız oldu ve Girit Yunanistan'a bağlandı.",
+            "source": "Sunum 02, s. 68–70"
+          },
+          {
+            "label": "Osmanlıcılık ve İslamcılık",
+            "detail": "Osmanlıcılık II. Mahmut ve Tanzimat'la doğup meşrutiyetlerde başarısız oldu; İslamcılık (Panislamizm) II. Abdülhamit'in devlet politikası oldu, İngiltere karşı çıkarken Almanya destekledi.",
+            "source": "Sunum 02, s. 72–74"
+          },
+          {
+            "label": "Türkçülük ve Batıcılık",
+            "detail": "Türkçülük dil-tarih çalışmalarıyla (Ahmet Vefik Paşa, Şemsettin Sami, Türk Yurdu) doğup İttihat ve Terakki ile bütünleşti; Batıcılık aşırı ve ılımlı kollarıyla Cumhuriyet'e uzandı.",
+            "source": "Sunum 02, s. 75–77"
+          }
+        ]
+      },
+      {
+        "title": "Trablusgarp ve Balkan Savaşları",
+        "tag": "1911–1913",
+        "nodes": [
+          {
+            "label": "Trablusgarp Savaşı (29 Eylül 1911)",
+            "detail": "1870'te birliğini kuran İtalya, Kuzey Afrika'daki son Osmanlı toprağına saldırdı. Mustafa Kemal, 'Mustafa Şerif' adıyla Mısır'dan geçip Tobruk ve Derne'de direnişi örgütleyerek binbaşılığa terfi etti.",
+            "source": "Sunum 03, s. 4–10, 35"
+          },
+          {
+            "label": "Uşi (Ouchy) Antlaşması (18 Ekim 1912)",
+            "detail": "Balkan Savaşı'nın çıkmasıyla imzalandı: Trablusgarp kaybedildi, dini bağ Halife ve Naibü's-Sultan ile sürdü; On İki Ada geçici olarak İtalya'ya bırakıldı ancak bir daha geri alınamadı.",
+            "source": "Sunum 03, s. 29–33"
+          },
+          {
+            "label": "I. Balkan Savaşı ve Londra Antlaşması",
+            "detail": "8 Ekim 1912'de Karadağ'ın ilk saldırısıyla başladı; Çatalca'ya çekilen Osmanlı 30 Mayıs 1913 Londra Antlaşması ile Midye-Enez'in batısını, Girit'i ve bağımsız olan Arnavutluk'u kaybetti.",
+            "source": "Sunum 03, s. 38–43"
+          },
+          {
+            "label": "Bab-ı Ali Baskını (1913)",
+            "detail": "Sadrazam Kamil Paşa'nın Edirne ve Kırklareli'nden vazgeçmesini gerekçe gösteren Enver Paşa önderliğindeki İttihatçılar hükümeti basarak yönetime tam olarak el koydu.",
+            "source": "Sunum 03, s. 47, 62"
+          },
+          {
+            "label": "II. Balkan Savaşı ve Sonrası Antlaşmalar",
+            "detail": "Bulgaristan'ın büyümesiyle çıkan çatışmada Osmanlı 23 Temmuz 1913'te Edirne'yi kurtarıp Meriç'te durdu; ardından İstanbul (Bulgaristan, Sırbistan) ve Atina (Yunanistan) antlaşmaları imzalandı.",
+            "source": "Sunum 03, s. 47–49"
+          }
+        ]
+      },
+      {
+        "title": "I. Dünya Savaşı ve Osmanlı Cepheleri",
+        "tag": "1914–1918",
+        "nodes": [
+          {
+            "label": "Savaşa Giriş: Goeben ve Breslau",
+            "detail": "28 Haziran 1914 Saraybosna suikastı sonrası 2 Ağustos'ta Almanya ile ittifak kuran Osmanlı, Yavuz ve Midilli'nin Amiral Souchon komutasında 29 Ekim 1914'te Rus limanlarını bombalamasıyla savaşa girdi.",
+            "source": "Sunum 03, s. 56, 62–68"
+          },
+          {
+            "label": "Kafkas Cephesi (Taarruz)",
+            "detail": "Enver Paşa'nın Kars-Batum'u alma hedefiyle başlattığı Sarıkamış Harekâtı (22 Aralık 1914–9 Ocak 1915) ~60.000 kayıpla sonuçlandı; Van Ermeni isyanı ve Doğu Anadolu'nun Rus işgali yaşandı.",
+            "source": "Sunum 03, s. 71"
+          },
+          {
+            "label": "Kanal Cephesi (Taarruz)",
+            "detail": "4. Ordu Komutanı Cemal Paşa yönetiminde Mısır'ı alma ve Hint yolunu kesme amacıyla açıldı. Osmanlı'nın 2. taarruz ve en uzun süren cephesi (1915–1918) oldu; Falih Rıfkı Atay'ın Zeytindağı eserine konu oldu.",
+            "source": "Sunum 03, s. 79–81"
+          },
+          {
+            "label": "Irak Cephesi ve Kût'ül-Amâre (Savunma)",
+            "detail": "Abadan petrolleri ve Hindistan güvenliği için Basra'ya çıkan İngilizler, 28–29 Nisan 1916'da Kût'ül-Amâre'de General Townshend dahil 13.399 esir verdi; 1917'de Bağdat düştü, 15 Kasım 1918'de Musul işgal edildi.",
+            "source": "Sunum 03, s. 75–78"
+          },
+          {
+            "label": "Çanakkale Deniz ve Kara Zaferi (Savunma)",
+            "detail": "18 Mart 1915'te Nusrat mayınları ve Seyit Onbaşı deniz zaferini getirdi; 25 Nisan'da Mustafa Kemal Conkbayırı ve Anafartalar'da kesin zafer kazandı. Savaş 3 yıl uzadı, Bolşevik İhtilali hızlandı.",
+            "source": "Sunum 03, s. 82–95"
+          },
+          {
+            "label": "Yardım Cepheleri",
+            "detail": "Almanya, Avusturya-Macaristan ve Bulgaristan'a destek vermek amacıyla Galiçya, Romanya ve Makedonya cephelerine Osmanlı birlikleri gönderildi; Bulgaristan çekilince bağlantılar koptu.",
+            "source": "Sunum 03, s. 96–98"
+          }
+        ]
+      },
+      {
+        "title": "Gizli Antlaşmalar, Wilson ve Mondros",
+        "tag": "1915–1918",
+        "nodes": [
+          {
+            "label": "İstanbul, Londra ve Petrograd",
+            "detail": "İstanbul Antlaşması (1915) Boğazları Rusya'ya, Londra (1915) Batı Anadolu/Antalya/On İki Ada'yı İtalya'ya, Petrograd Protokolü (1916) ise Doğu Anadolu'yu Rusya'ya bıraktı.",
+            "source": "Sunum 03, s. 102–107"
+          },
+          {
+            "label": "Sykes-Picot ve Saint-Jean-de-Maurienne",
+            "detail": "Sykes-Picot (16 Mayıs 1916) Orta Doğu'yu İngiltere ve Fransa arasında paylaştı; Saint-Jean-de-Maurienne (Nisan 1917) İzmir ve Antalya'yı İtalya'ya vadetti ancak Bolşevik İhtilali nedeniyle yürürlüğe girmedi.",
+            "source": "Sunum 03, s. 106–108"
+          },
+          {
+            "label": "Wilson İlkeleri (8 Ocak 1918)",
+            "detail": "ABD Başkanı Wilson'ın 14 ilkesi gizli diplomasinin sonunu, Milletler Cemiyeti'ni (14. madde) ve 12. maddede Osmanlı'nın Türk çoğunluklu bölgelerine egemenlik hakkını öngördü.",
+            "source": "Sunum 03, s. 109–110"
+          },
+          {
+            "label": "Mondros Mütarekesi (30 Ekim 1918)",
+            "detail": "Ahmet İzzet Paşa hükümeti adına Rauf Bey ile Amiral Calthorpe arasında Limni'deki HMS Agamemnon zırhlısında imzalandı; 25 maddeyle ordu terhis edilip Boğazlar ve ulaşım teslim edildi.",
+            "source": "Sunum 03, s. 111–114"
+          },
+          {
+            "label": "7. ve 24. Maddeler ile Fiilî Sona Eriş",
+            "detail": "7. madde güvenlik bahanesiyle her stratejik noktanın işgaline, 24. madde ise Vilayet-i Sitte'de (Sivas, Erzurum, Harput, Diyarbakır, Bitlis, Van) Ermeni devleti yolunu açan işgallere zemin hazırladı; Osmanlı fiilen sona erdi.",
+            "source": "Sunum 03, s. 114–115"
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "date": "31 Ekim 1517",
+      "title": "Martin Luther'in 95 Maddelik Bildirisi",
+      "detail": "Luther, Wittenberg Kalesi Kilisesi kapısına endüljans satışını protesto eden bildirisini asarak Protestan Reformu'nu başlattı.",
+      "importance": "medium",
+      "source": "Sunum 01, s. 43"
+    },
+    {
+      "date": "1536",
+      "title": "Fransa'ya Geniş Kapitülasyonların Verilmesi",
+      "detail": "Kanuni Sultan Süleyman, Habsburg tehdidine karşı Fransa Kralı I. François'ya gümrük kolaylığı ve konsolosluk yargı bağışıklığı tanıdı.",
+      "importance": "high",
+      "source": "Sunum 01, s. 73"
+    },
+    {
+      "date": "1699",
+      "title": "Karlofça Antlaşması",
+      "detail": "Amcazade Hüseyin Paşa'nın girişimiyle Avusturya, Venedik ve Lehistan ile imzalandı; Osmanlı batıda büyük çaplı ilk toprak kaybını yaşadı.",
+      "importance": "high",
+      "source": "Sunum 02, s. 12, 20"
+    },
+    {
+      "date": "21 Temmuz 1718",
+      "title": "Pasarofça Antlaşması ve Lale Devri'nin Başlaması",
+      "detail": "Avusturya ve Venedik ile imzalanan barışın ardından III. Ahmed döneminde Batı'nın teknik üstünlüğünün kabul edildiği Lale Devri (1718–1730) başladı.",
+      "importance": "high",
+      "source": "Sunum 02, s. 22–23"
+    },
+    {
+      "date": "31 Ocak 1729",
+      "title": "Müteferrika Matbaasında İlk Kitap: Vankulu Lügatı",
+      "detail": "1727'de kurulan ilk Türk matbaasında Cevheri'nin sözlüğünün çevirisi olan Vankulu Lügatı 500 adet basıldı.",
+      "importance": "medium",
+      "source": "Sunum 02, s. 28–30"
+    },
+    {
+      "date": "14 Temmuz 1789",
+      "title": "Bastille Hücumu ve Fransız İhtilali",
+      "detail": "Hürriyet, eşitlik ve milliyet fikirlerini dünyaya yayan ihtilal, çok uluslu Osmanlı İmparatorluğu'ndaki ayrılıkçı akımları derinden etkiledi.",
+      "importance": "high",
+      "source": "Sunum 01, s. 47, 49"
+    },
+    {
+      "date": "7 Ekim 1808",
+      "title": "Sened-i İttifak'ın İmzalanması",
+      "detail": "Alemdar Mustafa Paşa öncülüğünde II. Mahmut ile ayanlar arasında imzalandı; padişah otoritesini ilk kez sınırlayan Amme Hukuku Kaidesi oldu.",
+      "importance": "high",
+      "source": "Sunum 02, s. 48–49"
+    },
+    {
+      "date": "1826",
+      "title": "Vak'a-i Hayriye (Yeniçeri Ocağı'nın Kaldırılması)",
+      "detail": "II. Mahmut Yeniçeri Ocağı'nı kaldırarak yerine Asâkir-i Mansure-i Muhammediye ordusunu kurdu ve merkezî otoriteyi yeniden tesis etti.",
+      "importance": "high",
+      "source": "Sunum 02, s. 54"
+    },
+    {
+      "date": "1838",
+      "title": "Baltalimanı Ticaret Antlaşması",
+      "detail": "Kavalalı Mehmet Ali Paşa krizinde İngiltere'nin desteğini almak için imzalandı; tekeller kaldırıldı ve Osmanlı ekonomisi yarı-sömürgeleşti.",
+      "importance": "high",
+      "source": "Sunum 01, s. 74–76"
+    },
+    {
+      "date": "3 Kasım 1839",
+      "title": "Tanzimat Fermanı'nın İlanı",
+      "detail": "Sultan Abdülmecit döneminde Gülhane Parkı'nda okunan fermanla hukukun üstünlüğü kabul edildi ve anayasal düzene ilk adım atıldı.",
+      "importance": "high",
+      "source": "Sunum 02, s. 59, 62"
+    },
+    {
+      "date": "4 Ağustos 1854",
+      "title": "Kırım Savaşı'nda İlk Dış Borçlanma",
+      "detail": "Londra ve Paris borsalarında %6 faiz ve Mısır Vergisi teminatıyla 3 milyon sterlinlik tahvil satılarak ilk fiilî dış borç alındı.",
+      "importance": "high",
+      "source": "Sunum 01, s. 59"
+    },
+    {
+      "date": "18 Şubat 1856",
+      "title": "Islahat Fermanı'nın İlanı",
+      "detail": "Kırım Savaşı'nın ardından büyük müttefik devletlerin telkiniyle tebaanın eşitlik ve vatandaşlık statüsünü genişleten ferman yayımlandı.",
+      "importance": "medium",
+      "source": "Sunum 02, s. 64"
+    },
+    {
+      "date": "23 Aralık 1876",
+      "title": "I. Meşrutiyet ve Kanun-ı Esasi'nin İlanı",
+      "detail": "Tersane Konferansı'nın açıldığı gün Mithat Paşa öncülüğünde Osmanlı'nın ilk anayasası ilan edildi; 1877'de Meclis-i Umumi açıldı.",
+      "importance": "high",
+      "source": "Sunum 02, s. 65–67"
+    },
+    {
+      "date": "20 Aralık 1881",
+      "title": "Muharrem Kararnamesi ve Düyun-u Umumiye",
+      "detail": "II. Abdülhamit döneminde imzalanan kararnameyle devletin temel vergi gelirleri alacaklıların yönettiği Düyun-u Umumiye İdaresi'ne bırakıldı.",
+      "importance": "high",
+      "source": "Sunum 01, s. 65, 67"
+    },
+    {
+      "date": "23 Temmuz 1908",
+      "title": "II. Meşrutiyet'in İlanı",
+      "detail": "İttihat ve Terakki Cemiyeti'nin baskısıyla Kanun-ı Esasi yeniden yürürlüğe girdi; 5 Ekim 1908'de Bosna-Hersek, Bulgaristan ve Girit kaybedildi.",
+      "importance": "high",
+      "source": "Sunum 02, s. 68"
+    },
+    {
+      "date": "18 Ekim 1912",
+      "title": "Uşi (Ouchy) Antlaşması",
+      "detail": "Trablusgarp Savaşı sona erdi; Osmanlı Kuzey Afrika'daki son toprağını kaybetti, On İki Ada geçici olarak İtalya'ya bırakıldı.",
+      "importance": "high",
+      "source": "Sunum 03, s. 29–30"
+    },
+    {
+      "date": "30 Mayıs 1913",
+      "title": "Londra Barış Antlaşması (I. Balkan Savaşı Sonu)",
+      "detail": "Osmanlı, Midye-Enez hattının batısını ve Girit'i kaybetti; Arnavutluk bağımsız oldu. II. Balkan Savaşı'nda 23 Temmuz 1913'te Edirne geri alındı.",
+      "importance": "high",
+      "source": "Sunum 03, s. 43, 47"
+    },
+    {
+      "date": "29 Ekim 1914",
+      "title": "Yavuz ve Midilli'nin Rus Limanlarını Bombalaması",
+      "detail": "Amiral Souchon komutasındaki Osmanlı donanmasının Karadeniz baskınıyla Osmanlı Devleti I. Dünya Savaşı'na İttifak safında girdi.",
+      "importance": "high",
+      "source": "Sunum 03, s. 64"
+    },
+    {
+      "date": "18 Mart 1915",
+      "title": "Çanakkale Deniz Zaferi",
+      "detail": "Nusrat Mayın Gemisi'nin 26 mayını ve Türk topçusunun (Seyit Onbaşı) direnişiyle İtilaf donanması ağır kayıp vererek geri çekildi.",
+      "importance": "high",
+      "source": "Sunum 03, s. 89"
+    },
+    {
+      "date": "30 Ekim 1918",
+      "title": "Mondros Ateşkes Antlaşması",
+      "detail": "HMS Agamemnon zırhlısında Rauf Bey ile Amiral Calthorpe arasında imzalanan 25 maddelik mütareke ile Osmanlı Devleti fiilen sona erdi.",
+      "importance": "high",
+      "source": "Sunum 03, s. 111–115"
+    }
+  ],
+  "comparison_tables": [
+    {
+      "title": "Tanzimat Fermanı, Islahat Fermanı ve I. Meşrutiyet",
+      "subtitle": "Anayasal düzene geçiş aşamaları ve sınavda en çok karıştırılan sınırlar",
+      "headers": [
+        "Ölçüt",
+        "Tanzimat Fermanı (3 Kasım 1839)",
+        "Islahat Fermanı (18 Şubat 1856)",
+        "I. Meşrutiyet / Kanun-ı Esasi (23 Aralık 1876)"
+      ],
+      "rows": [
+        [
+          "Padişah / Öncüler",
+          "Sultan Abdülmecit, Mustafa Reşit Paşa",
+          "Sultan Abdülmecit (müttefik büyük devletlerin destek/baskısıyla)",
+          "II. Abdülhamit, Mithat Paşa ve Yeni Osmanlılar (Namık Kemal, Ziya Paşa, Ali Suavi)"
+        ],
+        [
+          "İlan Gerekçesi",
+          "İç huzursuzlukları ve dış baskıları aşarak Avrupa devletlerinin desteğini sağlamak",
+          "Kırım Savaşı sonrası Tanzimat düzenini güçlendirip vatandaşlık bağlarını genişletmek",
+          "Balkan isyanları için toplanan Tersane Konferansı'nda Avrupa müdahalesini önlemek"
+        ],
+        [
+          "Hukuki Nitelik",
+          "Padişahın tek taraflı fermanı; kanun üstünlüğünü kendi iradesiyle kabul etti",
+          "Padişahın tek taraflı fermanı; tebaa haklarını ve düzenlemeleri genişletti",
+          "Osmanlı'nın ilk yazılı anayasası ve Asya'daki ilk demokratik parlamentosu (Meclis-i Umumi)"
+        ],
+        [
+          "Siyasal Haklar ve Sınırlar",
+          "İfade özgürlüğü, siyasal haklar ve basın özgürlüğü YOKTUR",
+          "Parlamento veya halkın yönetime katılımı yoktur; eşitlik ikilikleri derinleştirdi",
+          "Halk ilk kez sınırlı da olsa Meclis-i Mebusan aracılığıyla temsil hakkı kazandı"
+        ],
+        [
+          "Sınav İpucu",
+          "Anayasal düzene ilk aşama, Osmanlıcılığın başlangıcı; açık mahkeme yönüyle Magna Carta'ya benzer",
+          "1856 Paris Barışı / Kırım Savaşı bağlamıyla doğrudan ilişkilidir",
+          "Tersane Konferansı'nın ilk günü top atışlarıyla Saffet Paşa tarafından duyuruldu"
+        ]
+      ]
+    },
+    {
+      "title": "Osmanlı'yı Kurtarma Amaçlı Dört Fikir Akımı",
+      "subtitle": "Hangi akım ne zaman doğdu, kim savundu, nasıl sonuçlandı?",
+      "headers": [
+        "Fikir Akımı",
+        "Temel Amaç",
+        "Öncüleri / Temsilcileri",
+        "Kritik Gelişme ve Sonuç"
+      ],
+      "rows": [
+        [
+          "Osmanlıcılık",
+          "Din, dil ve mezhep farkı gözetmeden tüm tebaayı ortak Osmanlı kimliğinde birleştirmek",
+          "II. Mahmut (ilk ifade), Yeni Osmanlılar (Namık Kemal, Ziya Paşa, Ali Suavi)",
+          "Tanzimat'la gelişti, Kanun-ı Esasi'ye girdi; iki meşrutiyet denemesi ve Balkan kayıplarıyla başarısız oldu"
+        ],
+        [
+          "İslamcılık (Panislamizm)",
+          "İmparatorluğun bütünlüğünü din birliği, teokratik yapı ve Halife etrafında korumak",
+          "Abdülaziz devrinde başladı; II. Abdülhamit devlet politikası yaptı",
+          "Hicaz Demiryolu ve elçilerle yayıldı; İngiltere karşı çıktı, Almanya (II. Wilhelm) destekledi; I. Dünya Savaşı cihadında sonuç vermedi"
+        ],
+        [
+          "Türkçülük",
+          "Dil, tarih ve edebiyat temelinde Türklük bilincini geliştirerek ulusal dayanışma kurmak",
+          "Ahmet Vefik Paşa, Süleyman Paşa, Şemsettin Sami; Türk Yurdu çevresi (Ziya Gökalp, Yusuf Akçura, Fuad Köprülü)",
+          "II. Abdülhamit devrinde devlet politikası yapılmadı; II. Meşrutiyet ve Balkan Savaşları sonrası İttihat ve Terakki ile bütünleşti"
+        ],
+        [
+          "Batıcılık",
+          "Batı'nın bilim, teknik ve kurumsal ilerleyişini alarak çöküşü durdurmak",
+          "18. yy sonu ıslahatçıları; son dönemde aşırı ve ılımlı Batıcı aydınlar",
+          "Başta askeri ve taklitçi kaldı; sonradan siyasal içerik kazanıp Cumhuriyet Türkiye'sinde yeni boyutlar aldı"
+        ]
+      ]
+    },
+    {
+      "title": "I. Dünya Savaşı'nda Osmanlı Cepheleri",
+      "subtitle": "Taarruz, Savunma ve Yardım cephelerinin net ayrımı",
+      "headers": [
+        "Cephe / Türü",
+        "Temel Amaç",
+        "Kritik Olaylar ve Komutanlar",
+        "Sonuç / Sınav Notu"
+      ],
+      "rows": [
+        [
+          "Kafkas (Taarruz)",
+          "1878'de kaybedilen Kars-Batum'u geri almak ve Türk dünyasıyla temas kurmak",
+          "Enver Paşa, Sarıkamış Harekâtı (22 Aralık 1914–9 Ocak 1915, ~60.000 kayıp), 15 Nisan 1915 Van Ermeni ayaklanması",
+          "Ruslar Van, Erzurum, Trabzon, Erzincan'ı işgal etti"
+        ],
+        [
+          "Kanal (Taarruz)",
+          "Mısır'ı İngilizlerden geri almak ve İngiltere'nin Hint sömürge yolunu kesmek",
+          "4. Ordu Komutanı Cemal Paşa; I. Kanal (Ocak 1915) ve II. Kanal (Temmuz 1916, Kress von Kressenstein)",
+          "Osmanlı'nın 2. taarruz ve en uzun süren (4 yıl) cephesi; Falih Rıfkı Atay'ın Zeytindağı eserine konu oldu"
+        ],
+        [
+          "Irak (Savunma)",
+          "İngilizlerin Abadan petrollerini koruma, Hindistan güvenliği ve Rusya ile birleşme planını durdurmak",
+          "Selman-ı Pak zaferi, Kût'ül-Amâre Zaferi (28–29 Nisan 1916, Halil Paşa, General Townshend dahil 13.399 esir)",
+          "11 Mart 1917'de Bağdat düştü; Musul Mondros sonrası 15 Kasım 1918'de 7. maddeyle işgal edildi"
+        ],
+        [
+          "Çanakkale (Savunma)",
+          "Boğazları ve İstanbul'u savunmak; İtilaf'ın Rusya'ya yardım ulaştırmasını engellemek",
+          "Churchill planı; 18 Mart 1915 (Nusrat 26 mayın, Seyit Onbaşı), 25 Nisan kara çıkarması, Mustafa Kemal (57. Alay, Anafartalar)",
+          "Kesin Türk zaferi; savaş 3 yıl uzadı, Bolşevik İhtilali hızlandı, Bulgaristan İttifak'a katıldı"
+        ],
+        [
+          "Galiçya, Romanya, Makedonya (Yardım)",
+          "Almanya, Avusturya-Macaristan ve Bulgaristan'a destek sağlamak ve demiryolu güvenliğini korumak",
+          "Galiçya (Krasnik, Komarow, Gnila Lipa, Rawa Ruska), Romanya (Dobruca, Bükreş, Tuna), Makedonya (Sırbistan hattı)",
+          "Bulgaristan'ın 29 Eylül 1918 Selanik Ateşkesi ile çekilmesi üzerine Almanya ile kara bağı koptu"
+        ]
+      ]
+    },
+    {
+      "title": "I. Dünya Savaşı Gizli Paylaşım Antlaşmaları",
+      "subtitle": "İmzacı devletler, paylaşılan bölgeler ve yürürlüğe girmeyen antlaşma",
+      "headers": [
+        "Antlaşma ve Tarih",
+        "İmzacı Devletler",
+        "Paylaşılan Osmanlı Toprakları",
+        "Kritik Sınav Detayı"
+      ],
+      "rows": [
+        [
+          "İstanbul / Boğazlar (18 Mart–10 Nisan 1915)",
+          "İngiltere, Fransa, Rusya",
+          "İstanbul ile İstanbul ve Çanakkale Boğazları Rusya'ya bırakıldı",
+          "Rusya'yı İtilaf safında tutmak için yapılan ilk büyük gizli antlaşmadır"
+        ],
+        [
+          "Londra Antlaşması (26 Nisan 1915)",
+          "İngiltere, Fransa, Rusya, İtalya",
+          "İtalya'ya Avlonya, On İki Ada, Batı Anadolu, Antalya, Konya ve Trablusgarp hakları",
+          "İtalya bu antlaşma üzerine 3 Mayıs 1915'te İttifak'tan ayrılıp 23 Mayıs'ta İtilaf safında savaşa girdi"
+        ],
+        [
+          "Petrograd Protokolü (Mart 1916)",
+          "İngiltere, Fransa, Rusya",
+          "Rusya'ya Boğazlar + Trabzon'un batısından Van, Bitlis, Muş, Siirt, Fırat ve Cizre'ye kadar Doğu Anadolu",
+          "Rusya bunun karşılığında İngiltere ve Fransa'nın Sykes-Picot Orta Doğu paylaşımını onayladı"
+        ],
+        [
+          "Sykes-Picot (16 Mayıs 1916)",
+          "İngiltere, Fransa (Ekim 1916 Rus onayı)",
+          "Osmanlı'nın Orta Doğu topraklarının İngiltere ve Fransa arasında paylaşılması",
+          "Kût'ül-Amâre yenilgisinden 17 gün sonra gizlice imzalandı"
+        ],
+        [
+          "Saint-Jean-de-Maurienne (19–21 Nisan 1917)",
+          "İngiltere, Fransa, İtalya",
+          "İtalya'ya Mersin hariç Antalya, Konya, Aydın ve İzmir vadedildi",
+          "Rus onayına bağlıydı; Bolşevik İhtilali nedeniyle HİÇ YÜRÜRLÜĞE GİRMEDİ"
+        ]
+      ]
+    }
+  ],
+  "key_cheat_points": [
+    {
+      "label": "17. Yüzyıl Islahatları vs. Lale Devri",
+      "text": "17. yüzyıl ıslahatları (Genç Osman, IV. Murat/Koçi Bey, Köprülüler) Batı'yı örnek almadan 'Kanun-ı Kadim'e dönmeyi amaçladı. Lale Devri'nde (1718–1730) ise Osmanlı ilk kez Batı'nın teknik üstünlüğünü resmen kabul etti ve ilk kez askeri alan dışında sivil reformlara yöneldi.",
+      "trap": "Sınavda 'Lale Devri'nde askeri ıslahatlar ön plandadır' şıkkı klasik çeldiricidir; Lale Devri sivil-kültürel yenilik dönemidir, Yeniçeri'den kurulan Tulumbacı Ocağı bile itfaiye teşkilatıdır."
+    },
+    {
+      "label": "Geçici Elçilik vs. Daimi Elçilik",
+      "text": "Avrupa'ya ilk geçici elçiler Lale Devri'nde III. Ahmed döneminde (1720 Paris'e Yirmisekiz Mehmed Çelebi; ayrıca Viyana, İran, Rusya) gönderildi. İlk daimi (sürekli) elçilikler ise III. Selim'in Nizam-ı Cedit döneminde açıldı.",
+      "trap": "Yirmisekiz Mehmed Çelebi'yi ilk daimi elçi diye işaretlemeyin; daimi elçilikler III. Selim dönemine aittir."
+    },
+    {
+      "label": "İlk Dış Borç Girişimi vs. İlk Fiilî Dış Borç",
+      "text": "Osmanlı ilk dış borç girişimini 1783'te Fas'tan yapmış ancak sonuçsuz kalmıştır. Fiilen alınan ilk dış borç, Kırım Savaşı sırasında 4 Ağustos 1854'te Londra ve Paris borsalarından %6 faiz ve Mısır Vergisi karşılığında alınan 3 milyon sterlinlik borçtur.",
+      "trap": "1854 Kırım Savaşı borcunu 1881 Muharrem Kararnamesi veya 1838 Baltalimanı Antlaşması ile karıştırmayın."
+    },
+    {
+      "label": "Düyun-u Umumiye ve Tütün Rejisi",
+      "text": "1881 Muharrem Kararnamesi ile kurulan Düyun-u Umumiye, 1912'de 8.931 memurla Osmanlı maliyesinden (5.472) daha büyük hale geldi. Bağlı kuruluşu Tütün Rejisi'nin silahlı 'kolcuları' ~20 bin köylüyü öldürdü (Çökertme türküsü). Düyun-u Umumiye Lozan'da kaldırıldı, Reji 1925'te devletleştirildi (TEKEL).",
+      "trap": "Düyun-u Umumiye'nin kuruluşunu Tanzimat veya Abdülmecit dönemine bağlamayın; II. Abdülhamit döneminde 1881 Muharrem Kararnamesi ile kuruldu."
+    },
+    {
+      "label": "Sened-i İttifak (1808) ve Magna Carta",
+      "text": "7 Ekim 1808'de Alemdar Mustafa Paşa öncülüğünde II. Mahmut ile ayanlar arasında imzalanan Sened-i İttifak, padişahın mutlak otoritesini ilk kez sınırlayan ve Türk tarihinin ilk 'Amme Hukuku Kaidesi' sayılan belgedir; bu yönüyle İngiliz Magna Carta'sına benzetilir.",
+      "trap": "Sened-i İttifak bir anayasa değildir ve halkın katılımıyla değil ayanlarla imzalanmıştır; Alemdar Mustafa Paşa'nın 16 Kasım 1808'de ölümüyle uygulanamamıştır."
+    },
+    {
+      "label": "Tanzimat Fermanı'nda Yer ALMAYAN Haklar",
+      "text": "3 Kasım 1839 Tanzimat Fermanı can-mal-namus güvenliği, yasa önünde eşitlik, yargılanmadan cezalandırılmama, gelire göre vergi ve mülkiyet hakkını getirdi. Ancak ifade özgürlüğü, siyasal haklar ve basın özgürlüğü fermanda yer almadı.",
+      "trap": "'Tanzimat Fermanı ile halk yönetime katılmıştır / basın özgürlüğü tanınmıştır' ifadeleri kesinlikle yanlıştır."
+    },
+    {
+      "label": "Osmanlı Basın Tarihinin Üç Eşiği",
+      "text": "1831 Takvim-i Vekayi (II. Mahmut) ilk resmi gazete; 1840 Ceride-i Havadis ilk yarı resmi Türkçe gazete; 1860 Tercüman-ı Ahval (Agâh Efendi ve Şinasi) ilk özel Türkçe gazetedir. 1862 Tasvir-i Efkâr ise Yeni Osmanlıların sözcüsü olmuştur.",
+      "trap": "İlk özel gazete sorulduğunda Takvim-i Vekayi'yi değil, Tercüman-ı Ahval'i seçin."
+    },
+    {
+      "label": "II. Meşrutiyet ve 5 Ekim 1908 Üçlü Kaybı",
+      "text": "23 Temmuz 1908'de Resneli Niyazi Bey'in hareketi ve İttihat ve Terakki baskısıyla II. Meşrutiyet ilan edildi. Oluşan otorite boşluğunda 5 Ekim 1908'de Avusturya Bosna-Hersek'i ilhak etti, Bulgaristan bağımsızlığını ilan etti ve Girit Yunanistan'a bağlandı.",
+      "trap": "Arnavutluk'un bağımsızlığı 1908'de değil, I. Balkan Savaşı sonrası 30 Mayıs 1913 Londra Antlaşması ile kabul edilmiştir."
+    },
+    {
+      "label": "Uşi Antlaşması ve On İki Ada Tuzağı",
+      "text": "18 Ekim 1912 Uşi Antlaşması (İtalyan tarihinde Lozan/Ouchy) ile Osmanlı Kuzey Afrika'daki son toprağını kaybetti. On İki Ada, Balkan Savaşları bitene kadar geçici olarak İtalya'ya bırakıldı ama hiç geri verilmedi ve II. Dünya Savaşı sonunda Yunanistan'a geçti.",
+      "trap": "On İki Ada'nın Uşi Antlaşması'yla doğrudan Yunanistan'a verildiğini söyleyen şıklar tuzaktır; geçici olarak İtalya'ya bırakılmıştır."
+    },
+    {
+      "label": "Balkan Savaşları'nda İki Kritik Ayrım",
+      "text": "I. Balkan Savaşı'nda Osmanlı'ya ilk saldıran devlet Karadağ'dır; denizde tek başarı Rauf Orbay'ın Hamidiye kruvazörüdür; Londra Antlaşması'nda sınır Midye-Enez oldu. II. Balkan Savaşı'nda Osmanlı fırsat bilip 23 Temmuz 1913'te Edirne'yi geri aldı ve sınır Meriç Nehri'ne çekildi.",
+      "trap": "Edirne'nin geri alınması I. Balkan'da değil, Bab-ı Ali Baskını sonrası II. Balkan Savaşı sırasında gerçekleşmiştir."
+    },
+    {
+      "label": "I. Dünya Savaşı Cepheleri ve Gizli Antlaşmalar",
+      "text": "Taarruz cepheleri sadece Kafkas ve Kanal'dır (en uzun süren cephe Kanal!). Yardım cepheleri Galiçya, Romanya, Makedonya'dır. Gizli antlaşmalardan Saint-Jean-de-Maurienne (Nisan 1917), Rus onayı şartı Bolşevik İhtilali nedeniyle gerçekleşemediği için hiç yürürlüğe girmemiştir.",
+      "trap": "Irak ve Çanakkale taarruz değil savunma cephesidir; Sykes-Picot İngiltere-Fransa arasında Orta Doğu'yu, Petrograd ise Doğu Anadolu'yu Rusya'ya verir."
+    },
+    {
+      "label": "Mondros'un 7. ve 24. Maddeleri",
+      "text": "30 Ekim 1918 Mondros Mütarekesi'nin 7. maddesi İtilaf Devletleri'ne güvenlik bahanesiyle her stratejik noktayı işgal hakkı verdi (Musul 15 Kasım 1918'de bu maddeyle işgal edildi). 24. madde ise Vilayet-i Sitte'de (Sivas, Erzurum, Harput, Diyarbakır, Bitlis, Van) karışıklık çıkarsa işgal yetkisi tanıyarak Ermeni devleti projesini amaçladı.",
+      "trap": "Trabzon veya Kars, Mondros 24. maddedeki altı vilayet (Vilayet-i Sitte) listesinde YOKTUR! Altı vilayeti 'BES-D-E-V' (Bitlis, Erzurum, Sivas, Diyarbakır, Elazığ/Harput, Van) şeklinde kodlayın."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "m1_fc1",
+      "topic": "Çöküş Nedenleri – Coğrafi Keşifler",
+      "front": "Coğrafi Keşifler'in Osmanlı ekonomisi üzerindeki 'fiyat devrimi' (price revolution) etkisi nedir?",
+      "back": "Yeni Dünya'dan Avrupa'ya taşınan büyük miktardaki altın ve gümüş Osmanlı piyasalarına sızarak paranın değerini düşürdü, enflasyonu artırdı ve tımar sistemine dayalı mali yapıyı bozdu.",
+      "hint": "Amerika'dan gelen değerli madenlerin para değerine ve tımara etkisi.",
+      "source": "Sunum 01, s. 36"
+    },
+    {
+      "id": "m1_fc2",
+      "topic": "Çöküş Nedenleri – Reform",
+      "front": "Martin Luther'in Protestan Reformu'nu resmen başlattığı olay nedir ve ne zaman gerçekleşti?",
+      "back": "31 Ekim 1517'de Wittenberg Kalesi Kilisesi kapısına, affedilme sertifikalarına (endüljans) karşı çıkan 95 maddelik bildiriyi asmasıyla Protestan Reformu resmen başladı.",
+      "hint": "Endüljans satışı, Wittenberg ve 95 madde.",
+      "source": "Sunum 01, s. 43"
+    },
+    {
+      "id": "m1_fc3",
+      "topic": "Çöküş Nedenleri – Fransız İhtilali",
+      "front": "Fransız İhtilali'nin Osmanlı Devleti'ne getirdiği fikirler slaytlarda hangi üç kelimeyle özetlenmiştir?",
+      "back": "Hürriyet – Eşitlik – Milliyet.",
+      "hint": "Üç temel siyasal kavram; sonuncusu Balkan isyanlarını tetikledi.",
+      "source": "Sunum 01, s. 49"
+    },
+    {
+      "id": "m1_fc4",
+      "topic": "Ekonomi – Kapitülasyonlar",
+      "front": "Osmanlı'da kapitülasyonların en kritik dönüm noktası sayılan antlaşma hangisidir ve hangi amaçla verilmiştir?",
+      "back": "1536 yılında Kanuni Sultan Süleyman tarafından Fransa Kralı I. François'ya verilen kapitülasyonlardır; İspanya ve Habsburg tehdidine karşı Fransa ile ittifak kurma diplomasisinin aracıydı.",
+      "hint": "1536 yılı, Kanuni ve Fransa.",
+      "source": "Sunum 01, s. 73"
+    },
+    {
+      "id": "m1_fc5",
+      "topic": "Ekonomi – Baltalimanı Antlaşması",
+      "front": "1838 Baltalimanı Ticaret Antlaşması hangi siyasi kriz ortamında imzalandı ve Osmanlı ekonomisine temel etkisi ne oldu?",
+      "back": "Mısır Valisi Kavalalı Mehmet Ali Paşa isyanı ve Rus müdahalesi korkusu ortamında İngiltere'nin desteğini almak için imzalandı; tüm tekeller kaldırıldı ve Osmanlı ekonomisi yarı-sömürge açık pazara dönüştü.",
+      "hint": "Kavalalı krizi + İngiliz tüccarlarına tüm pazarların açılması.",
+      "source": "Sunum 01, s. 75–76"
+    },
+    {
+      "id": "m1_fc6",
+      "topic": "Maliye – İlk Dış Borç",
+      "front": "Osmanlı Devleti fiilen ilk dış borcunu ne zaman, hangi savaş için ve hangi teminatla aldı?",
+      "back": "4 Ağustos 1854'te Kırım Savaşı'nın finansmanı için Londra ve Paris borsalarından %80 ihraç bedeli, %6 faiz ve 300.000 Osmanlı lirası tutarındaki Mısır Vergisi karşılığında 3 milyon sterlin borç aldı.",
+      "hint": "Kırım Savaşı, 1854 ve Mısır Vergisi.",
+      "source": "Sunum 01, s. 59"
+    },
+    {
+      "id": "m1_fc7",
+      "topic": "Maliye – Düyun-u Umumiye ve Reji",
+      "front": "1881 Muharrem Kararnamesi ile kurulan Düyun-u Umumiye ve Tütün Rejisi ne zaman ve nasıl sona erdi?",
+      "back": "Düyun-u Umumiye İdaresi Lozan Antlaşması ile kaldırıldı; kendi silahlı kolcularına sahip olan Tütün Rejisi ise 1925 yılında devletleştirilerek T.C. İnhisarlar İdaresi'ne (TEKEL) dönüştürüldü.",
+      "hint": "Lozan (1923) ve 1925 devletleştirme.",
+      "source": "Sunum 01, s. 65, 69"
+    },
+    {
+      "id": "m1_fc8",
+      "topic": "Kurumlar – Osmanlı Bankası",
+      "front": "Osmanlı Bankası ne zaman kuruldu ve hangi fermanla devlet bankası statüsü kazandı?",
+      "back": "24 Mayıs 1856'da Kraliçe Victoria'nın fermanıyla Galata Saint Pierre Han'da 'Ottoman Bank' adıyla kuruldu; 4 Şubat 1863'te Sultan Abdülaziz'in fermanıyla 'Bank-ı Osmanî-i Şahane' adını alarak devlet bankası oldu.",
+      "hint": "1856 kuruluş, 1863 Abdülaziz fermanı.",
+      "source": "Sunum 01, s. 81"
+    },
+    {
+      "id": "m1_fc9",
+      "topic": "Toprak Düzeni – Tımar Sistemi",
+      "front": "Osmanlı'da gerçek anlamıyla hangi padişah döneminde uygulanan tımar sistemi hangi Selçuklu kurumunun devamıdır?",
+      "back": "Büyük Selçuklu veziri Nizamülmülk'ün başlattığı 'ikta' sisteminin devamıdır ve Osmanlı'da gerçek anlamıyla I. Murat (1362–1389) döneminde uygulanmıştır.",
+      "hint": "Nizamülmülk'ün sistemi ve I. Murat.",
+      "source": "Sunum 01, s. 88"
+    },
+    {
+      "id": "m1_fc10",
+      "topic": "Islahatlar – 17. Yüzyıl ve Koçi Bey",
+      "front": "Sultan IV. Murat'a devletin aksaklıklarını tespit eden ilk raporu kim sundu ve 17. yüzyıl ıslahatlarının temel anlayışı neydi?",
+      "back": "Koçi Bey (Koçi Bey Risalesi) sundu. 17. yüzyıl ıslahatları Batı'yı örnek almak yerine 'Kanun-ı Kadim'e (eski düzene) dönmeyi amaçlayan, devlet eliyle ve kişilere bağlı kalıcı olmayan girişimlerdi.",
+      "hint": "Kanun-ı Kadim anlayışı ve ilk ıslahat raporu.",
+      "source": "Sunum 02, s. 3–4"
+    },
+    {
+      "id": "m1_fc11",
+      "topic": "Islahatlar – Lale Devri",
+      "front": "Lale Devri'nin başlangıç ve bitiş olayları nelerdir; bu dönemin ıslahat tarihindeki en özgün yönü nedir?",
+      "back": "1718 Pasarofça Antlaşması ile başlayıp 1730 Patrona Halil İsyanı ile bitti. Osmanlı ilk kez Batı'nın teknik üstünlüğünü resmen kabul etti ve ilk kez askeri alan dışında (matbaa, sivil mimari, çiçek aşısı, itfaiye) reformlara yöneldi.",
+      "hint": "Pasarofça–Patrona Halil arası ve sivil reform ilki.",
+      "source": "Sunum 02, s. 22"
+    },
+    {
+      "id": "m1_fc12",
+      "topic": "Islahatlar – III. Selim / Nizam-ı Cedit",
+      "front": "III. Selim'in Nizam-ı Cedit döneminin öne çıkan başlıca yenilikleri nelerdir ve dönem hangi olayla sona erdi?",
+      "back": "72 maddelik program, Nizam-ı Cedit Ocağı, İrad-ı Cedit Hazinesi, Selimiye ve Levent kışlaları, 1795 Mühendishane-i Berr-i Hümayun, Avrupa'ya daimi elçiler ve Matbaa-i Amire; 1807 Kabakçı Mustafa İsyanı ile sona erdi.",
+      "hint": "İrad-ı Cedit, daimi elçiler ve 1807 isyanı.",
+      "source": "Sunum 02, s. 43"
+    },
+    {
+      "id": "m1_fc13",
+      "topic": "Islahatlar – Sened-i İttifak",
+      "front": "7 Ekim 1808 Sened-i İttifak kimler arasında imzalandı ve Türk hukuk tarihindeki önemi nedir?",
+      "back": "Alemdar Mustafa Paşa öncülüğünde II. Mahmut ile ayanlar arasında imzalandı. İlk 'Amme Hukuku Kaidesi' sayılır, padişahın mutlak otoritesini ilk kez sınırlandırdığı için İngiliz Magna Carta'sına benzetilir.",
+      "hint": "II. Mahmut + ayanlar + Magna Carta.",
+      "source": "Sunum 02, s. 48–49"
+    },
+    {
+      "id": "m1_fc14",
+      "topic": "Islahatlar – II. Mahmut Dönemi",
+      "front": "Vak'a-i Hayriye (1826) nedir ve II. Mahmut döneminde kurulan yeni düzenli ordunun adı nedir?",
+      "back": "Yeniçeri Ocağı'nın kaldırılması olayıdır; yerine Osmanlı'nın ilk milli ordusu sayılan Asâkir-i Mansure-i Muhammediye kurulmuş ve padişah yönetime yeniden egemen olmuştur.",
+      "hint": "1826 Yeniçeri Ocağı'nın ilgası.",
+      "source": "Sunum 02, s. 54"
+    },
+    {
+      "id": "m1_fc15",
+      "topic": "Tanzimat Fermanı",
+      "front": "Tanzimat Fermanı'nda (3 Kasım 1839) YER ALMAYAN üç temel hak ve özgürlük hangileridir?",
+      "back": "İfade özgürlüğü, siyasal haklar ve basın özgürlüğü Tanzimat Fermanı'nda yer almamıştır.",
+      "hint": "Ferman hukuk güvenliği getirdi ama siyasal katılım ve basın/ifade haklarını içermedi.",
+      "source": "Sunum 02, s. 62"
+    },
+    {
+      "id": "m1_fc16",
+      "topic": "I. ve II. Meşrutiyet",
+      "front": "I. Meşrutiyet'in ilan günü İstanbul'da toplanan uluslararası konferans hangisidir ve II. Meşrutiyet'in ilanında ilk fiilî hareketi kim başlatmıştır?",
+      "back": "I. Meşrutiyet 23 Aralık 1876'da Tersane Konferansı'nın ilk gününde ilan edildi. II. Meşrutiyet (23 Temmuz 1908) öncesinde ise ilk fiilî hareketi Resneli Niyazi Bey dağa çıkarak başlattı.",
+      "hint": "1876 Haliç Tersanesi ve 1908 Resneli Niyazi.",
+      "source": "Sunum 02, s. 65, 68"
+    },
+    {
+      "id": "m1_fc17",
+      "topic": "Fikir Akımları – İslamcılık ve Türkçülük",
+      "front": "II. Abdülhamit'in İslamcılık (Panislamizm) politikasına hangi büyük devlet karşı çıkmış, hangisi desteklemiştir?",
+      "back": "Geniş Müslüman sömürgeleri ve Hint deniz yolu güvenliği nedeniyle İngiltere karşı çıkmış; İmparator II. Wilhelm dönemindeki Almanya ise desteklemiştir.",
+      "hint": "Hint yolu kaygısı taşıyan devlet vs. Osmanlı ile yakınlaşan orta Avrupa gücü.",
+      "source": "Sunum 02, s. 74"
+    },
+    {
+      "id": "m1_fc18",
+      "topic": "Trablusgarp Savaşı",
+      "front": "Mustafa Kemal Trablusgarp Savaşı'na hangi takma ad ve kimlikle gitti; savaş sonunda hangi rütbeye terfi etti?",
+      "back": "İngiliz işgalindeki Mısır üzerinden 'Mustafa Şerif' takma adı ve gazeteci kimliğiyle geçti; 27 Kasım 1911'de başarılarından dolayı Binbaşı rütbesine terfi etti (Tobruk/Nadora Tepesi ve Derne Komutanlığı).",
+      "hint": "Gazeteci kimliği, Mustafa Şerif ve 27 Kasım 1911 terfisi.",
+      "source": "Sunum 03, s. 5, 33, 35"
+    },
+    {
+      "id": "m1_fc19",
+      "topic": "Balkan Savaşları",
+      "front": "I. Balkan Savaşı'nda Osmanlı'ya ilk saldıran devlet hangisidir ve denizde başarı sağlayan gemi ile komutanı kimdir?",
+      "back": "8 Ekim 1912'de ilk saldıran devlet Karadağ'dır. Ege, Akdeniz ve Adriyatik'te Yunan donanmasıyla başa çıkan tek Osmanlı gemisi ise Rauf Orbay komutasındaki 'Hamidiye' kruvazörüdür.",
+      "hint": "İlk saldırı Karadağ; deniz kahramanı Hamidiye.",
+      "source": "Sunum 03, s. 39, 41"
+    },
+    {
+      "id": "m1_fc20",
+      "topic": "I. Dünya Savaşı'na Giriş",
+      "front": "Osmanlı Devleti'ni fiilen I. Dünya Savaşı'na sokan 29 Ekim 1914 olayı nedir?",
+      "back": "Çanakkale'den geçip satın alındığı duyurularak Yavuz ve Midilli adları verilen Alman Goeben ve Breslau gemilerinin, Amiral Souchon komutasında Karadeniz'e çıkıp Rus limanlarını bombalamasıdır.",
+      "hint": "Yavuz, Midilli, Amiral Souchon ve Karadeniz baskını.",
+      "source": "Sunum 03, s. 63–65"
+    },
+    {
+      "id": "m1_fc21",
+      "topic": "I. Dünya Savaşı – Kanal Cephesi",
+      "front": "Osmanlı'nın I. Dünya Savaşı'ndaki en uzun süren cephesi hangisidir ve Falih Rıfkı Atay'ın hangi eserine konu olmuştur?",
+      "back": "14 Ocak 1915'ten 26 Ekim 1918'e kadar dört yıl süren Kanal Cephesi'dir (4. Ordu / Cemal Paşa). Falih Rıfkı Atay bu cephedeki anılarını 'Zeytindağı' adlı eserinde anlatmıştır.",
+      "hint": "İkinci taarruz cephesi, Cemal Paşa ve Kudüs yakınındaki karargâh tepesi.",
+      "source": "Sunum 03, s. 79–81"
+    },
+    {
+      "id": "m1_fc22",
+      "topic": "I. Dünya Savaşı – Irak Cephesi",
+      "front": "Kût'ül-Amâre Zaferi ne zaman kazanıldı ve hangi İngiliz komutan kaç askerle esir alındı?",
+      "back": "Beş aylık kuşatmanın ardından 28–29 Nisan 1916'da kazanıldı; General Townshend dahil 13.399 İngiliz askeri Osmanlı kuvvetlerine esir düştü.",
+      "hint": "Nisan 1916, Halil Paşa ve sonradan Mondros arabulucusu olacak İngiliz general.",
+      "source": "Sunum 03, s. 75, 77"
+    },
+    {
+      "id": "m1_fc23",
+      "topic": "I. Dünya Savaşı – Çanakkale Cephesi",
+      "front": "25 Nisan 1915 Çanakkale kara çıkarmasında Liman von Sanders ile Yarbay Mustafa Kemal arasındaki görüş ayrılığı neydi?",
+      "back": "Alman General Liman von Sanders asıl çıkarmanın Saros Bölgesi'ne yapılacağını öngörürken, Mustafa Kemal düşmanın Kabatepe ve Seddülbahir'e çıkacağını doğru tahmin etti ve 57. Alay ile Conkbayırı'nda düşmanı durdurdu.",
+      "hint": "Saros vs. Kabatepe-Seddülbahir öngörüsü.",
+      "source": "Sunum 03, s. 90"
+    },
+    {
+      "id": "m1_fc24",
+      "topic": "Gizli Antlaşmalar",
+      "front": "İtalya'ya İzmir, Aydın, Konya ve Antalya'yı vadeden ancak hiç yürürlüğe girmeyen gizli antlaşma hangisidir; neden uygulanmadı?",
+      "back": "19–21 Nisan 1917 Saint-Jean-de-Maurienne Antlaşması'dır. Antlaşma Rusya'nın onayına bağlıydı; ancak Bolşevik İhtilali ile Çarlık hükümeti devrildiği için hiç yürürlüğe girmedi.",
+      "hint": "Nisan 1917, İtalya'ya İzmir vaadi ve Rus onayı şartı.",
+      "source": "Sunum 03, s. 108"
+    },
+    {
+      "id": "m1_fc25",
+      "topic": "Mondros Mütarekesi",
+      "front": "Mondros Ateşkes Antlaşması'nın 24. maddesinde geçen ve Ermeni devleti projesine zemin hazırlayan altı vilayet (Vilayet-i Sitte) hangileridir?",
+      "back": "Sivas, Erzurum, Harput, Diyarbakır, Bitlis ve Van. Ateşkesin İngilizce metninde bu illerden 'altı Ermeni vilayeti' olarak söz edilmiştir.",
+      "hint": "Kodlama: Bitlis, Erzurum, Sivas, Diyarbakır, Harput, Van.",
+      "source": "Sunum 03, s. 114"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m1_q1",
+      "topic": "Osmanlı Çöküş Nedenleri – Coğrafi Keşifler",
+      "question": "Coğrafi Keşifler'in Osmanlı Devleti üzerindeki etkileri dikkate alındığında aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "A) Yeni Dünya'dan Avrupa'ya taşınan altın ve gümüş Osmanlı piyasalarında enflasyona yol açarak tımar sistemine dayalı mali yapıyı bozmuştur.",
+        "B) İpek ve Baharat yollarının önem kaybetmesiyle Doğu Akdeniz'in ticari ağırlığı ve Osmanlı'nın vergilendirme gücü azalmıştır.",
+        "C) Osmanlılar Preveze Deniz Zaferi sonrasında Hint Okyanusu'ndaki sömürge ticaret ağının tamamını Portekiz'in elinden alarak denetlemiştir.",
+        "D) Avrupalıların elde ettiği sömürge gelirleri 17. yüzyıldan itibaren Osmanlı'nın askerî-teknolojik rekabet gücünü zayıflatmıştır.",
+        "E) Avrupalıların 'medeniyet getirme' söylemi zamanla Doğu toplumlarına yönelik oryantalizm ve Avrupa-merkezcilik anlayışına dönüşmüştür."
+      ],
+      "correctIndex": 2,
+      "explanation": "C şıkkı yanlıştır: Slaytlara göre Osmanlılar 16. yüzyıl ortalarında deniz gücünü Akdeniz'de yoğunlaştırmış (1538 Preveze), ancak okyanuslara açılmakta gecikmiş; Hint Okyanusu'nda sömürge ağlarını Portekiz ve İspanya kurarken Osmanlı yalnızca Basra Körfezi ve Kızıldeniz çevresinde sınırlı müdahalelerde bulunabilmiştir. Diğer dört seçenek Coğrafi Keşifler'in slaytta sıralanan doğrudan etkileridir.",
+      "source": "Sunum 01, s. 36"
+    },
+    {
+      "id": "m1_q2",
+      "topic": "Avrupa'daki Dönüşüm – Reform ve Fransız İhtilali",
+      "question": "31 Ekim 1517'de Wittenberg Kalesi Kilisesi kapısına astığı 95 maddelik bildiriyle endüljans uygulamasına karşı çıkarak Protestan Reformu'nu başlatan ve eğitimin laikleşmesini de savunan din adamı kimdir?",
+      "options": [
+        "A) Martin Luther",
+        "B) Rotterdamlı Erasmus",
+        "C) Niccolò Machiavelli",
+        "D) Galileo Galilei",
+        "E) Maximilien Robespierre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap A şıkkıdır: Martin Luther, 31 Ekim 1517'de Wittenberg Kalesi Kilisesi'nin kapısına affedilme sertifikalarına (endüljans) karşı 95 maddelik bildiriyi asarak Protestan Reformu'nu başlatmış ve eğitimin laikleşmesini savunmuştur. Erasmus Rönesans hümanistidir; Machiavelli 'Prens'in yazarı, Galileo gökbilimci, Robespierre ise Fransız İhtilali'ndeki Jakoben liderdir.",
+      "source": "Sunum 01, s. 39–43, 49"
+    },
+    {
+      "id": "m1_q3",
+      "topic": "Ekonomi – Kapitülasyonlar ve 1838 Baltalimanı",
+      "question": "1838 Baltalimanı Ticaret Antlaşması ile ilgili aşağıdaki değerlendirmelerden hangisi doğrudur?",
+      "options": [
+        "A) Fransa Kralı I. François ile Habsburg tehdidine karşı ittifak kurmak amacıyla Kanuni döneminde imzalanmıştır.",
+        "B) Osmanlı Devleti'nin tüm tekelleri korumasını ve İngiliz tüccarlardan yerli tüccarlardan daha yüksek vergi almasını öngörmüştür.",
+        "C) İngiltere'nin kendi tarım pazarlarındaki korumacılığı kaldırmasıyla iki taraf arasında eşit bir serbest ticaret düzeni kurmuştur.",
+        "D) Kavalalı Mehmet Ali Paşa krizinde İngiltere'nin desteğini almak amacıyla imzalanmış, tüm tekelleri kaldırarak Osmanlı'yı yarı-sömürge konumuna düşürmüştür.",
+        "E) Yalnızca Büyük Britanya ile sınırlı kalmış, diğer Avrupa devletleriyle benzer ticaret sözleşmeleri yapılmamıştır."
+      ],
+      "correctIndex": 3,
+      "explanation": "Doğru cevap D şıkkıdır: 1838 Baltalimanı Antlaşması, II. Mahmut döneminde Kavalalı Mehmet Ali Paşa isyanı ve Rus müdahalesi korkusu ortamında İngiltere'nin desteğini sağlamak karşılığında imzalandı; tüm tekeller kaldırıldı, İngilizlere tüm Osmanlı pazarlarına erişim tanındı ve Osmanlı yarı-sömürgeleşti. A şıkkı 1536 kapitülasyonunu anlatır; C yanlıştır çünkü İngiltere tarımda korumacılığını sürdürdü; E yanlıştır çünkü sonrasında Fransa, Hollanda, Belçika vb. devletlerle benzerleri imzalandı.",
+      "source": "Sunum 01, s. 73–76"
+    },
+    {
+      "id": "m1_q4",
+      "topic": "Maliye – Dış Borçlanma",
+      "question": "Osmanlı İmparatorluğu'nun dış borçlanma süreciyle ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+      "options": [
+        "A) Osmanlı'nın ilk dış borçlanma girişimi 1783 yılında Müslüman bir ülke olan Fas'tan yapılmış ancak sonuçsuz kalmıştır.",
+        "B) İlk fiilî dış borç, 4 Ağustos 1854'te Kırım Savaşı'nın finansmanı için Londra ve Paris borsalarında tahvil satılarak alınmıştır.",
+        "C) 1854 borçlanmasında teminat olarak 300.000 Osmanlı lirası tutarındaki Mısır Vergisi gösterilmiştir.",
+        "D) 1854 borçlanmasını izleyen yirmi yılda Muharrem Kararnamesi'ne kadar 15 borç sözleşmesine daha imza atılmıştır.",
+        "E) Alınan tüm dış borçlar ağırlıklı olarak yerli sanayi ve tarımsal üretim yatırımlarında kullanıldığı için borç yükü kısa sürede azaltılmıştır."
+      ],
+      "correctIndex": 4,
+      "explanation": "E şıkkı yanlıştır: Slaytlara göre Osmanlı dış borçları üretimi artıracak alanlarda kullanmayarak israf etmiş, cari harcamaların ve eski borçların servisinde harcamıştır; örneğin 1855 borçlanmasında para ülkeye girmeden İngiltere ve Fransa'dan borç tutarının iki katı silah ve mühimmat alınmıştır. Sonuçta 1875'te iflas ve 1881'de Muharrem Kararnamesi gelmiştir.",
+      "source": "Sunum 01, s. 58–59, 63, 65"
+    },
+    {
+      "id": "m1_q5",
+      "topic": "Maliye – Muharrem Kararnamesi ve Tütün Rejisi",
+      "question": "II. Abdülhamit döneminde 1881 Muharrem Kararnamesi ile kurulan Düyun-u Umumiye İdaresi ve ona bağlı Tütün Rejisi hakkında aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "A) 1912 yılına gelindiğinde Düyun-u Umumiye'de çalışan memur sayısı Osmanlı maliyesindeki memur sayısını aşmıştır.",
+        "B) Tütün Rejisi'nin yöneticileri yabancılardan oluşmuş ve ürün kaçıran köylüleri takip eden kendi silahlı kolcu teşkilatı kurulmuştur.",
+        "C) Düyun-u Umumiye yalnızca vergi toplamakla yetinmiş, tuz işletmeciliği veya ipekçilik gibi hiçbir ticari faaliyete girmemiştir.",
+        "D) Düyun-u Umumiye İdaresi Lozan Antlaşması ile kaldırılmış, Tütün Rejisi ise 1925 yılında devletleştirilmiştir.",
+        "E) Düyun-u Umumiye'nin merkez olarak kullandığı bina günümüzde İstanbul Erkek Lisesi olarak kullanılmaktadır."
+      ],
+      "correctIndex": 2,
+      "explanation": "C şıkkı yanlıştır: Slayt 69'da açıkça belirtildiği üzere Düyun-u Umumiye sadece vergi toplamakla yetinmemiş, kısa süre sonra tuz havuzları işleterek dış pazarlara tuz satmış, bağcılık ve ipekçilik gibi alanlarda da ticari faaliyet göstermiştir. Diğer tüm seçenekler (1912'de 8.931 vs 5.472 memur, Reji kolcuları, Lozan ve 1925 devletleştirme, İstanbul Erkek Lisesi binası) slaytta birebir yer almaktadır.",
+      "source": "Sunum 01, s. 67, 69"
+    },
+    {
+      "id": "m1_q6",
+      "topic": "Kurumlar – Osmanlı Bankası",
+      "question": "24 Mayıs 1856'da Britanyalı girişimciler tarafından Galata'daki Saint Pierre Han'da kurulan ve 4 Şubat 1863'te Sultan Abdülaziz'in fermanıyla 'Bank-ı Osmanî-i Şahane' adını alarak devlet bankası görevini üstlenen kurum aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Ziraat Bankası",
+        "B) Osmanlı Bankası",
+        "C) Düyun-u Umumiye Sandığı",
+        "D) Galata Bankerler Birliği",
+        "E) Esham ve Kavaim Bankası"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap B şıkkıdır: Ottoman Bank (Osmanlı Bankası), Peter Pasquali ve Stephen Sleigh tarafından Kraliçe Victoria'nın 24 Mayıs 1856 fermanıyla Saint Pierre Han'da kurulmuş, 4 Şubat 1863'te Sultan Abdülaziz fermanıyla Bank-ı Osmanî-i Şahane adını alarak merkez/devlet bankası işlevi üstlenmiştir. 1933'te özel bankaya dönüşmüş, eski genel müdürlüğü ise Salt Galata olmuştur.",
+      "source": "Sunum 01, s. 81, 83"
+    },
+    {
+      "id": "m1_q7",
+      "topic": "Toprak Düzeni – Tımar Sistemi",
+      "question": "Büyük Selçuklu veziri Nizamülmülk'ün başlattığı ikta sisteminin devamı olan ve Osmanlı Devleti'nde gerçek anlamıyla I. Murat döneminde uygulanmaya başlanan tımar sisteminin temel işleyişiyle ilgili hangisi doğrudur?",
+      "options": [
+        "A) Askerî görev karşılığı miri arazinin vergi gelirlerinin dirlik sahiplerine tahsis edilerek doğrudan atlı sipahi yetiştirilmesi esasına dayanır.",
+        "B) Tımarlı sipahiler tamamen modern ateşli silahlar ve topçu bataryalarıyla donatılmış daimi merkez ordusunu oluşturur.",
+        "C) Miri arazinin özel mülkiyet olarak köylülere devredilip verginin merkezden maaşlı tahsildarlarla toplanmasını sağlar.",
+        "D) Sadece İstanbul'daki kapıkulu ocaklarının maaşlarını karşılamak için 19. yüzyılda Tanzimat Fermanı ile kurulmuştur.",
+        "E) 17. yüzyıldaki Celâli ayaklanmalarından hiç etkilenmeden I. Dünya Savaşı sonuna kadar varlığını korumuştur."
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap A şıkkıdır: Tımar (dirlik) sisteminde devlet, miri arazinin vergi toplama yetkisini hizmet karşılığı asker ve memurlarına vermiş, gelir doğrudan taşrada atlı sipahi yetiştirilmesi ve üretimin sürekliliği için kullanılmıştır. B yanlıştır çünkü tımar birlikleri ateşli silah kullanmaz, ok-yay-mızrakla savaşırlardı; E yanlıştır çünkü tımar sistemi 17. yüzyılda bozulmuş ve II. Mahmut döneminde tamamen kaldırılmıştır.",
+      "source": "Sunum 01, s. 88–91; Sunum 02, s. 51"
+    },
+    {
+      "id": "m1_q8",
+      "topic": "Osmanlı Kuruluşu ve Çöküş Bağlamı",
+      "question": "Osmanlı Devleti'nde 17. yüzyılın ilk yarısındaki iç huzursuzlukların ve klasik düzendeki kırılmaların başlıca göstergesi olarak slaytlarda öne çıkarılan ikili olgu aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Viyana Kongresi kararları ve Yunan isyanı",
+        "B) Tanzimat reformları ve Jön Türk sürgünleri",
+        "C) Baltalimanı Antlaşması ve Mısır Valisi isyanı",
+        "D) Anadolu taşrasında Celâli isyanları ve başkent merkezli taht mücadeleleri",
+        "E) Lale Devri eğlenceleri ve Pasarofça barışı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doğru cevap D şıkkıdır: Sunum 01'in son slaytında (s. 91) 17. yüzyılın özellikle ilk yarısının hem Anadolu taşrasında meydana gelen Celâli isyanlarıyla hem de başkent merkezli taht mücadeleleriyle karakterize edildiği, bunun da merkez-taşra dengesinin bozulduğunu gösterdiği vurgulanır. Diğer seçenekler 18. ve 19. yüzyıl olaylarıdır.",
+      "source": "Sunum 01, s. 91"
+    },
+    {
+      "id": "m1_q9",
+      "topic": "17. Yüzyıl Islahatları – Koçi Bey ve Köprülüler",
+      "question": "17. yüzyıl Osmanlı ıslahatları (Genç Osman, IV. Murat ve Köprülüler dönemi) ile ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "options": [
+        "A) Halkın aşağıdan gelen baskıları ve parlamentolu sistem talepleri sonucunda başlatılmıştır.",
+        "B) Batı'nın askeri ve bilimsel üstünlüğü resmen kabul edilerek Avrupa'dan sürekli uzmanlar getirilmiştir.",
+        "C) IV. Murat, devletin işleyişindeki aksaklıkların tespiti için Koçi Bey'e ilk kez rapor (risale) hazırlatmış; ıslahatlar 'Kanun-ı Kadim'e dönüş anlayışıyla yapılmıştır.",
+        "D) Köprülüler Devri'nin 1683'te sona ermesiyle Osmanlı Devleti'nde duraklama dönemi başlayıp yükselme dönemi kapanmıştır.",
+        "E) 18. yüzyıl öncesi ıslahatlar kurumsal süreklilik taşıdığı için ıslahatçı devlet adamlarından sonra da bozulmadan devam etmiştir."
+      ],
+      "correctIndex": 2,
+      "explanation": "Doğru cevap C şıkkıdır: 17. yüzyıl ıslahatları Batı'nın gerisinde kalma endişesiyle değil 'Kanun-ı Kadim'e (eski düzene) dönüş amacıyla ve devlet eliyle yapılmış; IV. Murat Koçi Bey'e ilk raporu hazırlatmıştır. D şıkkı tuzaktır: Köprülüler Devri'nin 1683'te bitmesiyle 'duraklama dönemi bitip gerileme dönemi' başlamıştır. E yanlıştır çünkü bu ıslahatlar kişilere bağlı kalmıştır.",
+      "source": "Sunum 02, s. 3–6"
+    },
+    {
+      "id": "m1_q10",
+      "topic": "Islahatlar – Lale Devri",
+      "question": "1718 Pasarofça Antlaşması ile başlayıp 1730 Patrona Halil İsyanı ile sona eren Lale Devri'nde aşağıdaki gelişmelerden hangisi gerçekleşmemiştir?",
+      "options": [
+        "A) İbrahim Müteferrika ve Sait Mehmet Efendi'nin çabalarıyla matbaa kurulup ilk eser olarak Vankulu Lügatı'nın basılması",
+        "B) Yeniçeri Ocağı'na dokunulmadan Nizam-ı Cedit Ordusu'nun kurulması ve Avrupa'ya daimi elçiler gönderilmesi",
+        "C) Yeniçeri Ocağı'na bağlı olarak Dergâh-ı Âli Tulumbacı Ocağı adıyla ilk itfaiye teşkilatının kurulması",
+        "D) Çiçek aşısının (Telkîh-i Cüderî) İstanbul'da uygulanması ve Lady Montagu aracılığıyla Avrupa'ya tanıtılması",
+        "E) Avrupa'yı yakından tanımak amacıyla Yirmisekiz Mehmed Çelebi gibi ilk geçici elçilerin gönderilmesi"
+      ],
+      "correctIndex": 1,
+      "explanation": "B şıkkı Lale Devri'ne (III. Ahmed) değil, III. Selim dönemine (1789–1807) aittir! Lale Devri'nde askeri değil sivil/kültürel reformlar yapılmış ve Avrupa'ya geçici elçiler gönderilmiştir. Nizam-ı Cedit Ordusu ile Avrupa'ya ilk daimi elçiler III. Selim döneminin yenilikleridir.",
+      "source": "Sunum 02, s. 22, 28–39, 43"
+    },
+    {
+      "id": "m1_q11",
+      "topic": "Islahatlar – III. Selim / Nizam-ı Cedit",
+      "question": "III. Selim'in 1791 Ziştovi ve 1792 Yaş Antlaşmalarından sonra başlattığı 72 maddelik Nizam-ı Cedit ıslahatları kapsamında aşağıdakilerden hangisi yer almaz?",
+      "options": [
+        "A) Nizam-ı Cedit ordusunun giderlerini karşılamak için İrad-ı Cedit hazinesinin oluşturulması",
+        "B) 1795 yılında Mühendishane-i Berr-i Hümayun'un açılması",
+        "C) Yeniçeri Ocağı'nın Vak'a-i Hayriye ile tamamen kaldırılarak yerine Asâkir-i Mansure-i Muhammediye'nin kurulması",
+        "D) Eğitim için Selimiye ve Levent kışlalarının inşa edilmesi ve Şeyhülislamın yetkilerinin kısıtlanması",
+        "E) Avrupa'ya daimi elçilerin gönderilmesi ve devlet matbaası olarak Matbaa-i Amire'nin yapılandırılması"
+      ],
+      "correctIndex": 2,
+      "explanation": "C şıkkı III. Selim değil, II. Mahmut dönemine (1826) aittir. III. Selim Yeniçeri Ocağı'na el sürmeden yanında Nizam-ı Cedit Ocağı'nı kurmuş ve 1807 Kabakçı Mustafa İsyanı ile tahttan indirilmiştir. Diğer dört seçenek Slayt 43'te Nizam-ı Cedit ıslahatları arasında doğrudan sayılmaktadır.",
+      "source": "Sunum 02, s. 42–43, 54"
+    },
+    {
+      "id": "m1_q12",
+      "topic": "Islahatlar – Sened-i İttifak ve II. Mahmut",
+      "question": "7 Ekim 1808'de Alemdar Mustafa Paşa öncülüğünde II. Mahmut ile ayanlar arasında imzalanan Sened-i İttifak'ın Türk siyasi ve hukuk tarihindeki temel önemi nedir?",
+      "options": [
+        "A) Padişahın mutlak otoritesini ilk kez sınırlandıran ve devletin ayanların varlığını resmen tanıdığı ilk 'Amme Hukuku Kaidesi' olması",
+        "B) Gayrimüslim tebaaya Osmanlı meclisinde milletvekili seçme ve seçilme hakkını ilk kez tanıyan anayasa metni olması",
+        "C) Yeniçeri Ocağı'nın kaldırılmasını ve yerine Sekban-ı Cedit'in kurulmasını hükme bağlayan askeri ferman olması",
+        "D) Avrupa devletlerinin baskısıyla Gülhane Parkı'nda okunarak hukukun üstünlüğünü ilan eden belge olması",
+        "E) Alemdar Mustafa Paşa'nın sadrazamlığı boyunca on yıl kesintisiz uygulanarak feodal düzeni kalıcılaştırması"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap A şıkkıdır: Sened-i İttifak, padişahın mutlak otoritesini sınırlandırma gayesi güden ilk 'Amme Hukuku Kaidesi' olarak kabul edilir ve bazı yönleriyle İngiliz Magna Carta'sına benzetilir; devlet ilk kez ayanların varlığını tanımıştır. E şıkkı tuzaktır çünkü Alemdar Mustafa Paşa 16 Kasım 1808'de yeniçeri isyanında ölünce belge sahipsiz kalmış ve uygulanamamıştır.",
+      "source": "Sunum 02, s. 48–49"
+    },
+    {
+      "id": "m1_q13",
+      "topic": "Islahatlar – II. Mahmut ve Basın Tarihi",
+      "question": "II. Mahmut döneminde (1808–1839) gerçekleştirilen kurumsal yenilikler ile Türk basın tarihinin başlangıcına ilişkin aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "A) Meclis-i Vala-yı Ahkâm-ı Adliye – Yeni yasa ve tüzük yapmak (bugünkü Danıştay'ın temeli)",
+        "B) Takvim-i Vekayi (1831) – Osmanlı Devleti'nin ilk resmi gazetesi",
+        "C) Mızıka-i Hümayun – Mehter teşkilatının kaldırılmasıyla kurulan yeni bando/müzik kurumu",
+        "D) Redif Birlikleri (1834) – Tımar sisteminin kaldırılması üzerine taşra güvenliği için kurulan askeri birlikler",
+        "E) Tercüman-ı Ahval (1860) – II. Mahmut döneminde devlet bütçesiyle çıkarılan yarı resmi ilk Türkçe gazete"
+      ],
+      "correctIndex": 4,
+      "explanation": "E şıkkı yanlıştır: 1860'ta Agâh Efendi ve Şinasi'nin girişimleriyle yayımlanan Tercüman-ı Ahval, II. Mahmut döneminde değil Tanzimat/Abdülmecit döneminde çıkarılan 'ilk özel Türkçe gazete'dir. Yarı resmi ilk Türkçe gazete ise 1840'ta çıkan Ceride-i Havadis'tir. A, B, C ve D şıkları II. Mahmut dönemine ait doğru eşleştirmelerdir.",
+      "source": "Sunum 02, s. 51, 53–54, 57"
+    },
+    {
+      "id": "m1_q14",
+      "topic": "Tanzimat Fermanı ve Özellikleri",
+      "question": "3 Kasım 1839'da ilan edilen Tanzimat Fermanı'nda (Gülhane Hatt-ı Hümayunu) aşağıda yer alan hak ve düzenlemelerden hangisi BULUNMAZ?",
+      "options": [
+        "A) Müslim ve gayrimüslim herkesin can, mal ve namus güvenliğinin güvence altına alınması",
+        "B) İfade özgürlüğü, basın özgürlüğü ve halkın yönetime katılacağı siyasal hakların tanınması",
+        "C) Kimsenin yargılanmadan cezalandırılmaması ve mahkemelerin açık hale getirilmesi",
+        "D) Vergilerin herkesin gelirine göre ve adaletli biçimde toplanması",
+        "E) Herkesin mal-mülk edinebilmesi, miras bırakabilmesi ve askerliğin vatan hizmetine dönüştürülmesi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap B şıkkıdır: Sunum 02, Slayt 62'de açıkça vurgulandığı gibi 'Tanzimat Fermanı'nda yer almayan hak ve özgürlükler; ifade özgürlüğü, siyasal haklar ve basın özgürlüğüdür.' Diğer dört seçenek ise 3 Kasım 1839 fermanının temel hükümleridir.",
+      "source": "Sunum 02, s. 59, 62"
+    },
+    {
+      "id": "m1_q15",
+      "topic": "I. ve II. Meşrutiyet",
+      "question": "23 Temmuz 1908'de II. Meşrutiyet'in ilanının ardından oluşan otorite boşluğunda, 5 Ekim 1908 tarihinde dış politikada peş peşe yaşanan üç toprak/egemenlik kaybı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "A) Mısır'ın İngiltere'ce işgali – Kıbrıs'ın ilhakı – Tunus'un Fransa'ya geçmesi",
+        "B) Trablusgarp'ın işgali – On İki Ada'nın kaybı – Arnavutluk'un bağımsızlığı",
+        "C) Kars, Ardahan ve Batum'un Rusya'ya bırakılması – Sırbistan'ın özerkliği – Mora'nın kaybı",
+        "D) Bosna-Hersek'in Avusturya-Macaristan'ca ilhakı – Bulgaristan'ın bağımsızlığını ilanı – Girit'in Yunanistan'a bağlanması",
+        "E) Selanik'in Yunanistan'a teslimi – Edirne'nin işgali – Batı Trakya'nın kaybı"
+      ],
+      "correctIndex": 3,
+      "explanation": "Doğru cevap D şıkkıdır: II. Meşrutiyet'in yarattığı yönetim boşluğundan yararlanan devletler 5 Ekim 1908'de harekete geçmiş; Avusturya-Macaristan Bosna-Hersek'i ilhak etmiş, Bulgaristan bağımsızlığını ilan etmiş ve Girit Yunanistan'a bağlanmıştır. B şıkkı 1911–1913 (Trablusgarp ve I. Balkan), E şıkkı ise 1912–1913 Balkan Savaşları kayıplarıdır.",
+      "source": "Sunum 02, s. 68"
+    },
+    {
+      "id": "m1_q16",
+      "topic": "Osmanlı'da Fikir Akımları",
+      "question": "Osmanlı Devleti'ni dağılmaktan kurtarmak için ortaya çıkan fikir akımlarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "options": [
+        "A) Türkçülük, II. Abdülhamit döneminde Osmanlıcılık ve İslamcılık gibi resmî bir devlet ve yönetim sistemi haline getirilmiştir.",
+        "B) İslamcılık (Panislamizm) II. Abdülhamit döneminde devlet politikası haline getirilmiş; bu politikaya İngiltere karşı çıkarken Almanya destek vermiştir.",
+        "C) Türkçülük önce dil, tarih ve edebiyat alanında çalışmalar (Ahmet Vefik Paşa, Süleyman Paşa, Şemsettin Sami) ile gelişmiş, II. Meşrutiyet'te İttihat ve Terakki ile bütünleşmiştir.",
+        "D) Batıcılık akımı 18. yüzyıl sonlarında askeri alanda benzeme çabasıyla başlamış, sonradan aşırı ve ılımlı olmak üzere iki kola ayrılmıştır.",
+        "E) Osmanlıcılık fikrinin ilk ifadesi II. Mahmut döneminde görülmüş, 1865'te Yeni Osmanlılar Cemiyeti ile siyasi ve hukuki bir sisteme dönüşmüştür."
+      ],
+      "correctIndex": 0,
+      "explanation": "A şıkkı yanlıştır: Sunum 02, Slayt 75'e göre Türkçülük, II. Abdülhamit devrinde yalnızca bir fikir hareketi olarak gelişmiş; 'Osmanlıcılık ve İslamcılık gibi yönetim ve siyaset sistemi haline getirilmesi düşünülmemiştir.' Türkçülüğün siyasallaşıp İttihat ve Terakki ideolojisiyle bütünleşmesi II. Meşrutiyet dönemindedir.",
+      "source": "Sunum 02, s. 72–77"
+    },
+    {
+      "id": "m1_q17",
+      "topic": "Trablusgarp Savaşı ve Uşi Antlaşması",
+      "question": "Trablusgarp Savaşı sonunda 18 Ekim 1912'de imzalanan Uşi (Ouchy) Antlaşması'nın hükümleri ve sonuçları hakkında aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "A) Osmanlı Devleti Kuzey Afrika'daki son toprağı olan Trablusgarp ve Bingazi'deki askeri varlığını çekerek bu bölgeyi kaybetmiştir.",
+        "B) Rodos ve On İki Ada, Balkan Savaşları sona erene kadar geçici olarak İtalya'nın elinde bırakılmış ancak bir daha geri alınamamıştır.",
+        "C) Trablusgarp ve Bingazi Müslümanlarının dini bakımdan Osmanlı Halifesine bağlı kalması ve padişahı 'Naibü's-Sultan' unvanlı bir görevlinin temsil etmesi kabul edilmiştir.",
+        "D) Antlaşma, İtalya'nın kapitülasyonların kaldırılması ve dış borçlar konusunda Osmanlı Devleti'ne yardım etmesini öngörmüştür.",
+        "E) Antlaşmayla On İki Ada doğrudan Yunanistan'a devredilmiş, Mustafa Kemal ise bu yenilgi nedeniyle ordudan ayrılmıştır."
+      ],
+      "correctIndex": 4,
+      "explanation": "E şıkkı iki açıdan da yanlıştır: On İki Ada Uşi'de Yunanistan'a değil geçici olarak İtalya'ya bırakılmış, Yunanistan'a ancak II. Dünya Savaşı sonunda devredilmiştir. Ayrıca Mustafa Kemal bu savaştaki Tobruk ve Derne başarılarından dolayı ordudan ayrılmamış, aksine 27 Kasım 1911'de Binbaşı rütbesine terfi etmiştir.",
+      "source": "Sunum 03, s. 29–35"
+    },
+    {
+      "id": "m1_q18",
+      "topic": "Balkan Savaşları – I. Balkan ve Londra Antlaşması",
+      "question": "I. Balkan Savaşı'nın seyri ve 30 Mayıs 1913 tarihli Londra Barış Antlaşması ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+      "options": [
+        "A) 8 Ekim 1912'de başlayan savaşta Osmanlı Devleti'ne ilk saldıran Balkan devleti Karadağ olmuştur.",
+        "B) Ege, Akdeniz ve Adriyatik'te Yunan donanmasıyla başa çıkan tek Osmanlı gemisi Rauf Orbay komutasındaki Hamidiye kruvazörüdür.",
+        "C) Londra Antlaşması ile Midye-Enez hattının batısındaki topraklar ve Girit elden çıkmış, Arnavutluk'un bağımsızlığı kabul edilmiştir.",
+        "D) Londra Antlaşması ile Edirne ve Kırklareli Osmanlı Devleti'nde kalmış, Meriç Nehri kesin sınır olarak çizilmiştir.",
+        "E) Londra Antlaşması'yla Ege Adaları'nın geleceği Büyük Devletlerin kararına bırakılmıştır."
+      ],
+      "correctIndex": 3,
+      "explanation": "D şıkkı yanlıştır: 30 Mayıs 1913 Londra Barış Antlaşması'nda sınır Midye-Enez hattı olmuş, Edirne ve Doğu Trakya'nın bir kısmı Bulgaristan'a bırakılmıştır. Edirne'nin geri alınması ve sınırın Meriç Nehri'ne çekilmesi II. Balkan Savaşı sırasında (23 Temmuz 1913) gerçekleşmiştir.",
+      "source": "Sunum 03, s. 39, 41, 43, 47"
+    },
+    {
+      "id": "m1_q19",
+      "topic": "II. Balkan Savaşı ve Sonrası Antlaşmalar",
+      "question": "Sadrazam Kamil Paşa'nın Edirne ve Kırklareli'nden Bulgaristan lehine feragat etmek istemesini gerekçe göstererek 1913 Bab-ı Ali Baskını'nı gerçekleştiren grup ile II. Balkan Savaşı sonrasında Osmanlı'nın Yunanistan ile imzaladığı antlaşma hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "A) Enver Paşa önderliğindeki İttihatçılar – Atina Antlaşması (14 Kasım 1913)",
+        "B) Prens Sabahattin önderliğindeki Ahrar Fırkası – Bükreş Antlaşması (10 Ağustos 1913)",
+        "C) Mithat Paşa önderliğindeki Yeni Osmanlılar – İstanbul Antlaşması (29 Eylül 1913)",
+        "D) Gazi Ahmet Muhtar Paşa Büyük Kabinesi – Londra Antlaşması (30 Mayıs 1913)",
+        "E) Rauf Orbay ve Bahriye subayları – İstanbul Antlaşması (14 Mart 1914)"
+      ],
+      "correctIndex": 0,
+      "explanation": "Doğru cevap A şıkkıdır: 1913 Bab-ı Ali Baskını'nı Enver Paşa önderliğindeki İttihatçılar gerçekleştirip yönetime el koymuştur. II. Balkan Savaşı'nın ardından Osmanlı; Bulgaristan ile İstanbul (29 Eylül 1913), Yunanistan ile Atina (14 Kasım 1913), Sırbistan ile İstanbul (14 Mart 1914) antlaşmalarını imzalamıştır. Bükreş Antlaşması ise Osmanlı'nın taraf olmadığı, Balkan devletlerinin kendi aralarındaki antlaşmadır.",
+      "source": "Sunum 03, s. 47, 49"
+    },
+    {
+      "id": "m1_q20",
+      "topic": "I. Dünya Savaşı – Osmanlı'nın Girişi",
+      "question": "Osmanlı Devleti'nin I. Dünya Savaşı'na giriş süreci ve bunun savaşın seyrine etkileri konusunda aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "A) Osmanlı, 2 Ağustos 1914'te Almanya ile ittifak antlaşması imzalamasına rağmen başlangıçta silahlı tarafsızlık ilan etmiştir.",
+        "B) Akdeniz'den Çanakkale'ye sığınan Alman Goeben ve Breslau gemilerine Yavuz ve Midilli adları verilmiş, Amiral Souchon donanma komutanı yapılmıştır.",
+        "C) 29 Ekim 1914'te Rus limanlarının bombalanmasıyla savaş başlamış, 14 Kasım 1914'te Padişah V. Mehmet Reşat halife sıfatıyla Cihad-ı Mukaddes ilan etmiştir.",
+        "D) Osmanlı'nın savaşa girmesiyle yeni cepheler açılmış, Almanya'nın yükü hafiflemiş ve İngiltere Kıbrıs'ı kendi topraklarına kattığını açıklamıştır.",
+        "E) V. Mehmet Reşat'ın ilan ettiği Cihad-ı Mukaddes çağrısı sayesinde Hindistan ve Arap yarımadasındaki Müslümanların tamamı İngiltere'ye karşı ayaklanmıştır."
+      ],
+      "correctIndex": 4,
+      "explanation": "E şıkkı yanlıştır: Slayt 68 ve 80'de açıkça belirtildiği gibi V. Mehmet Reşat'ın halife sıfatıyla ilan ettiği cihat çağrısı 'olumlu sonuç alamamış', örneğin Kanal Cephesi'nde Osmanlı Araplar'dan beklediği yardımı göremediği gibi ağır kayıplar vermiştir. Diğer dört seçenek süreçle birebir uyumludur.",
+      "source": "Sunum 03, s. 62–68, 80"
+    },
+    {
+      "id": "m1_q21",
+      "topic": "I. Dünya Savaşı – Taarruz Cepheleri",
+      "question": "Osmanlı Devleti'nin I. Dünya Savaşı'ndaki taarruz cepheleri olan Kafkas ve Kanal Cepheleri karşılaştırıldığında aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "A) Kafkas Cephesi dört yıl sürerek Osmanlı'nın I. Dünya Savaşı'ndaki en uzun cephesi olmuştur.",
+        "B) Kanal Cephesi, 4. Ordu Komutanı Cemal Paşa yönetiminde Mısır'ı geri almak ve İngiltere'nin Hint yolunu kesmek amacıyla açılmış; Osmanlı'nın ikinci taarruz ve en uzun süren cephesi olmuştur.",
+        "C) Sarıkamış Harekâtı, Cemal Paşa komutasında Mısır sınırında yapılmış ve İngiliz kuvvetlerinin esir alınmasıyla sonuçlanmıştır.",
+        "D) Kafkas Cephesi'nde Osmanlı donanmasının Karadeniz'deki mutlak üstünlüğü sayesinde ordu kesintisiz takviye edilmiştir.",
+        "E) Falih Rıfkı Atay'ın 'Zeytindağı' adlı eseri, Enver Paşa'nın Kafkas Cephesi'ndeki Sarıkamış Harekâtı anılarını anlatmaktadır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap B şıkkıdır: Kanal Cephesi, 4. Ordu Komutanı ve Bahriye Nazırı Cemal Paşa yönetiminde Mısır'ı alma ve Hint sömürge yolunu kesme hedefiyle açılmış, 14 Ocak 1915'ten 26 Ekim 1918'e kadar dört yıl sürerek Osmanlı'nın ikinci taarruz ve en uzun cephesi olmuştur. A ve C karıştırmadır (Sarıkamış Kafkas'ta Enver Paşa komutasındadır); D yanlıştır çünkü Karadeniz'de Rus donanması Osmanlı ulaşımını engellemiştir; E yanlıştır çünkü 'Zeytindağı' Kanal/4. Ordu karargâhı anılarıdır.",
+      "source": "Sunum 03, s. 71, 79–81"
+    },
+    {
+      "id": "m1_q22",
+      "topic": "I. Dünya Savaşı – Irak Cephesi",
+      "question": "Irak Cephesi'nde 28–29 Nisan 1916 tarihinde beş aylık kuşatma sonucunda General Townshend dahil 13.399 İngiliz askerinin Osmanlı kuvvetlerine teslim olduğu zafer ve ateşkes sonrası 7. maddeye dayanılarak 15 Kasım 1918'de İngilizlerce işgal edilen petrol kenti aşağıdakilerden hangisidir?",
+      "options": [
+        "A) Selman-ı Pak – Basra",
+        "B) Hamedan – Bağdat",
+        "C) Kût'ül-Amâre – Musul",
+        "D) El Ariş – Tikrit",
+        "E) Abadan – Samerra"
+      ],
+      "correctIndex": 2,
+      "explanation": "Doğru cevap C şıkkıdır: Selman-ı Pak'ta durdurulan General Townshend komutasındaki İngiliz kuvvetleri Kût'ül-Amâre'de kuşatılmış ve 28–29 Nisan 1916'da 13.399 askerle teslim olmuştur. Savaş bitiminde İngilizler henüz ulaşamadıkları Musul'a ise Mondros Mütarekesi'nin ardından 15 Kasım 1918'de 7. maddeyi gerekçe göstererek (6. Ordu Komutanı Ali İhsan Paşa'nın İstanbul emriyle çekilmesi üzerine) asker çıkarmıştır.",
+      "source": "Sunum 03, s. 75, 77–78"
+    },
+    {
+      "id": "m1_q23",
+      "topic": "I. Dünya Savaşı – Çanakkale Cephesi",
+      "question": "Çanakkale Zaferi'nin askeri ve siyasi sonuçlarıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "options": [
+        "A) İngiliz ve Fransızların Rusya'ya yardım ulaştıramaması, Rusya'nın sıkıntılarını artırarak Bolşevik İhtilali'ne ve Çarlık rejiminin yıkılmasına zemin hazırlamıştır.",
+        "B) Savaşın süresi üç yıl uzamış ve Bulgaristan İttifak Devletleri safında savaşa katılmıştır.",
+        "C) Mustafa Kemal'in Conkbayırı ve Anafartalar başarıları, ona Milli Mücadele önderliği için ordu ve millet nezdinde karizma kazandırmıştır.",
+        "D) Çanakkale'de kazanılan kesin zaferin ardından İtilaf Devletleri Osmanlı topraklarını paylaşma projelerinden tamamen vazgeçmiş ve hiçbir gizli antlaşma yapmamıştır.",
+        "E) Cephenin açılmasını öneren İngiliz Bahriye Bakanı Winston Churchill uzunca bir süre gözden düşmüştür."
+      ],
+      "correctIndex": 3,
+      "explanation": "D şıkkı yanlıştır: Çanakkale Zaferi İtilaf Devletleri'nin o anki paylaşım planlarını boşa çıkarsa da İtilaf Devletleri paylaşma projelerinden vazgeçmemiş; aksine 1915–1917 yılları arasında İstanbul, Londra, Petrograd, Sykes-Picot ve Saint-Jean-de-Maurienne gizli antlaşmalarını imzalamaya devam etmiştir. A, B, C ve E şıkları Slayt 95'teki doğrudan sonuçlardır.",
+      "source": "Sunum 03, s. 82, 95, 102"
+    },
+    {
+      "id": "m1_q24",
+      "topic": "I. Dünya Savaşı – Gizli Antlaşmalar",
+      "question": "I. Dünya Savaşı sırasında Osmanlı topraklarını paylaşmak için imzalanan gizli antlaşmalarla ilgili aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "options": [
+        "A) İstanbul (Boğazlar) Antlaşması (1915) – İstanbul ve Boğazların Rusya'ya bırakılması",
+        "B) Londra Antlaşması (26 Nisan 1915) – İtalya'nın İttifak'tan ayrılıp İtilaf safına geçmesi karşılığında On İki Ada, Antalya ve Konya yöresinin vadedilmesi",
+        "C) Sykes-Picot Antlaşması (16 Mayıs 1916) – Osmanlı'nın Orta Doğu topraklarının İngiltere ve Fransa arasında paylaşılması",
+        "D) Petrograd Protokolü (Mart 1916) – İngiltere, Fransa ve Rusya arasında Doğu Anadolu topraklarının (Trabzon batısından Van, Bitlis, Muş, Siirt ve Cizre'ye) Rusya'ya verilmesi",
+        "E) Saint-Jean-de-Maurienne Antlaşması (Nisan 1917) – Bolşevik Rusya tarafından hızla onaylanarak İzmir'in hukuken İtalya'ya devredilmesi"
+      ],
+      "correctIndex": 4,
+      "explanation": "E şıkkı yanlıştır: 19–21 Nisan 1917 Saint-Jean-de-Maurienne Antlaşması ile İtalya'ya İzmir, Aydın, Konya ve Antalya verilmek istenmiş ancak antlaşma Rusya'nın onayına bağlı tutulmuştur. Rus hükümeti Bolşevikler tarafından devrildiği için bu onay hiç gerçekleşmemiş ve antlaşma hiçbir zaman yürürlüğe girmemiştir.",
+      "source": "Sunum 03, s. 104–108"
+    },
+    {
+      "id": "m1_q25",
+      "topic": "Wilson İlkeleri ve Mondros Mütarekesi",
+      "question": "30 Ekim 1918'de Limni Adası Mondros Limanı'ndaki Agamemnon zırhlısında imzalanan Mondros Ateşkes Antlaşması ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "A) Osmanlı heyetine Padişahın talebi doğrultusunda Damat Ferit Paşa başkanlık etmiş ve mütareke 14 maddeden oluşmuştur.",
+        "B) 7. madde İtilaf Devletleri'ne güvenliklerini tehdit eden bir durumda herhangi bir stratejik noktayı işgal hakkı vermiş; 24. madde ise altı doğu vilayetinde (Sivas, Erzurum, Harput, Diyarbakır, Bitlis, Van) Ermeni devleti projesinin yolunu açmıştır.",
+        "C) Talat Paşa başkanlığındaki İttihat ve Terakki hükümeti tarafından imzalanmış ve Osmanlı ordusunun silahlarını elinde tutmasına izin verilmiştir.",
+        "D) Wilson İlkeleri'nin 12. maddesi gereğince Boğazların yalnızca Osmanlı savaş gemilerine açık kalması hükme bağlanmıştır.",
+        "E) Ateşkes sonrasında yalnızca Boğazlar işgal edilmiş; Anadolu toprakları fiilî işgale uğramamıştır."
+      ],
+      "correctIndex": 1,
+      "explanation": "Doğru cevap B şıkkıdır: Mondros'un en ağır maddesi olan 7. madde her stratejik noktanın işgaline hukuki zemin oluşturmuş; 24. madde ise İngilizce metinde 'altı Ermeni vilayeti' diye anılan Sivas, Erzurum, Harput, Diyarbakır, Bitlis ve Van'da işgal hakkı tanıyarak Doğu Anadolu'da Ermeni devleti projesini ortaya koymuştur. A yanlıştır (heyet başkanı Bahriye Nazırı Rauf Orbay, antlaşma 25 madde); C yanlıştır (Ahmet İzzet Paşa hükümeti döneminde imzalandı ve ordu terhis edildi); D yanlıştır (Wilson 12. madde Çanakkale Boğazı'nın tüm milletlerin ticaret gemilerine açık olmasını öngörür); E yanlıştır (İngiliz, Fransız, İtalyan ve Yunan işgalleri başladı).",
+      "source": "Sunum 03, s. 110–115"
+    }
+  ],
+  "duration_sec": 462.2,
+  "duration_label": "7:42"
+}

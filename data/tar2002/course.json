@@ -1,0 +1,61 @@
+{
+  "id": "tar2002",
+  "code": "TAR 2002",
+  "title": "Atatürk İlkeleri ve İnkılap Tarihi",
+  "subtitle": "10 Ders Sunumu (715 Slayt) • Final Sınavı Çalışma Paketi",
+  "exam": {
+    "label": "FİNAL SINAVI",
+    "dateText": "11 Aralık 2026 • Saat 11:30",
+    "questionCount": 20,
+    "durationMinutes": 30,
+    "penaltyFree": true,
+    "note": "Optik form için kurşun kalem unutma, en geç 10 dk önce salonda ol. Yanlış cevaplar doğruyu götürmüyor — hiçbir soruyu boş bırakma!"
+  },
+  "roadmap": [
+    {
+      "id": "s1",
+      "title": "1. Bölüm 3 Podcast Dinle (TBMM, Sevr, Cepheler, Mudanya, Lozan) — 8 dk (1.5x ile ~5.5 dk)",
+      "sub": "Vize sonrası en yoğun bölüm. Ardından Modül 3 konu testini çöz.",
+      "targetTab": "podcast",
+      "targetModule": "mod3"
+    },
+    {
+      "id": "s2",
+      "title": "2. Bölüm 4 Podcast Dinle (İnkılaplar, Anayasalar, Ekonomi, Dış Politika) — 8 dk (1.5x ile ~5.5 dk)",
+      "sub": "Vize sonrası ikinci büyük blok. Karşılaştırma tablolarına bak + Modül 4 testini çöz.",
+      "targetTab": "podcast",
+      "targetModule": "mod4"
+    },
+    {
+      "id": "s3",
+      "title": "3. Bölüm 1 & 2 Podcast Dinle (Vize Öncesi Hızlı Tekrar) — 15 dk (1.5x ile ~10 dk)",
+      "sub": "Islahatlar, Fikir Akımları, I. Dünya Savaşı, Mondros, Samsun–Kongreler–Misak-ı Millî.",
+      "targetTab": "podcast",
+      "targetModule": "mod1"
+    },
+    {
+      "id": "s4",
+      "title": "4. Bilgi Kartlarıyla Aktif Hatırlama (Bilmediklerin bitene kadar) — ~25 dk",
+      "sub": "Önce Modül 3–4, sonra tüm 105 kartta 'Sadece Bilmediklerim' turu (mobilde kaydırarak çöz!).",
+      "targetTab": "flashcards"
+    },
+    {
+      "id": "s5",
+      "title": "5. Gerçek 20 Soruluk Final Simülatörü (En az 2 farklı deneme) — ~30 dk",
+      "sub": "Yanlış yaptığın her sorunun açıklamasını oku ve 'Yanlışlarımı Tekrar Çöz' ile kapat.",
+      "targetTab": "quiz"
+    },
+    {
+      "id": "s6",
+      "title": "6. Sınav Sabahı 10 Dk Hızlı Özet Tekrarı",
+      "sub": "Karıştırılan tablolar ve tuzaklara son bakış.",
+      "targetTab": "cheat"
+    }
+  ],
+  "modules": [
+    "data/tar2002/mod1.json",
+    "data/tar2002/mod2.json",
+    "data/tar2002/mod3.json",
+    "data/tar2002/mod4.json"
+  ]
+}

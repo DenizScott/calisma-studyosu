@@ -1,0 +1,13 @@
+{
+  "appName": "Çalışma Stüdyosu",
+  "version": "1.0.0",
+  "defaultCourseId": "tar2002",
+  "courses": [
+    {
+      "id": "tar2002",
+      "code": "TAR 2002",
+      "name": "Atatürk İlkeleri ve İnkılap Tarihi",
+      "courseFile": "data/tar2002/course.json"
+    }
+  ]
+}

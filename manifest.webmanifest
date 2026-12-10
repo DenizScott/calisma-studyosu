@@ -1,0 +1,18 @@
+{
+  "name": "Çalışma Stüdyosu — İnteraktif Sınav Hazırlık",
+  "short_name": "Çalışma Stüdyosu",
+  "description": "Podcast, zihin haritası, bilgi kartları ve gerçek sınav simülatörü ile modüler ders çalışma platformu.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#b91c1c",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
