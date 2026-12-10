@@ -91,13 +91,17 @@ export function createFlashcardsController(container, ctx) {
     container.querySelector('#fcAgain').addEventListener('click', () => mark(false));
     container.querySelector('#fcKnow').addEventListener('click', () => mark(true));
 
-    document.addEventListener('keydown', (e) => {
+    if (window.__tarFcKeyHandler) {
+      document.removeEventListener('keydown', window.__tarFcKeyHandler);
+    }
+    window.__tarFcKeyHandler = (e) => {
       if (!container.classList.contains('active')) return;
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       if (e.code === 'Space') { e.preventDefault(); flip(); }
       else if (e.code === 'ArrowRight') { e.preventDefault(); mark(true); }
       else if (e.code === 'ArrowLeft') { e.preventDefault(); mark(false); }
-    });
+    };
+    document.addEventListener('keydown', window.__tarFcKeyHandler);
   }
 
   function renderPills() {

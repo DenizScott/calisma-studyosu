@@ -1,0 +1,43 @@
+{
+  "id": "tar2002_vize",
+  "courseId": "tar2002",
+  "periodId": "vize",
+  "periodLabel": "Vize Dönemi",
+  "code": "TAR 2002",
+  "title": "TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi",
+  "subtitle": "Vize Dönemi • İlk 5 Ders Sunumu (s. 3–125)",
+  "exam": {
+    "label": "VİZE DÖNEMİ",
+    "dateText": "İlk 5 Sunum Kapsamı (s. 3–125)",
+    "questionCount": 20,
+    "durationMinutes": 30,
+    "penaltyFree": true,
+    "note": "Osmanlı'nın çöküşü, ıslahatlar, fikir akımları, Trablusgarp–Balkan–I. Dünya Savaşı, Mondros, Atatürk'ün hayatı ve Millî Mücadele hazırlık dönemi."
+  },
+  "roadmap": [
+    {
+      "id": "v1",
+      "title": "1. Modül 1 Uzun Çalışma Videosu veya Podcast'i (Osmanlı, Islahatlar, Savaşlar)",
+      "sub": "Sunum 1–3 kapsamını detaylı dinle veya izle, ardından Modül 1 testini çöz.",
+      "targetTab": "video",
+      "targetModule": "mod1"
+    },
+    {
+      "id": "v2",
+      "title": "2. Modül 2 Uzun Çalışma Videosu veya Podcast'i (Atatürk, Samsun, Kongreler)",
+      "sub": "Sunum 4–5 kapsamını bitir, Erzurum–Sivas ve Amasya karşılaştırmalarını incele.",
+      "targetTab": "video",
+      "targetModule": "mod2"
+    },
+    {
+      "id": "v3",
+      "title": "3. 47 Bilgi Kartı & 20 Soruluk Vize Denemesi",
+      "sub": "Aktif hatırlama ve deneme sınavı ile pekiştir.",
+      "targetTab": "quiz"
+    }
+  ],
+  "modules": [
+    "data/tar2002/mod1.json",
+    "data/tar2002/mod2.json"
+  ]
+}

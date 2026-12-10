@@ -1,0 +1,64 @@
+{
+  "id": "tar2002_final",
+  "courseId": "tar2002",
+  "periodId": "final",
+  "periodLabel": "Final Dönemi",
+  "code": "TAR 2002",
+  "title": "TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi",
+  "subtitle": "Final Dönemi • 10 Ders Sunumu (715 Slayt) • Uzun Videolar & Podcastler",
+  "exam": {
+    "label": "FİNAL DÖNEMİ",
+    "dateText": "11 Aralık 2026 • Saat 11:30",
+    "questionCount": 20,
+    "durationMinutes": 30,
+    "penaltyFree": true,
+    "note": "Optik form için kurşun kalem unutma, en geç 10 dk önce salonda ol. Yanlış cevaplar doğruyu götürmüyor — hiçbir soruyu boş bırakma!"
+  },
+  "roadmap": [
+    {
+      "id": "s1",
+      "title": "1. Modül 3 Uzun Çalışma Videosu veya Podcast'i (TBMM, Sevr, Cepheler, Lozan)",
+      "sub": "Vize sonrası en yoğun bölüm. 1.25x–1.5x hızda izle/dinle, ardından Modül 3 testini çöz.",
+      "targetTab": "video",
+      "targetModule": "mod3"
+    },
+    {
+      "id": "s2",
+      "title": "2. Modül 4 Uzun Çalışma Videosu veya Podcast'i (İnkılaplar, Ekonomi, Dış Politika)",
+      "sub": "Vize sonrası ikinci ana blok. Karşılaştırma tablolarına göz at + Modül 4 testini çöz.",
+      "targetTab": "video",
+      "targetModule": "mod4"
+    },
+    {
+      "id": "s3",
+      "title": "3. Modül 1 & 2 Uzun Podcast / Video Tekrarı (Vize Öncesi Konular)",
+      "sub": "Islahatlar, Fikir Akımları, I. Dünya Savaşı, Mondros, Samsun–Kongreler–Misak-ı Millî.",
+      "targetTab": "podcast",
+      "targetModule": "mod1"
+    },
+    {
+      "id": "s4",
+      "title": "4. Bilgi Kartlarıyla Aktif Hatırlama (105 Kart)",
+      "sub": "Önce Modül 3–4, sonra tüm kartlarda 'Sadece Bilmediklerim' turu (mobilde kaydırarak çöz!).",
+      "targetTab": "flashcards"
+    },
+    {
+      "id": "s5",
+      "title": "5. Gerçek 20 Soruluk Final Simülatörü (En az 2 farklı deneme)",
+      "sub": "Yanlış yaptığın her sorunun açıklamasını oku ve 'Yanlışları Tekrar Çöz' ile açıkları kapat.",
+      "targetTab": "quiz"
+    },
+    {
+      "id": "s6",
+      "title": "6. Sınav Sabahı 10 Dk Hızlı Özet Tekrarı",
+      "sub": "Karıştırılan tablolar ve sınav tuzaklarına son bakış.",
+      "targetTab": "cheat"
+    }
+  ],
+  "modules": [
+    "data/tar2002/mod1.json",
+    "data/tar2002/mod2.json",
+    "data/tar2002/mod3.json",
+    "data/tar2002/mod4.json"
+  ]
+}

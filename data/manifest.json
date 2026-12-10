@@ -1,13 +1,31 @@
 {
   "appName": "Çalışma Stüdyosu",
-  "version": "1.0.0",
-  "defaultCourseId": "tar2002",
+  "appSubtitle": "Ders & Dönem Bazlı İnteraktif Sınav Hazırlık Platformu",
+  "version": "2.0.0",
   "courses": [
     {
       "id": "tar2002",
       "code": "TAR 2002",
       "name": "Atatürk İlkeleri ve İnkılap Tarihi",
-      "courseFile": "data/tar2002/course.json"
+      "fullTitle": "TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi",
+      "icon": "🏛️",
+      "description": "10 ders sunumu (715 slayt) baz alınarak hazırlanmış uzun çalışma videoları, detaylı iki sesli podcastler, zihin haritaları, bilgi kartları ve gerçek sınav simülatörü.",
+      "periods": [
+        {
+          "id": "final",
+          "label": "Final Dönemi",
+          "badge": "Aktif • Tüm Dönem (Sunum 1–11)",
+          "description": "Tüm dönem kapsamı (s. 3–307): 4 uzun çalışma videosu, 4 uzun sesli podcast, 105 bilgi kartı, 105 soru ve 20 soruluk final simülatörü.",
+          "courseFile": "data/tar2002/final.json"
+        },
+        {
+          "id": "vize",
+          "label": "Vize Dönemi",
+          "badge": "İlk Yarı (Sunum 1–5)",
+          "description": "Ara sınav kapsamı (s. 3–125): Osmanlı çöküşünden İstanbul'un işgali ve Misak-ı Millî'ye kadar 2 uzun video, 2 uzun podcast, 47 kart ve vize denemesi.",
+          "courseFile": "data/tar2002/vize.json"
+        }
+      ]
     }
   ]
 }

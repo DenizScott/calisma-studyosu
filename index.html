@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#b91c1c">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="description" content="Sesli podcast özetleri, zihin haritası, akıllı bilgi kartları ve gerçek sınav simülatörü ile etkileşimli ders çalışma stüdyosu.">
+  <meta name="description" content="Ders ve dönem bazlı uzun çalışma videoları, detaylı podcast özetleri, zihin haritaları, bilgi kartları ve gerçek sınav simülatörü.">
   <title>Çalışma Stüdyosu</title>
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="manifest" href="manifest.webmanifest">
@@ -15,25 +15,33 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
+      <!-- Üst Marka Satırı -->
       <div class="brand-row">
-        <div class="brand">
-          <span class="brand-badge" id="courseCodeBadge">YÜKLENİYOR</span>
+        <div class="brand" id="brandHomeTrigger" style="cursor:pointer;" title="Tüm Derslere Dön">
+          <span class="brand-badge" id="courseCodeBadge">STÜDYO</span>
           <div class="brand-text">
             <h1 id="courseTitleHeading">Çalışma Stüdyosu</h1>
-            <div class="brand-sub" id="courseSubtitleHeading">Veriler yükleniyor...</div>
+            <div class="brand-sub" id="courseSubtitleHeading">Ders ve dönem seçerek başla</div>
           </div>
         </div>
         <div class="top-actions">
-          <select id="courseSelect" class="course-select" aria-label="Ders seç" style="display:none;"></select>
-          <span id="globalMasteryBadge" class="badge badge-accent">Hazırlık: %0</span>
+          <span id="globalMasteryBadge" class="badge badge-accent" style="display:none;">Hazırlık: %0</span>
+          <button class="user-pill-btn" id="switchUserBtn" type="button" style="display:none;" title="Kullanıcı Değiştir"></button>
           <button class="icon-btn" id="themeToggle" type="button" title="Açık / Koyu Tema" aria-label="Tema değiştir">🌓</button>
         </div>
       </div>
 
-      <!-- Masaüstü sekme çubuğu -->
-      <nav class="tabs desktop-tabs" id="desktopTabs" aria-label="Ana sekmeler">
-        <button class="tab-btn active" data-tab="dashboard" type="button">🎯 Çalışma Rotam</button>
-        <button class="tab-btn" data-tab="podcast" type="button">🎧 Podcast</button>
+      <!-- 1. Seviye: Ana Ders Sekmeleri (Dersler arası geçiş) -->
+      <nav class="course-bar" id="courseNavBar" aria-label="Dersler"></nav>
+
+      <!-- 2. Seviye: Seçili Ders Altındaki Dönem Sekmeleri (örn. Final Dönemi / Vize Dönemi) -->
+      <nav class="period-bar" id="periodNavBar" aria-label="Dönemler" style="display:none;"></nav>
+
+      <!-- 3. Seviye (Masaüstü): Stüdyo Araç Sekmeleri -->
+      <nav class="tabs desktop-tabs" id="desktopTabs" aria-label="Çalışma sekmeleri" style="display:none;">
+        <button class="tab-btn active" data-tab="dashboard" type="button">🎯 Rota</button>
+        <button class="tab-btn" data-tab="video" type="button">🎬 Çalışma Videoları</button>
+        <button class="tab-btn" data-tab="podcast" type="button">🎧 Podcastler</button>
         <button class="tab-btn" data-tab="mindmap" type="button">🗺️ Harita &amp; Tablolar</button>
         <button class="tab-btn" data-tab="flashcards" type="button">🃏 Kartlar</button>
         <button class="tab-btn" data-tab="quiz" type="button">📝 Test &amp; Sınav</button>
@@ -45,33 +53,33 @@
   <main class="container" id="appMain">
     <div id="loadingBanner" class="card" style="text-align:center; padding:36px 20px;">
       <div style="font-size:28px; margin-bottom:8px;">📚</div>
-      <h2>Ders Modülleri Yükleniyor...</h2>
-      <p class="muted small">Podcastler, bilgi kartları ve soru havuzu hazırlanıyor.</p>
+      <h2>Çalışma Stüdyosu Yükleniyor...</h2>
+      <p class="muted small">Ders listesi hazırlanıyor.</p>
     </div>
 
-    <!-- 1. DASHBOARD -->
-    <section id="panel-dashboard" class="panel"></section>
+    <!-- Giriş / Kullanıcı Profili Seçim Ekranı -->
+    <section id="view-profiles" style="display:none;"></section>
 
-    <!-- 2. PODCAST -->
-    <section id="panel-podcast" class="panel"></section>
+    <!-- Ders Portalı ve Dönem Seçim Görünümü -->
+    <section id="view-portal" style="display:none;"></section>
 
-    <!-- 3. MINDMAP / TABLES / TIMELINE -->
-    <section id="panel-mindmap" class="panel"></section>
-
-    <!-- 4. FLASHCARDS -->
-    <section id="panel-flashcards" class="panel"></section>
-
-    <!-- 5. QUIZ & EXAM SIMULATOR -->
-    <section id="panel-quiz" class="panel"></section>
-
-    <!-- 6. CHEAT SHEET -->
-    <section id="panel-cheat" class="panel"></section>
+    <!-- Aktif Dönem Stüdyo Panelleri -->
+    <div id="view-studio" style="display:none;">
+      <section id="panel-dashboard" class="panel"></section>
+      <section id="panel-video" class="panel"></section>
+      <section id="panel-podcast" class="panel"></section>
+      <section id="panel-mindmap" class="panel"></section>
+      <section id="panel-flashcards" class="panel"></section>
+      <section id="panel-quiz" class="panel"></section>
+      <section id="panel-cheat" class="panel"></section>
+    </div>
   </main>
 
-  <!-- Mobil alt gezinme çubuğu (native uygulama deneyimi) -->
-  <nav class="mobile-nav" id="mobileTabs" aria-label="Mobil sekmeler">
+  <!-- Mobil Alt Gezinme Çubuğu (sadece dönem stüdyosundayken görünür) -->
+  <nav class="mobile-nav" id="mobileTabs" aria-label="Mobil sekmeler" style="display:none;">
     <button class="mnav-btn active" data-tab="dashboard" type="button"><span class="mnav-ico">🎯</span><span>Rota</span></button>
-    <button class="mnav-btn" data-tab="podcast" type="button"><span class="mnav-ico">🎧</span><span>Podcast</span></button>
+    <button class="mnav-btn" data-tab="video" type="button"><span class="mnav-ico">🎬</span><span>Video</span></button>
+    <button class="mnav-btn" data-tab="podcast" type="button"><span class="mnav-ico">🎧</span><span>Ses</span></button>
     <button class="mnav-btn" data-tab="mindmap" type="button"><span class="mnav-ico">🗺️</span><span>Harita</span></button>
     <button class="mnav-btn" data-tab="flashcards" type="button"><span class="mnav-ico">🃏</span><span>Kart</span></button>
     <button class="mnav-btn" data-tab="quiz" type="button"><span class="mnav-ico">📝</span><span>Sınav</span></button>
