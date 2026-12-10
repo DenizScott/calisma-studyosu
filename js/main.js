@@ -1,5 +1,5 @@
 /**
- * Uygulama giriş noktası v2.2:
+ * Uygulama giriş noktası:
  *   1) #home -> Ana Dersler Portalı (örn. TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi)
  *   2) #<courseId> -> Ders içi Dönem Seçimi (örn. Final Dönemi / Vize Dönemi)
  *   3) #<courseId>/<periodId> -> Dönem Çalışma Stüdyosu (Rota, Video, Podcast, Harita, Kart, Sınav, Özet)
@@ -36,8 +36,6 @@ document.getElementById('themeToggle').addEventListener('click', () => {
   setTheme(currentTheme);
 });
 
-document.getElementById('brandHomeTrigger').addEventListener('click', () => navigateTo('#home'));
-
 function navigateTo(hash) {
   if (window.location.hash !== hash) {
     window.location.hash = hash;
@@ -60,7 +58,7 @@ function switchTab(tabId) {
   document.querySelectorAll('.panel').forEach((panel) => {
     panel.classList.toggle('active', panel.id === `panel-${tabId}`);
   });
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  window.scrollTo({ top: 0 });
 }
 
 document.querySelectorAll('[data-tab]').forEach((btn) => {
@@ -75,7 +73,7 @@ function renderTopCourseBar() {
   const homeBtn = document.createElement('button');
   homeBtn.type = 'button';
   homeBtn.className = 'course-tab' + (!currentCourseId ? ' active' : '');
-  homeBtn.textContent = '🏠 Tüm Dersler';
+  homeBtn.textContent = 'Tüm Dersler';
   homeBtn.addEventListener('click', () => navigateTo('#home'));
   bar.appendChild(homeBtn);
 
@@ -83,7 +81,19 @@ function renderTopCourseBar() {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'course-tab' + (currentCourseId === c.id ? ' active' : '');
-    btn.textContent = `${c.icon || '📚'} ${c.fullTitle || `${c.code} ${c.name}`}`;
+    const title = c.fullTitle || [c.code, c.name].filter(Boolean).join(' ');
+    btn.setAttribute('aria-label', title);
+    btn.title = title;
+    if (c.code) {
+      const code = document.createElement('span');
+      code.className = 'course-tab-code';
+      code.textContent = c.code;
+      btn.appendChild(code);
+    }
+    const label = document.createElement('span');
+    label.className = 'course-tab-title';
+    label.textContent = title;
+    btn.appendChild(label);
     btn.addEventListener('click', () => navigateTo(`#${c.id}`));
     bar.appendChild(btn);
   });

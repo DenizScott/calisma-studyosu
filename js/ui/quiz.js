@@ -79,7 +79,7 @@ export function createQuizController(container, ctx) {
       wBtn.style.justifyContent = 'space-between';
       wBtn.innerHTML = `
         <span>🔁 Sadece Daha Önce Yanlış Yaptıklarım</span>
-        <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff;">${ctx.state.wrongQIds.length} soru</span>
+        <span class="badge badge-on-primary">${ctx.state.wrongQIds.length} soru</span>
       `;
       wBtn.addEventListener('click', () => startPractice('wrong'));
       pList.appendChild(wBtn);

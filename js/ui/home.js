@@ -8,68 +8,54 @@ import { esc } from '../utils.js';
 export function renderCoursesHome(container, manifest, handlers) {
   const courses = manifest.courses || [];
   container.innerHTML = `
-    <div class="card exam-banner" style="margin-bottom:18px;">
-      <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff;">ÇALIŞMA STÜDYOSU</span>
-      <h2 style="margin-top:8px; font-size:23px;">Dersini Seç, Dönemine Gir, Çalışmaya Başla</h2>
-      <p class="muted small" style="margin:6px 0 0; max-width:720px;">
-        Her ders kendi sekmesinde ve kendi dönemleri (Vize / Final) altında düzenlenir. İlerleme yalnızca kendi cihazında saklanır; arkadaşlarınla güvenle paylaşabilirsin.
-      </p>
+    <div class="course-portal">
+      <section class="portal-intro" aria-labelledby="portalTitle">
+        <h2 id="portalTitle">Dersini seç.<br><span>Dönemine gir.</span><br>Çalışmaya başla.</h2>
+        <p>Videolar, podcastler, bilgi kartları ve deneme sınavlarıyla hazırlan.</p>
+        <p class="portal-note">İlerlemen kendi tarayıcında saklanır.</p>
+      </section>
+      <section class="course-directory" aria-labelledby="directoryTitle">
+        <h2 id="directoryTitle">Dersler</h2>
+        <div class="course-list" id="coursePortalGrid"></div>
+      </section>
     </div>
-
-    <div class="grid-2" id="coursePortalGrid"></div>
   `;
 
-  const grid = container.querySelector('#coursePortalGrid');
+  const list = container.querySelector('#coursePortalGrid');
+  if (!courses.length) {
+    list.innerHTML = '<p class="course-hub-body muted">Henüz ders eklenmedi.</p>';
+  }
+
   courses.forEach((course) => {
-    const card = document.createElement('div');
-    card.className = 'card course-hub-card';
+    const card = document.createElement('article');
+    card.className = 'course-hub-card';
     card.innerHTML = `
-      <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
-        <div style="display:flex; align-items:center; gap:10px;">
-          <span class="course-hub-ico">${esc(course.icon || '📚')}</span>
-          <div>
-            <span class="badge badge-high">${esc(course.code)}</span>
-            <h2 style="margin:6px 0 0; font-size:19px;">${esc(course.fullTitle || `${course.code} ${course.name}`)}</h2>
-          </div>
-        </div>
+      <div class="course-hub-body">
+        <span class="course-hub-code">${esc(course.code)}</span>
+        <h3>${esc(course.name || course.fullTitle || course.code)}</h3>
+        <p>${esc(course.description || '')}</p>
       </div>
-      <p class="small muted" style="margin:10px 0 14px;">${esc(course.description || '')}</p>
-      <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between;">
-        <div style="display:flex; flex-wrap:wrap; gap:8px;" class="js-period-pills"></div>
-        <button class="btn btn-primary js-open-course" type="button">Derse Gir →</button>
+      <div class="course-hub-actions">
+        <button class="btn js-open-course" type="button">Dönemleri Gör →</button>
+        <div class="course-shortcuts"></div>
       </div>
     `;
 
     card.querySelector('.js-open-course').addEventListener('click', () => handlers.onOpenCourse(course.id));
 
-    const pillWrap = card.querySelector('.js-period-pills');
-    (course.periods || []).forEach((p, idx) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = idx === 0 ? 'btn btn-sm btn-accent' : 'btn btn-sm';
-      btn.textContent = p.label;
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        handlers.onOpenPeriod(course.id, p.id);
-      });
-      pillWrap.appendChild(btn);
+    const shortcuts = card.querySelector('.course-shortcuts');
+    (course.periods || []).forEach((period) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'btn btn-sm';
+      button.textContent = period.label;
+      button.setAttribute('aria-label', `${course.fullTitle || course.name || course.code} — ${period.label}`);
+      button.addEventListener('click', () => handlers.onOpenPeriod(course.id, period.id));
+      shortcuts.appendChild(button);
     });
 
-    grid.appendChild(card);
+    list.appendChild(card);
   });
-
-  // Extensibility info card
-  const extCard = document.createElement('div');
-  extCard.className = 'card';
-  extCard.style.cssText = 'border:2px dashed var(--border); background:var(--surface-2); display:flex; flex-direction:column; justify-content:center;';
-  extCard.innerHTML = `
-    <span class="badge badge-accent" style="width:fit-content;">MODÜLER MİMARİ</span>
-    <h3 style="margin-top:10px;">+ Yeni Ders Eklemeye Hazır</h3>
-    <p class="small muted" style="margin:4px 0 0;">
-      Yeni bir ders (ör. <strong>Genel İletişim</strong>, <strong>Türk Dili</strong> vb.) eklendiğinde burada kendi kartıyla ve üstteki ders sekmelerinde anında yerini alır.
-    </p>
-  `;
-  grid.appendChild(extCard);
 }
 
 export function renderPeriodPicker(container, course, handlers) {

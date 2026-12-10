@@ -29,11 +29,11 @@ export function renderDashboard(container, ctx) {
     <div class="card exam-banner">
       <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:12px;">
         <div style="max-width:680px;">
-          <span class="badge" style="background:rgba(255,255,255,0.2); color:#fff;">${esc(exam.label || course.periodLabel || 'SINAV')}</span>
+          <span class="badge badge-high">${esc(exam.label || course.periodLabel || 'SINAV')}</span>
           <h2 style="margin-top:8px; font-size:21px;">${esc(exam.dateText || course.title)}</h2>
           <p class="muted small" style="margin:4px 0 0;">${esc(exam.note || '')}</p>
         </div>
-        <button class="btn" id="dashStartExamBtn" type="button" style="background:#fff; color:#991b1b; border:none;">
+        <button class="btn btn-primary" id="dashStartExamBtn" type="button">
           ⏱️ Hemen ${exam.questionCount || 20} Soruluk Deneme Çöz
         </button>
       </div>
