@@ -1,6 +1,6 @@
 {
   "id": "video-kirpma",
-  "title": "Video katmanını kırpma ve bölme",
+  "title": "Katmanı kırp ve böl",
   "minutes": 7,
   "outcome": "Bir katmanı yalnız istediğin saniyelerde görünür yapacak, aynı kaynağı iki bağımsız katmana böleceksin.",
   "concept": "In/Out noktaları katmanın sahnede görünür olduğu zamanı sınırlar. Split Layer katmanı ikiye böler. Work Area önizleme ve uygun render ayarlarında çıktı aralığı belirler. Bunlar kaynak videoyu değiştirmez.",
@@ -34,5 +34,30 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html"
     }
   ],
-  "order": 2
+  "order": 2,
+  "keywords": "split layer trim crop mask",
+  "setup": "Plan A’yı New Composition simgesine sürükle. Plan B’yi aynı kompozisyona ekle.",
+  "clips": [
+    {
+      "id": "BwSTeVAWx0U",
+      "title": "Kes ve böl",
+      "start": 0,
+      "end": 134,
+      "language": "TR"
+    },
+    {
+      "id": "d7CO88wBS_s",
+      "title": "Maske ile kadrajı daralt",
+      "start": 5273,
+      "end": 5643,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
 }

@@ -23,8 +23,8 @@ export function createFlashcardsController(container, ctx) {
         <div class="pill-bar" id="fcPills"></div>
         <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between;">
           <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
-            <button class="btn btn-sm" id="fcUnknownBtn" type="button">🎯 Sadece Bilmediklerim</button>
-            <button class="btn btn-sm" id="fcShuffleBtn" type="button">🔀 Karıştır</button>
+            <button class="btn btn-sm" id="fcUnknownBtn" type="button">Sadece Bilmediklerim</button>
+            <button class="btn btn-sm" id="fcShuffleBtn" type="button">Karıştır</button>
             <span class="small muted" id="fcCounter">0 / 0</span>
           </div>
           <span class="tiny muted">Dokun: Çevir • Sola Kaydır (←): Tekrar • Sağa Kaydır (→): Bildim</span>
@@ -46,9 +46,9 @@ export function createFlashcardsController(container, ctx) {
 
         <div class="fc-actions">
           <button class="btn" id="fcPrev" type="button">◀ Önceki</button>
-          <button class="btn" id="fcHintBtn" type="button">💡 İpucu</button>
-          <button class="btn" id="fcAgain" type="button" style="border-color:var(--warning); color:var(--warning);">🔁 Tekrar Et</button>
-          <button class="btn btn-ok" id="fcKnow" type="button">✅ Bildim</button>
+          <button class="btn" id="fcHintBtn" type="button">İpucu</button>
+          <button class="btn" id="fcAgain" type="button" style="border-color:var(--warning); color:var(--warning);">Tekrar Et</button>
+          <button class="btn btn-ok" id="fcKnow" type="button">✓ Bildim</button>
           <button class="btn" id="fcNext" type="button">Sonraki ▶</button>
         </div>
       </div>
@@ -138,7 +138,7 @@ export function createFlashcardsController(container, ctx) {
     const cardEl = container.querySelector('#fcCard');
     if (!deck.length) {
       container.querySelector('#fcCounter').textContent = '0 / 0';
-      container.querySelector('#fcSideLabel').textContent = 'TEBRİKLER 🎉';
+      container.querySelector('#fcSideLabel').textContent = 'TEBRİKLER';
       container.querySelector('#fcTopic').textContent = '';
       container.querySelector('#fcMain').textContent = 'Bu filtrede bilinmeyen kart kalmadı! Tüm kartları tekrar görmek için "Sadece Bilmediklerim" filtresini kapatabilirsin.';
       container.querySelector('#fcHint').textContent = '';
@@ -149,7 +149,7 @@ export function createFlashcardsController(container, ctx) {
 
     const c = deck[index];
     const isKnown = !!ctx.state.fcKnown[c.id];
-    container.querySelector('#fcCounter').textContent = `Kart ${index + 1} / ${deck.length}${isKnown ? ' • ✅ Bildiğin kart' : ''}`;
+    container.querySelector('#fcCounter').textContent = `Kart ${index + 1} / ${deck.length}${isKnown ? ' • ✓ Bildiğin kart' : ''}`;
     container.querySelector('#fcTopic').textContent = `Modül ${c.modOrder} • ${c.topic}`;
     cardEl.classList.toggle('flipped', flipped);
 
@@ -158,7 +158,7 @@ export function createFlashcardsController(container, ctx) {
       sideLabel.className = 'fc-side-label badge badge-accent';
       sideLabel.textContent = 'SORU / KAVRAM (Çevirmek için dokun)';
       container.querySelector('#fcMain').textContent = c.front;
-      container.querySelector('#fcHint').textContent = hintShown && c.hint ? `💡 İpucu: ${c.hint}` : '';
+      container.querySelector('#fcHint').textContent = hintShown && c.hint ? `İpucu: ${c.hint}` : '';
     } else {
       sideLabel.className = 'fc-side-label badge badge-ok';
       sideLabel.textContent = 'CEVAP';

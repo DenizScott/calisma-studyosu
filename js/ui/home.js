@@ -10,12 +10,13 @@ export function renderCoursesHome(container, manifest, handlers) {
   container.innerHTML = `
     <div class="course-portal">
       <section class="portal-intro" aria-labelledby="portalTitle">
-        <h2 id="portalTitle">Dersini seç.<br><span>Dönemine gir.</span><br>Çalışmaya başla.</h2>
-        <p>Ders notlarını tekrar et veya örnek dosyalarla video ve animasyon çalış.</p>
+        <p class="eyebrow">Ders arşivi / ${String(courses.length).padStart(2, '0')} ders</p>
+        <h2 id="portalTitle">DERSİNİ SEÇ.<br><span>ÇALIŞ.</span><br>TEKRAR ET.</h2>
+        <p>Sınava hazırlan veya bir programı adım adım öğren. Kaldığın yerden devam etmek için dersini aç.</p>
         <p class="portal-note">İlerlemen kendi tarayıcında saklanır.</p>
       </section>
       <section class="course-directory" aria-labelledby="directoryTitle">
-        <h2 id="directoryTitle">Dersler</h2>
+        <h2 class="visually-hidden" id="directoryTitle">Dersler</h2>
         <div class="course-list" id="coursePortalGrid"></div>
       </section>
     </div>
@@ -36,7 +37,7 @@ export function renderCoursesHome(container, manifest, handlers) {
         <p>${esc(course.description || '')}</p>
       </div>
       <div class="course-hub-actions">
-        <button class="btn js-open-course" type="button">${course.format === 'practice' ? 'Eğitimi Gör →' : 'Dönemleri Gör →'}</button>
+        <button class="btn js-open-course" type="button">Dersi aç →</button>
         <div class="course-shortcuts"></div>
       </div>
     `;
@@ -44,7 +45,7 @@ export function renderCoursesHome(container, manifest, handlers) {
     card.querySelector('.js-open-course').addEventListener('click', () => handlers.onOpenCourse(course.id));
 
     const shortcuts = card.querySelector('.course-shortcuts');
-    (course.format === 'practice' ? [] : course.periods || []).forEach((period) => {
+    (course.periods || []).forEach((period) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'btn btn-sm';
@@ -60,17 +61,10 @@ export function renderCoursesHome(container, manifest, handlers) {
 
 export function renderPeriodPicker(container, course, handlers) {
   container.innerHTML = `
-    <div class="card">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-        <div>
-          <span class="badge badge-high">${esc(course.code)}</span>
-          <h2 style="margin:6px 0 4px; font-size:22px;">${esc(course.fullTitle || `${course.code} ${course.name}`)}</h2>
-          <p class="small muted" style="margin:0;">${course.format === 'practice' ? 'Konu anlatımlarına ve uygulama dosyalarına geç.' : 'Çalışmak istediğin dönemi seç:'}</p>
-        </div>
-        <button class="btn btn-sm" id="backToHomeBtn" type="button">← Tüm Dersler</button>
-      </div>
-    </div>
-
+    <header class="picker-heading">
+      <button class="btn btn-sm" id="backToHomeBtn" type="button">← Tüm dersler</button>
+      <h2>${course.format === 'practice' ? 'Program seç' : 'Dönem seç'}</h2>
+    </header>
     <div class="grid-2" id="periodPickerGrid"></div>
   `;
 
@@ -80,12 +74,12 @@ export function renderPeriodPicker(container, course, handlers) {
   (course.periods || []).forEach((p, idx) => {
     const card = document.createElement('div');
     card.className = 'card period-pick-card';
-    card.style.borderTop = idx === 0 ? '4px solid var(--primary)' : '4px solid var(--accent)';
+
     card.innerHTML = `
-      <span class="badge ${idx === 0 ? 'badge-high' : 'badge-accent'}">${esc(p.badge || p.label)}</span>
-      <h2 style="margin:10px 0 6px; font-size:21px;">${esc(p.label)}</h2>
+      <span class="eyebrow">[${String(idx+1).padStart(2,'0')}] ${esc(p.badge || p.label)}</span>
+      <h2>${esc(p.label)}</h2>
       <p class="small muted" style="margin:0 0 16px;">${esc(p.description || '')}</p>
-      <button class="btn ${idx === 0 ? 'btn-primary' : 'btn-accent'} js-enter-period" type="button">${course.format === 'practice' ? 'Konulara Başla →' : `${esc(p.label)} Stüdyosunu Aç →`}</button>
+      <button class="btn ${idx === 0 ? 'btn-primary' : 'btn-accent'} js-enter-period" type="button">${course.format === 'practice' ? 'Uygulamaları aç →' : 'Çalışmaya başla →'}</button>
     `;
     card.querySelector('.js-enter-period').addEventListener('click', () => handlers.onOpenPeriod(course.id, p.id));
     grid.appendChild(card);

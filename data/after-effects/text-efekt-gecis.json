@@ -1,6 +1,6 @@
 {
   "id": "text-efekt-gecis",
-  "title": "Metne efekt ve giriş animasyonu verme",
+  "title": "Harfleri sırayla göster",
   "minutes": 9,
   "outcome": "Bir başlığı karakter karakter ortaya çıkaracak, sona yumuşak bir çıkış ekleyeceksin.",
   "concept": "Katmanın Opacity değeri metnin tamamını etkiler. Text Animator ise Range Selector’ın seçtiği karakterlere uygulanır. Aynı başlığa hem harf bazlı giriş hem tüm katmana çıkış verebilirsin.",
@@ -32,5 +32,29 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/get-started/understand-after-effects-workflow/workflows.html"
     }
   ],
-  "order": 6
+  "order": 4,
+  "keywords": "text animator range selector opacity typewriter yazı geçiş",
+  "setup": "Plan B ile bir kompozisyon aç. Metin en az üç saniye sahnede kalsın. Videodaki yazı efektini aşağıda kendi başlığına uygulayacaksın.",
+  "clips": [
+    {
+      "id": "_28MzZIVuQQ",
+      "title": "Harflerin açılışını izle",
+      "start": 0,
+      "end": 145,
+      "language": "EN"
+    },
+    {
+      "id": "d7CO88wBS_s",
+      "title": "Anahtar kareleri tanı",
+      "start": 2349,
+      "end": 2588,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    0,
+    1
+  ]
 }

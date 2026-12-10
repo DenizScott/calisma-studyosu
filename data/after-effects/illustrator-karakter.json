@@ -1,6 +1,6 @@
 {
   "id": "illustrator-karakter",
-  "title": "Illustrator’dan karakter alıp uzuvlarını oynatma",
+  "title": "Karakterin kol ve bacaklarını oynat",
   "minutes": 15,
   "outcome": "Altı parçalı bir çocuk çizimini After Effects’e katmanlarıyla getirip kolları ve bacakları eklem noktalarından hareket ettireceksin.",
   "concept": "Ayrı Illustrator katmanları AE’de ayrı katmanlara dönüşür. Anchor Point uzvun döneceği eklemdir. Parenting, gövde hareket ettiğinde bağlı uzuvları beraber taşır; her uzuv kendi dönüşünü yine yapabilir.",
@@ -12,7 +12,9 @@
     "Katman sırasını bozma. Şeffaf çevreyi koru. File > Save As ile Adobe Illustrator (.ai) kaydet ve Create PDF Compatible File açık olsun.",
     "After Effects’te File > Import > File ile .ai dosyasını Composition – Retain Layer Sizes olarak içe aktar. Oluşan karakter kompozisyonunu aç ve Timeline’da altı katmanı gör.",
     "Pan Behind (Anchor Point) aracıyla kol anchor’larını omuzlara, bacak anchor’larını kalçalara taşı. Transform > Rotation değerini az değiştirerek eklemin yerini kontrol et.",
-    "Parent & Link sütununda başı, kolları ve bacakları gövdeye bağla. Bir kol için Rotation’da 0, 0,5 ve 1. saniyelere örneğin 0°, −25°, 0° kareleri koy. Diğer kolu ve bir bacağı farklı yönde küçük açılarla dene.",
+    "Parent & Link sütununda baş, kol ve bacak katmanlarının her biri için gövdeyi seç. Gövdenin kendisi bağımsız kalsın.",
+    "Bir kolu seçip R’ye bas. İlk karede Rotation saatini aç ve 0° gir. Yarım saniyede −25°, birinci saniyede tekrar 0° gir. Kol gövdeye doğru gidiyorsa açının işaretini değiştir.",
+    "Bir bacağı seçip R ile aynı işlemi 0°, 12°, 0° değerleriyle dene. Bacağı birkaç kare geç başlatarak hareketleri ayır.",
     "Gövdeyi biraz sağa taşıyıp bütün parçaların beraber geldiğini doğrula. Dirseği bükmek istersen ayrı ön kol katmanı oluşturabilir veya esnek çizim için Puppet Position Pin deneyebilirsin."
   ],
   "checks": [
@@ -42,5 +44,61 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-with-puppet-tools/animating-puppet-tools.html"
     }
   ],
-  "order": 10
+  "order": 9,
+  "keywords": "illustrator anchor point parent rig rotation çocuk uzuv",
+  "setup": "Çizimi Illustrator’da aç. Örnekteki altı parça baş, gövde, iki kol ve iki bacaktır. Her uzuv kendi ekleminden dönecek.",
+  "clips": [
+    {
+      "id": "gSo-Sq_S-34",
+      "title": "Katmanları ayır",
+      "start": 17,
+      "end": 156,
+      "language": "TR"
+    },
+    {
+      "id": "gSo-Sq_S-34",
+      "title": "Illustrator dosyasını aktar",
+      "start": 156,
+      "end": 445,
+      "language": "TR"
+    },
+    {
+      "id": "TiBiDrKvhHU",
+      "title": "Eklemleri yerleştir",
+      "start": 84,
+      "end": 184,
+      "language": "EN"
+    },
+    {
+      "id": "TiBiDrKvhHU",
+      "title": "Parçaları bağla",
+      "start": 184,
+      "end": 312,
+      "language": "EN"
+    },
+    {
+      "id": "TiBiDrKvhHU",
+      "title": "Karakteri oynat",
+      "start": 312,
+      "end": 908,
+      "language": "EN"
+    },
+    {
+      "id": "TiBiDrKvhHU",
+      "title": "Sonucu gör",
+      "start": 908,
+      "end": 933,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5
+  ]
 }

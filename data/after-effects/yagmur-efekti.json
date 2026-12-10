@@ -1,6 +1,6 @@
 {
   "id": "yagmur-efekti",
-  "title": "CC Rainfall ile yağmur efekti",
+  "title": "Yağmur ekle",
   "minutes": 7,
   "outcome": "Plan B’ye yönü ve yoğunluğu ayarlanmış bir yağmur ekleyeceksin.",
   "concept": "Yağmurun çizgileri kar tanelerinden daha hızlı ve ince görünür. Rüzgâr çizgileri yatırır. Yoğunluk ve opaklık arttıkça yağmur görünür olur ama özne kaybolabilir.",
@@ -28,5 +28,36 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html"
     }
   ],
-  "order": 4
+  "order": 6,
+  "keywords": "rain rainfall",
+  "setup": "Plan B ile başla. Adobe kaydında efekt ayrı bir ayar katmanına uygulanıyor. Aşağıdaki alıştırmada klibin kopyasını kullanabilirsin.",
+  "clips": [
+    {
+      "id": "sZRRkbjyee4",
+      "title": "Yağmuru ekle",
+      "start": 50,
+      "end": 89,
+      "language": "EN"
+    },
+    {
+      "id": "sZRRkbjyee4",
+      "title": "Damlaları ayarla",
+      "start": 89,
+      "end": 148,
+      "language": "EN"
+    },
+    {
+      "id": "sZRRkbjyee4",
+      "title": "Derinlik ver",
+      "start": 148,
+      "end": 182,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    1,
+    1
+  ]
 }

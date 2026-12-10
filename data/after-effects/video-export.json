@@ -1,10 +1,13 @@
 {
   "id": "video-export",
-  "title": "Kompozisyonu MP4 dışa aktarma",
+  "title": "Kompozisyonu MP4 olarak kaydet",
   "minutes": 7,
   "outcome": "8 saniyelik kompozisyonu doğru süre ve sesle H.264 MP4 olarak dışa aktaracaksın.",
   "concept": "Render Settings nelere ve hangi aralığa render uygulanacağını belirler. Output Module dosya biçimini, Output To dosyanın konumunu belirler. Proje dosyası tek başına oynatılabilir bir video değildir.",
-  "files": [],
+  "files": [
+    "plan-a",
+    "muzik"
+  ],
   "steps": [
     "Çıktısını almak istediğin kompozisyonu etkinleştir, 1280 × 720 ve 24 fps ayarlarını ve doğru süreyi kontrol et.",
     "Composition > Add to Render Queue seç. Render Settings içinde tüm kompozisyonu veya bilinçli olarak ayarladığın Work Area’yı seç.",
@@ -30,5 +33,29 @@
       "url": "https://helpx.adobe.com/my_en/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
     }
   ],
-  "order": 9
+  "order": 11,
+  "keywords": "export render queue media encoder çıktı",
+  "setup": "Hazır sahneni aç. İlk kez deniyorsan Plan A ve müziği sekiz saniyelik tek bir kompozisyona koy.",
+  "clips": [
+    {
+      "id": "SOC_zQLhvMo",
+      "title": "Adobe ile Render Queue",
+      "start": 0,
+      "end": 56,
+      "language": "EN"
+    },
+    {
+      "id": "WZukJJjuMC4",
+      "title": "Media Encoder seçeneği",
+      "start": 1162,
+      "end": 1303,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    0,
+    0
+  ]
 }

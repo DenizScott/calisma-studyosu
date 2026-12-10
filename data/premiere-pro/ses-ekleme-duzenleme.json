@@ -1,10 +1,11 @@
 {
   "id": "ses-ekleme-duzenleme",
-  "title": "Ses ekleme ve seviyeleri düzenleme",
+  "title": "Ses ekle ve seviyeyi ayarla",
   "minutes": 8,
   "outcome": "Müziği ve ses işaretlerini ayrı kanallara koyacak, aralarındaki dengeyi ve müziğin çıkışını ayarlayacaksın.",
   "concept": "Bir klibin sesini değiştirmek yalnız o klibi etkiler; kanal seviyesi o kanaldaki her klibi etkiler. dB ölçerinde 0 dBFS dijital tavandır. Sesleri birlikte dinleyip ayrı ölçmelisin.",
   "files": [
+    "plan-a",
     "muzik",
     "ses-isaretleri"
   ],
@@ -33,5 +34,36 @@
       "url": "https://helpx.adobe.com/ca/premiere/desktop/add-audio-effects/basic-audio-editing/audio-editing-concepts.html"
     }
   ],
-  "order": 4
+  "order": 4,
+  "keywords": "audio gain volume fade müzik",
+  "setup": "Önceki sekansı veya Plan A’yı aç. İki ses dosyasından biri müzik, diğeri ritmi duymana yardımcı olacak kısa işaretler içeriyor.",
+  "clips": [
+    {
+      "id": "wXnEk5A5sqo",
+      "title": "Ses seviyesini ayarla",
+      "start": 0,
+      "end": 188,
+      "language": "TR"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Müzik ekle",
+      "start": 1467,
+      "end": 1529,
+      "language": "TR"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Anahtar kare mantığı",
+      "start": 1329,
+      "end": 1467,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    1,
+    0,
+    2,
+    0
+  ]
 }

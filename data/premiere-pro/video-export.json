@@ -1,10 +1,13 @@
 {
   "id": "video-export",
-  "title": "Videoyu MP4 olarak dışa aktarma",
+  "title": "MP4 olarak dışa aktar",
   "minutes": 7,
   "outcome": "Kurgunun tamamını H.264 MP4 olarak kaydedecek ve doğru dosyanın çıktığını doğrulayacaksın.",
   "concept": "Sekans proje içinde düzenlenebilir kalır. Export, seçili zaman aralığını belirtilen boyut, kare hızı ve sesle oynatılabilir bir dosyaya dönüştürür.",
-  "files": [],
+  "files": [
+    "plan-a",
+    "muzik"
+  ],
   "steps": [
     "Timeline’da doğru sekansı etkinleştir. Önce baştan sona oynat, son kareyi ve ses seviyesini kontrol et.",
     "Üstteki Export bölümünü aç. Format olarak H.264 seç. Çıktı ayarlarını kaynak sekansla eşleştiren bir preset seçip bu alıştırmada 1280 × 720 ve 24 fps göründüğünü doğrula.",
@@ -26,5 +29,36 @@
       "url": "https://helpx.adobe.com/uk/premiere/desktop/render-and-export/export-files/export-video-and-audio-files.html"
     }
   ],
-  "order": 7
+  "order": 7,
+  "keywords": "export render h264 çıktı",
+  "setup": "Hazırladığın sekansı aç. Tek başına çalışıyorsan Plan A ve müziği aynı sekansa ekleyerek de deneyebilirsin.",
+  "clips": [
+    {
+      "id": "kNqf6jhXtH4",
+      "title": "MP4 kaydet",
+      "start": 0,
+      "end": 430,
+      "language": "TR"
+    },
+    {
+      "id": "bjLXlwz6htM",
+      "title": "MP4 ayarlarını yap",
+      "start": 1367,
+      "end": 1575,
+      "language": "TR"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "İkinci anlatım",
+      "start": 3687,
+      "end": 3952,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    0,
+    0
+  ]
 }

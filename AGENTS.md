@@ -8,7 +8,7 @@
 
 - **Purpose:** Interactive university exam-prep studio organized as **Course → Period (Vize / Final) → Study Tools**, built so multiple courses (e.g. `TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi`, upcoming `Genel İletişim`, etc.) and periods can be added purely via JSON + media files.
 - **Tech Stack:**
-  - Pure HTML5 + CSS3 + Vanilla ES6 Modules (`<script type="module" src="js/main.js?v=2.5">`) — **no bundler, no npm dependencies, no backend**.
+  - Pure HTML5 + CSS3 + Vanilla ES6 Modules (`<script type="module" src="js/main.js?v=2.6">`) — **no bundler, no npm dependencies, no backend**.
   - **PWA Ready:** `manifest.webmanifest` + `assets/icon.svg` (mobile "Add to Home Screen").
   - **State Persistence:** Isolated per-device `localStorage` (`calisma_studyosu_<periodId>_v2` and `calisma_studyosu_theme_v2`). There is intentionally **no login/profile gate** because each user's progress stays local on their own browser/device unless a real backend is requested later.
   - **Audio/Video:** Native `<audio>` (with `MediaSession API` lock-screen controls) and `<video>` (`720p H.264 MP4` + Turkish `WebVTT` `.vtt` subtitles + interactive chapter-jump buttons).
@@ -23,7 +23,7 @@
 ├── .nojekyll                      # Disables Jekyll processing on GitHub Pages
 ├── AGENTS.md                      # This Codex instruction & architecture guide
 ├── README.md                      # Public repo documentation
-├── index.html                     # App shell, 3-level nav bars, mobile bottom bar, cache-busting (?v=2.5)
+├── index.html                     # App shell, 3-level nav bars, mobile bottom bar, cache-busting (?v=2.6)
 ├── manifest.webmanifest           # PWA manifest
 ├── assets/
 │   └── icon.svg                   # App icon (note: iOS Safari prefers an additional 180x180 PNG)
@@ -166,7 +166,7 @@ Each module JSON follows this exact structure:
 
 Set `"format": "practice"` on the course in `data/manifest.json` and keep the usual course → period route. A practical period uses `modules[]`, a `project` with `title`, `task`, and `checks[]`, and a `files[]` list with `id`, `label`, and a repository-relative `path`. Each module defines `id`, `order`, `title`, `minutes`, `outcome`, `concept`, `files[]` (file IDs), `steps[]`, `checks[]`, `fix`, `recall` (`task` and `hint`), and `sources[]` (`label` and `url`).
 
-The practical viewer stores topic completion in the period's existing localStorage checklist. GİT 305 İki Boyutlu Tasarım registers Premiere Pro and After Effects as separate sections in one course. A practical period may reference an optional `tutorialFile` JSON with `title`, `video`, `captions`, `poster`, `duration` (seconds), and `chapters[]` (`title` and `start` in seconds). Period IDs for localStorage are stable when moving a section. The manifest `redirects` map preserves published old routes. Use the section B and C schemas for exam-prep courses.
+The practical viewer stores topic completion in the period's existing localStorage checklist. GİT 305 İki Boyutlu Tasarım registers Premiere Pro and After Effects as separate sections in one course. Practice topics use shareable #course/period/topic links. Keep topic IDs stable. Each topic has setup text, search keywords, and clips with a YouTube video ID, title, language, and start and end in seconds. The stepClips array maps each step to a zero-based clip index. Use published footage and original publisher thumbnails. Load only one embedded player on demand and keep a timestamped external link available. Period IDs for localStorage are stable when moving a section. The manifest `redirects` map preserves published old routes. Use the section B and C schemas for exam-prep courses.
 
 ---
 
@@ -188,7 +188,7 @@ When generating audio/video for new courses:
 - **Mobile Breakpoint (`@media (max-width: 768px)`):**
   - `.desktop-tabs` hides on mobile; `.mobile-nav.visible` shows as a fixed bottom 7-column bar (`grid-template-columns: repeat(7, minmax(0, 1fr))`).
   - **CRITICAL:** `.mobile-nav` MUST retain `display: none;` at base (desktop) scope so `.mobile-nav.visible` does NOT leak onto desktop viewports!
-- **Cache-Busting on Deploy:** Whenever modifying `css/styles.css` or any `js/*.js` file, bump the `?v=...` query parameter on `css/styles.css?v=...` and `js/main.js?v=...` in `index.html` (currently `v=2.5`) so mobile/desktop browsers don't run stale JS against updated JSON schemas.
+- **Cache-Busting on Deploy:** Whenever modifying `css/styles.css` or any `js/*.js` file, bump the `?v=...` query parameter on `css/styles.css?v=...` and `js/main.js?v=...` in `index.html` (currently `v=2.6`) so mobile/desktop browsers don't run stale JS against updated JSON schemas.
 - **Security:** Always escape dynamic strings rendered into `innerHTML` with `esc()` from `js/utils.js`.
 
 ---

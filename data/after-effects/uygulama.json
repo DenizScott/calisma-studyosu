@@ -50,15 +50,14 @@
   "modules": [
     "data/after-effects/video-ekleme.json",
     "data/after-effects/video-kirpma.json",
-    "data/after-effects/kar-efekti.json",
-    "data/after-effects/yagmur-efekti.json",
     "data/after-effects/text-ekleme.json",
     "data/after-effects/text-efekt-gecis.json",
+    "data/after-effects/kar-efekti.json",
+    "data/after-effects/yagmur-efekti.json",
     "data/after-effects/yesil-perde.json",
     "data/after-effects/ses-ekleme-duzenleme.json",
-    "data/after-effects/video-export.json",
     "data/after-effects/illustrator-karakter.json",
-    "data/after-effects/yildiz-repeater.json"
-  ],
-  "tutorialFile": "data/iki-boyutlu-tasarim/video.json"
+    "data/after-effects/yildiz-repeater.json",
+    "data/after-effects/video-export.json"
+  ]
 }

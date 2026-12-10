@@ -5,7 +5,7 @@
  *   3) #<courseId>/<periodId> -> Dönem Çalışma Stüdyosu veya konu bazlı uygulamalı eğitim
  */
 
-import { loadManifest, loadPeriodBundle } from './dataLoader.js?v=2.5';
+import { loadManifest, loadPeriodBundle } from './dataLoader.js?v=2.6';
 import {
   getTheme,
   setTheme,
@@ -13,16 +13,16 @@ import {
   saveCourseState,
   resetCourseState
 } from './storage.js';
-import { renderCoursesHome, renderPeriodPicker } from './ui/home.js?v=2.4';
-import { renderPractice } from './ui/practice.js?v=2.5';
+import { renderCoursesHome, renderPeriodPicker } from './ui/home.js?v=2.6';
+import { renderPractice } from './ui/practice.js?v=2.6';
 import { esc } from './utils.js';
-import { renderDashboard } from './ui/dashboard.js';
-import { createVideoController } from './ui/video.js';
-import { createPodcastController } from './ui/podcast.js';
-import { createMindmapController } from './ui/mindmap.js';
-import { createFlashcardsController } from './ui/flashcards.js';
-import { createQuizController } from './ui/quiz.js';
-import { renderCheatSheet } from './ui/cheat.js';
+import { renderDashboard } from './ui/dashboard.js?v=2.6';
+import { createVideoController } from './ui/video.js?v=2.6';
+import { createPodcastController } from './ui/podcast.js?v=2.6';
+import { createMindmapController } from './ui/mindmap.js?v=2.6';
+import { createFlashcardsController } from './ui/flashcards.js?v=2.6';
+import { createQuizController } from './ui/quiz.js?v=2.6';
+import { renderCheatSheet } from './ui/cheat.js?v=2.6';
 
 let manifest = null;
 let currentCourseId = null;
@@ -32,10 +32,17 @@ let controllers = {};
 
 // Tema
 let currentTheme = getTheme();
-setTheme(currentTheme);
+function applyTheme() {
+  setTheme(currentTheme);
+  const button = document.getElementById('themeToggle');
+  button.textContent = currentTheme === 'dark' ? 'Açık' : 'Koyu';
+  button.setAttribute('aria-label', button.textContent + ' temaya geç');
+  document.querySelector('meta[name="theme-color"]').content = currentTheme === 'dark' ? '#151515' : '#fafafa';
+}
+applyTheme();
 document.getElementById('themeToggle').addEventListener('click', () => {
   currentTheme = currentTheme === 'dark' ? 'light' : 'dark';
-  setTheme(currentTheme);
+  applyTheme();
 });
 
 function navigateTo(hash) {
@@ -47,6 +54,7 @@ function navigateTo(hash) {
 }
 
 function stopActiveMedia() {
+  document.querySelectorAll('.screen iframe').forEach(frame => frame.remove());
   document.querySelectorAll('audio, video').forEach((el) => {
     try { el.pause(); } catch {}
   });
@@ -56,6 +64,7 @@ function switchTab(tabId) {
   activeTab = tabId;
   document.querySelectorAll('[data-tab]').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.tab === tabId);
+    btn.setAttribute('aria-pressed', String(btn.dataset.tab === tabId));
   });
   document.querySelectorAll('.panel').forEach((panel) => {
     panel.classList.toggle('active', panel.id === `panel-${tabId}`);
@@ -109,7 +118,7 @@ function renderPeriodBar(course) {
     return;
   }
   bar.style.display = 'flex';
-  bar.innerHTML = `<span class="period-lbl">${course.format === 'practice' ? 'Eğitim' : 'Dönem'}:</span>`;
+  bar.innerHTML = '';
   (course.periods || []).forEach((p) => {
     const btn = document.createElement('button');
     btn.type = 'button';
@@ -167,7 +176,7 @@ function showCoursePeriods(course) {
   currentPeriodId = null;
   document.title = `${course.fullTitle || course.name} | Çalışma Stüdyosu`;
   document.getElementById('courseCodeBadge').textContent = course.code;
-  document.getElementById('courseTitleHeading').textContent = course.fullTitle || `${course.code} ${course.name}`;
+  document.getElementById('courseTitleHeading').textContent = course.name || course.fullTitle;
   document.getElementById('courseSubtitleHeading').textContent = course.format === 'practice' ? 'Uygulama dersine başla' : 'Çalışmak istediğin dönemi seç';
 
   renderTopCourseBar();
@@ -199,7 +208,7 @@ async function showPeriodStudio(courseMeta, periodMeta) {
   document.getElementById('view-studio').style.display = 'none';
   const loading = document.getElementById('loadingBanner');
   loading.style.display = 'block';
-  loading.innerHTML = `<div style="font-size:26px; margin-bottom:6px;">📚</div><h2>${esc(periodMeta.label)} Yükleniyor...</h2>`;
+  loading.innerHTML = `<h2>${esc(periodMeta.label)} Yükleniyor...</h2>`;
 
   const { course, modules } = await loadPeriodBundle(periodMeta);
   if (window.location.hash !== route) return;
@@ -207,8 +216,8 @@ async function showPeriodStudio(courseMeta, periodMeta) {
 
   document.title = `${courseMeta.fullTitle} — ${periodMeta.label}`;
   document.getElementById('courseCodeBadge').textContent = course.code;
-  document.getElementById('courseTitleHeading').textContent = `${courseMeta.fullTitle} • ${periodMeta.label}`;
-  document.getElementById('courseSubtitleHeading').textContent = course.subtitle || '';
+  document.getElementById('courseTitleHeading').textContent = courseMeta.name;
+  document.getElementById('courseSubtitleHeading').textContent = periodMeta.label;
 
   if (courseMeta.format === 'practice') {
     const portal = document.getElementById('view-portal');
@@ -219,7 +228,8 @@ async function showPeriodStudio(courseMeta, periodMeta) {
       onSave(update) {
         const latest = loadCourseState(course.id);
         const checklist = { ...state.checklist, ...latest.checklist, ...update.checklist };
-        Object.assign(state, latest, update, { checklist });
+        const practiceSteps = { ...latest.practiceSteps, ...update.practiceSteps };
+        Object.assign(state, latest, update, { checklist, practiceSteps });
         saveCourseState(course.id, state);
       }
     });

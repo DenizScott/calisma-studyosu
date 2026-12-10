@@ -35,19 +35,19 @@ export function createQuizController(container, ctx) {
       <div class="grid-2">
         <div class="card" style="border-top:4px solid var(--primary);">
           <span class="badge badge-high">GERÇEK SINAV FORMATI</span>
-          <h2 style="margin-top:8px;">⏱️ ${qCount} Soruluk Final Simülatörü</h2>
+          <h2 style="margin-top:8px;"> ${qCount} Soruluk Final Simülatörü</h2>
           <p class="small muted">${durMin} dakikalık geri sayım, 1–${qCount} optik form haritası, 100 üzerinden puanlama ve yanlış analizi. Her denemede görmediğin soruları önceliklendirir.</p>
           <div style="display:grid; gap:8px; margin-top:14px;">
-            <button class="btn btn-primary" id="simWeighted" type="button">🎯 Gerçekçi Final Başlat (Vize Sonrası Ağırlıklı)</button>
-            <button class="btn btn-accent" id="simPost" type="button">🔥 Sadece Vize Sonrası ${qCount} Soru</button>
-            <button class="btn" id="simBalanced" type="button">⚖️ Tüm Modüller Eşit ${qCount} Soru</button>
+            <button class="btn btn-primary" id="simWeighted" type="button">Gerçekçi Final Başlat (Vize Sonrası Ağırlıklı)</button>
+            <button class="btn btn-accent" id="simPost" type="button">Sadece Vize Sonrası ${qCount} Soru</button>
+            <button class="btn" id="simBalanced" type="button">Tüm Modüller Eşit ${qCount} Soru</button>
           </div>
           <div class="small muted" style="margin-top:12px;">${historyHtml}</div>
         </div>
 
         <div class="card" style="border-top:4px solid var(--accent);">
           <span class="badge badge-accent">ANINDA AÇIKLAMALI PRATİK</span>
-          <h2 style="margin-top:8px;">📝 Modül Bazlı Konu Testi</h2>
+          <h2 style="margin-top:8px;">Modül Bazlı Konu Testi</h2>
           <p class="small muted">Her sorudan hemen sonra doğru cevabı, nedenini ve slayt kaynağını gör. Öğrenirken çözmek için ideal.</p>
           <div id="practiceBtnList" style="display:grid; gap:8px; margin-top:14px;"></div>
         </div>
@@ -78,7 +78,7 @@ export function createQuizController(container, ctx) {
       wBtn.className = 'btn btn-primary';
       wBtn.style.justifyContent = 'space-between';
       wBtn.innerHTML = `
-        <span>🔁 Sadece Daha Önce Yanlış Yaptıklarım</span>
+        <span>Sadece Daha Önce Yanlış Yaptıklarım</span>
         <span class="badge badge-on-primary">${ctx.state.wrongQIds.length} soru</span>
       `;
       wBtn.addEventListener('click', () => startPractice('wrong'));
@@ -177,7 +177,7 @@ export function createQuizController(container, ctx) {
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
           <div>
-            <span class="badge ${isPractice ? 'badge-accent' : 'badge-high'}">${isPractice ? '📝 Anında Açıklamalı Pratik' : '⏱️ Final Simülatörü (Yanlış Götürmez)'}</span>
+            <span class="badge ${isPractice ? 'badge-accent' : 'badge-high'}">${isPractice ? 'Anında Açıklamalı Pratik' : ' Final Simülatörü (Yanlış Götürmez)'}</span>
             <h3 style="margin:4px 0 0;">${esc(session.title)}</h3>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
@@ -200,7 +200,7 @@ export function createQuizController(container, ctx) {
           <span class="badge badge-accent">Soru ${session.index + 1} / ${session.questions.length}</span>
           <span class="tiny muted">Modül ${q.modOrder} • ${esc(q.topic)}</span>
         </div>
-        <div style="font-size:16.5px; font-weight:600; margin-bottom:14px;">${esc(q.question)}</div>
+        <div style="font-size:1.15rem; font-weight:600; margin-bottom:14px;">${esc(q.question)}</div>
         <div id="qrOptions">
           ${q.options.map((opt, oi) => {
             let cls = 'opt-btn';
@@ -215,14 +215,14 @@ export function createQuizController(container, ctx) {
         </div>
         ${isPractice && ans !== null ? `
           <div class="explain-box" style="border-left-color:${ans === q.correctIndex ? 'var(--success)' : 'var(--danger)'};">
-            <strong>${ans === q.correctIndex ? '✅ Doğru!' : '❌ Yanlış!'}</strong> ${esc(q.explanation)}
+            <strong>${ans === q.correctIndex ? '✓ Doğru!' : '× Yanlış!'}</strong> ${esc(q.explanation)}
             <div class="tiny muted" style="margin-top:4px;">Kaynak: ${esc(q.source || '')}</div>
           </div>
         ` : ''}
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top:16px; flex-wrap:wrap; gap:8px;">
           <button class="btn" id="qrPrev" type="button" ${session.index === 0 ? 'disabled' : ''}>◀ Önceki</button>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn btn-primary" id="qrFinish" type="button">${isPractice ? '📊 Pratiği Bitir' : '📋 Sınavı Bitir'}</button>
+            <button class="btn btn-primary" id="qrFinish" type="button">${isPractice ? 'Pratiği Bitir' : 'Sınavı Bitir'}</button>
             <button class="btn btn-accent" id="qrNext" type="button" ${session.index === session.questions.length - 1 ? 'disabled' : ''}>Sonraki ▶</button>
           </div>
         </div>
@@ -313,7 +313,7 @@ export function createQuizController(container, ctx) {
         <div class="card js-rev-card" style="border-left:4px solid ${ok ? 'var(--success)' : 'var(--danger)'};" data-ok="${ok}">
           <div style="display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap;">
             <strong>${idx + 1}. ${esc(q.question)}</strong>
-            <span class="badge ${ok ? 'badge-ok' : 'badge-high'}">${ok ? '✅ Doğru' : (chosen === null ? '⚪ Boş' : '❌ Yanlış')}</span>
+            <span class="badge ${ok ? 'badge-ok' : 'badge-high'}">${ok ? '✓ Doğru' : (chosen === null ? 'Boş' : '× Yanlış')}</span>
           </div>
           <div class="small" style="margin-top:8px;">
             ${!ok && chosen !== null ? `<div style="color:var(--danger);">Senin cevabın: ${esc(q.options[chosen])}</div>` : ''}
@@ -328,12 +328,12 @@ export function createQuizController(container, ctx) {
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
           <div>
-            <span class="badge ${score >= 70 ? 'badge-ok' : 'badge-high'}">${score >= 85 ? '🏆 HARİKA SONUÇ!' : score >= 70 ? '👍 GEÇER DÜZEY — AZ EKSİK VAR' : '🔥 YANLIŞLARA ODAKLAN'}</span>
+            <span class="badge ${score >= 70 ? 'badge-ok' : 'badge-high'}">${score >= 85 ? 'HARİKA SONUÇ!' : score >= 70 ? 'GEÇER DÜZEY — AZ EKSİK VAR' : 'YANLIŞLARA ODAKLAN'}</span>
             <h2 style="margin-top:6px; font-size:24px;">Puanın: ${score} / 100 <span class="small muted">(${correct} doğru, ${total - correct} yanlış/boş)</span></h2>
           </div>
           <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            ${wrongQs.length ? `<button class="btn btn-primary" id="resRetryWrong" type="button">🔁 Yanlışları Tekrar Çöz (${wrongQs.length})</button>` : ''}
-            <button class="btn btn-accent" id="resNewExam" type="button">🆕 Yeni Deneme</button>
+            ${wrongQs.length ? `<button class="btn btn-primary" id="resRetryWrong" type="button">Yanlışları Tekrar Çöz (${wrongQs.length})</button>` : ''}
+            <button class="btn btn-accent" id="resNewExam" type="button">Yeni Deneme</button>
             <button class="btn" id="resBack" type="button">← Test Menüsü</button>
           </div>
         </div>

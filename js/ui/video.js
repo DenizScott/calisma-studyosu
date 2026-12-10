@@ -23,7 +23,7 @@ export function createVideoController(container, ctx) {
       <div class="podcast-layout">
         <div>
           <div class="card" style="padding:14px;">
-            <h3>🎬 Uzun Çalışma Videoları</h3>
+            <h3>Uzun Çalışma Videoları</h3>
             <p class="tiny muted" style="margin-top:0;">Görsel slaytlar, zaman çizelgeleri, karşılaştırma tabloları ve iki sesli detaylı anlatım. Altyazı (CC) desteklidir.</p>
             <div id="vidEpisodeList"></div>
           </div>
@@ -47,15 +47,15 @@ export function createVideoController(container, ctx) {
             </div>
 
             <div class="audio-controls">
-              <button class="btn btn-sm" id="vidBack15" type="button">⏪ -15 sn</button>
-              <button class="btn btn-sm" id="vidFwd15" type="button">+15 sn ⏩</button>
+              <button class="btn btn-sm" id="vidBack15" type="button">← 15 sn</button>
+              <button class="btn btn-sm" id="vidFwd15" type="button">15 sn →</button>
               <span class="small muted" style="margin-left:4px;">Hız:</span>
               ${[1, 1.25, 1.5, 1.75, 2].map((s) => `<button class="btn btn-sm vid-speed" data-speed="${s}" type="button">${s}x</button>`).join('')}
             </div>
           </div>
 
           <div class="card">
-            <h3>📑 Slayt &amp; Bölüm Atlama (Tıkla, Direkt O Konuya Geç)</h3>
+            <h3>Video bölümleri</h3>
             <div id="vidChapterList" class="chapter-grid"></div>
           </div>
         </div>
@@ -103,7 +103,7 @@ export function createVideoController(container, ctx) {
     const done = !!ctx.state.watched[currentModId];
     const btn = container.querySelector('#vidWatchedBtn');
     if (!btn) return;
-    btn.textContent = done ? '✅ İzlendi' : '✓ İzlendi İşaretle';
+    btn.textContent = done ? '✓ İzlendi' : '✓ İzlendi İşaretle';
     btn.className = 'btn btn-sm' + (done ? ' btn-ok' : '');
   }
 
@@ -124,7 +124,7 @@ export function createVideoController(container, ctx) {
           <div>${prio}${watched}</div>
           <span class="tiny muted"><strong>${esc(m.video.video_duration_label || '--:--')}</strong></span>
         </div>
-        <div style="font-weight:700; font-size:13.5px;">${esc(m.video.video_title || m.title)}</div>
+        <div style="font-weight:700; ">${esc(m.video.video_title || m.title)}</div>
         <div class="tiny muted" style="margin-top:3px;">${(m.video.chapters || []).length} görsel slayt</div>
       `;
       btn.addEventListener('click', () => selectVideo(m.id));
@@ -153,7 +153,7 @@ export function createVideoController(container, ctx) {
 
     const badge = container.querySelector('#vidBadge');
     badge.className = 'badge ' + (m.priority === 'vize_sonrasi' ? 'badge-high' : 'badge-pre');
-    badge.textContent = m.priority === 'vize_sonrasi' ? '🔴 Vize Sonrası • Yüksek Ağırlık' : '🟡 Vize Öncesi • Temel Tekrar';
+    badge.textContent = m.priority === 'vize_sonrasi' ? 'Vize Sonrası • Yüksek Ağırlık' : 'Vize Öncesi • Temel Tekrar';
     container.querySelector('#vidTitle').textContent = v.video_title || m.title;
     container.querySelector('#vidSubtitle').textContent = `${m.subtitle} • Süre: ${v.video_duration_label} • ${(v.chapters || []).length} Görsel Slayt`;
 

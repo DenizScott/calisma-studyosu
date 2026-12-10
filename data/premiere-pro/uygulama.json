@@ -45,6 +45,5 @@
     "data/premiere-pro/video-gecisleri.json",
     "data/premiere-pro/text-efekt-gecis.json",
     "data/premiere-pro/video-export.json"
-  ],
-  "tutorialFile": "data/iki-boyutlu-tasarim/video.json"
+  ]
 }

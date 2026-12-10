@@ -17,12 +17,12 @@ export function createMindmapController(container, ctx) {
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
           <div class="pill-bar" id="mmPills" style="margin:0;"></div>
-          <input type="search" id="mmSearchInput" class="search-input" placeholder="🔍 Tarih, antlaşma, kişi veya kavram ara (örn: Lozan, 1924, Montrö)...">
+          <input type="search" id="mmSearchInput" class="search-input" placeholder="Tarih, kişi veya kavram ara">
         </div>
         <div class="pill-bar" style="margin-top:12px; margin-bottom:0;">
-          <button class="pill active" data-view="mindmap" type="button">🌳 Zihin Haritası</button>
-          <button class="pill" data-view="tables" type="button">⚖️ Karşılaştırma Tabloları</button>
-          <button class="pill" data-view="timeline" type="button">📅 Kronoloji</button>
+          <button class="pill active" data-view="mindmap" type="button">Zihin Haritası</button>
+          <button class="pill" data-view="tables" type="button">Karşılaştırma Tabloları</button>
+          <button class="pill" data-view="timeline" type="button">Kronoloji</button>
           <button class="btn btn-sm" id="mmOpenAll" type="button" style="margin-left:auto;">Tümünü Aç</button>
           <button class="btn btn-sm" id="mmCloseAll" type="button">Tümünü Kapat</button>
         </div>
@@ -100,7 +100,7 @@ export function createMindmapController(container, ctx) {
             ${branches.map((br) => `
               <div class="branch-card">
                 <button class="branch-head" type="button">
-                  <span>📌 ${esc(br.title)}</span>
+                  <span>${esc(br.title)}</span>
                   <span class="badge badge-accent">${esc(br.tag || `${br.nodes.length} nokta`)}</span>
                 </button>
                 <div class="branch-body">
@@ -135,7 +135,7 @@ export function createMindmapController(container, ctx) {
           html += `
             <div class="card">
               <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
-                <h3>⚖️ ${esc(tbl.title)}</h3>
+                <h3>${esc(tbl.title)}</h3>
                 <span class="badge ${m.priority === 'vize_sonrasi' ? 'badge-high' : 'badge-pre'}">Modül ${m.order}</span>
               </div>
               ${tbl.subtitle ? `<div class="small muted">${esc(tbl.subtitle)}</div>` : ''}
@@ -164,7 +164,7 @@ export function createMindmapController(container, ctx) {
 
     body.innerHTML = `
       <div class="card">
-        <h2>📅 Kronolojik Akış (${items.length} dönüm noktası)</h2>
+        <h2>Kronolojik Akış (${items.length} dönüm noktası)</h2>
         <div class="timeline-list">
           ${items.map((tl) => `
             <div class="tl-item ${tl.importance === 'high' ? 'high' : ''}">

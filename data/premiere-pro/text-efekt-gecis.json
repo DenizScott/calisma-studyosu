@@ -1,6 +1,6 @@
 {
   "id": "text-efekt-gecis",
-  "title": "Yazıya hareket ve yumuşak geçiş verme",
+  "title": "Yazıyı hareketlendir ve söndür",
   "minutes": 8,
   "outcome": "Grafik klibindeki yazıyı kısa bir kayma ve opaklık animasyonuyla açıp kapatacaksın.",
   "concept": "Anahtar kare belirli bir anda bir değeri kaydeder. Aradaki hareketi Premiere hesaplar. Position hareketi, Opacity görünürlüğü belirler. İkisini ayrı düşünüp birlikte zamanlayabilirsin.",
@@ -32,5 +32,29 @@
       "url": "https://helpx.adobe.com/in/premiere/desktop/add-text-images/stylize-text/about-properties-panel.html"
     }
   ],
-  "order": 6
+  "order": 6,
+  "keywords": "keyframe opacity position text animasyon",
+  "setup": "Plan A üzerine en az üç saniye görünen bir başlık koy. Hareket için Position, görünürlük için Opacity kullan.",
+  "clips": [
+    {
+      "id": "c7i9sM2rZM8",
+      "title": "Hareketli başlığı izle",
+      "start": 0,
+      "end": 187,
+      "language": "EN"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Anahtar kareleri tanı",
+      "start": 1329,
+      "end": 1467,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    1,
+    1,
+    0,
+    0
+  ]
 }

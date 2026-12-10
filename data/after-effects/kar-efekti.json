@@ -1,6 +1,6 @@
 {
   "id": "kar-efekti",
-  "title": "CC Snowfall ile kar efekti",
+  "title": "Kar yağdır",
   "minutes": 7,
   "outcome": "Plan A üzerinde yoğunluğu ve hareketi ayarlanmış bir kar katmanı oluşturacaksın.",
   "concept": "Kar taneleri zaman içinde üretilen parçacıklardır. Az ve küçük taneler uzağı, birkaç büyük ve hızlı tane yakını düşündürür. Etkinin inandırıcılığı sahnenin ölçeğine bağlıdır.",
@@ -28,5 +28,29 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html"
     }
   ],
-  "order": 3
+  "order": 5,
+  "keywords": "snow snowfall",
+  "setup": "Plan A’yı New Composition simgesine sürükle. Önce birkaç saniye hafif kar yap, ardından aynı görüntüde yoğunluğu artır.",
+  "clips": [
+    {
+      "id": "p62-HjXZu6s",
+      "title": "Kar efektini uygula",
+      "start": 0,
+      "end": 1019,
+      "language": "TR"
+    },
+    {
+      "id": "l2cp8buRsXs",
+      "title": "Adobe ile kısa gösterim",
+      "start": 0,
+      "end": 73,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    1,
+    1
+  ]
 }

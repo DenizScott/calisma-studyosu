@@ -23,10 +23,7 @@ export async function loadManifest() {
 
 export async function loadPeriodBundle(periodMeta) {
   const course = await fetchJson(periodMeta.courseFile);
-  const [modules, tutorial] = await Promise.all([
-    Promise.all(course.modules.map(fetchJson)),
-    course.tutorialFile ? fetchJson(course.tutorialFile) : null
-  ]);
+  const modules = await Promise.all(course.modules.map(fetchJson));
   modules.sort((a, b) => (a.order || 0) - (b.order || 0));
-  return { course: { ...course, tutorial }, modules };
+  return { course, modules };
 }

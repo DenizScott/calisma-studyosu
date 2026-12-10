@@ -1,6 +1,6 @@
 {
   "id": "video-ekleme",
-  "title": "Videoyu projeye ve zaman çizelgesine ekleme",
+  "title": "Video ekle ve sekans oluştur",
   "minutes": 5,
   "outcome": "Plan A ile 1280 × 720, 24 fps bir sekans oluşturacak ve Plan B’yi onun arkasına yerleştireceksin.",
   "concept": "Project paneli kaynakları tutar. Timeline ise bu kaynakların hangi sırada ve ne kadar görüneceğini belirleyen sekansı düzenler. Bir dosyayı içe aktarmak tek başına videoda görünmesini sağlamaz.",
@@ -29,5 +29,43 @@
       "url": "https://helpx.adobe.com/ph_fil/premiere-pro/how-to/video-editing-project.html"
     }
   ],
-  "order": 1
+  "order": 1,
+  "keywords": "import sequence timeline içe aktarma",
+  "setup": "Boş bir Premiere projesi aç. Videodaki örneklerin yerine Plan A ve Plan B’yi kullan.",
+  "clips": [
+    {
+      "id": "exHURbzUbaU",
+      "title": "İçe aktarmayı izle",
+      "start": 0,
+      "end": 58,
+      "language": "TR"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Dosyaları içe aktar",
+      "start": 117,
+      "end": 236,
+      "language": "TR"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Sekans oluştur",
+      "start": 236,
+      "end": 363,
+      "language": "TR"
+    },
+    {
+      "id": "bjLXlwz6htM",
+      "title": "Zaman çizelgesini tanı",
+      "start": 574,
+      "end": 715,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    2,
+    3,
+    3
+  ]
 }

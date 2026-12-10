@@ -18,7 +18,7 @@ export function createPodcastController(container, ctx) {
       <div class="podcast-layout">
         <div>
           <div class="card" style="padding:14px;">
-            <h3>🎧 Sesli Özet Bölümleri</h3>
+            <h3>Sesli Özet Bölümleri</h3>
             <p class="tiny muted" style="margin-top:0;">İki sesli (Ahmet &amp; Emel) özet. Mobilde kilit ekranından da kontrol edebilirsin; <strong>1.25x–1.5x</strong> hız önerilir.</p>
             <div id="podEpisodeList"></div>
           </div>
@@ -35,21 +35,21 @@ export function createPodcastController(container, ctx) {
             </div>
             <audio id="podAudio" controls preload="metadata"></audio>
             <div class="audio-controls">
-              <button class="btn btn-sm" id="podBack15" type="button">⏪ -15 sn</button>
-              <button class="btn btn-sm" id="podFwd15" type="button">+15 sn ⏩</button>
+              <button class="btn btn-sm" id="podBack15" type="button">← 15 sn</button>
+              <button class="btn btn-sm" id="podFwd15" type="button">15 sn →</button>
               <span class="small muted" style="margin-left:4px;">Hız:</span>
               ${[1, 1.25, 1.5, 1.75, 2].map((s) => `<button class="btn btn-sm pod-speed" data-speed="${s}" type="button">${s}x</button>`).join('')}
-              <button class="btn btn-sm" id="podToggleTr" type="button" style="margin-left:auto;">📄 Metni Gizle/Göster</button>
+              <button class="btn btn-sm" id="podToggleTr" type="button" style="margin-left:auto;">Metni aç veya kapat</button>
             </div>
           </div>
 
           <div class="card">
-            <h3>⚡ Dinlerken Aklında Tut (Kilit Tuzaklar)</h3>
+            <h3> Önemli ayrıntılar</h3>
             <div id="podCheatMini"></div>
           </div>
 
           <div class="card" id="podTrCard">
-            <h3>💬 Bölüm Konuşma Metni (Ahmet &amp; Emel)</h3>
+            <h3>Bölüm metni</h3>
             <div id="podTrBody"></div>
           </div>
         </div>
@@ -99,7 +99,7 @@ export function createPodcastController(container, ctx) {
   function syncListenedBtn() {
     const done = !!ctx.state.listened[currentEpId];
     const btn = container.querySelector('#podListenedBtn');
-    btn.textContent = done ? '✅ Dinlendi' : '✓ Dinlendi İşaretle';
+    btn.textContent = done ? '✓ Dinlendi' : '✓ Dinlendi İşaretle';
     btn.className = 'btn btn-sm' + (done ? ' btn-ok' : '');
   }
 
@@ -119,7 +119,7 @@ export function createPodcastController(container, ctx) {
           <div>${prio}${listened}</div>
           <span class="tiny muted"><strong>${esc(m.duration_label)}</strong></span>
         </div>
-        <div style="font-weight:700; font-size:13.5px;">${esc(m.podcast_title)}</div>
+        <div style="font-weight:700; ">${esc(m.podcast_title)}</div>
       `;
       btn.addEventListener('click', () => selectEpisode(m.id));
       el.appendChild(btn);
@@ -151,7 +151,7 @@ export function createPodcastController(container, ctx) {
 
     const badge = container.querySelector('#podBadge');
     badge.className = 'badge ' + (m.priority === 'vize_sonrasi' ? 'badge-high' : 'badge-pre');
-    badge.textContent = m.priority === 'vize_sonrasi' ? '🔴 Vize Sonrası • Yüksek Ağırlık' : '🟡 Vize Öncesi • Temel Tekrar';
+    badge.textContent = m.priority === 'vize_sonrasi' ? 'Vize Sonrası • Yüksek Ağırlık' : 'Vize Öncesi • Temel Tekrar';
     container.querySelector('#podTitle').textContent = m.podcast_title;
     container.querySelector('#podSubtitle').textContent = `${m.subtitle} • Süre: ${m.duration_label}`;
 
@@ -168,7 +168,7 @@ export function createPodcastController(container, ctx) {
     container.querySelector('#podCheatMini').innerHTML = (m.key_cheat_points || []).slice(0, 6).map((cp) => `
       <div class="cheat-item">
         <strong>${esc(cp.label)}:</strong> ${esc(cp.text)}
-        ${cp.trap ? `<div class="trap-box">⚠️ Tuzak: ${esc(cp.trap)}</div>` : ''}
+        ${cp.trap ? `<div class="trap-box">Dikkat — ${esc(cp.trap)}</div>` : ''}
       </div>
     `).join('');
 

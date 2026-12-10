@@ -1,6 +1,6 @@
 {
   "id": "yesil-perde",
-  "title": "Yeşil perdeyi kaldırma ve arka plan ekleme",
+  "title": "Yeşil perdeyi kaldır",
   "minutes": 12,
   "outcome": "Yeşil perdedeki çizimi ayıracak, alfa matını kontrol edip Plan B’nin üzerine yerleştireceksin.",
   "concept": "Keying belirli bir renk aralığını şeffaf yapar. Alfa matında beyaz ön planı, siyah şeffaf alanı, gri ise kısmen şeffaf kenarları gösterir. Rengi seçtikten sonra matı incelemek, göze çarpan delikleri yakalar.",
@@ -34,5 +34,44 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/keying/keying.html"
     }
   ],
-  "order": 7
+  "order": 7,
+  "keywords": "green screen keylight chroma key matte arka plan",
+  "setup": "Plan B ile kompozisyon oluştur. Üstüne yeşil fondaki karakteri ekle. Hedef, karakterin arkasından şehri görebilmek.",
+  "clips": [
+    {
+      "id": "qScM5tLESRE",
+      "title": "Keylight ile fonu kaldır",
+      "start": 0,
+      "end": 650,
+      "language": "TR"
+    },
+    {
+      "id": "z92_x-BsNzA",
+      "title": "Rengi seç",
+      "start": 15,
+      "end": 50,
+      "language": "EN"
+    },
+    {
+      "id": "z92_x-BsNzA",
+      "title": "Kenarları temizle",
+      "start": 50,
+      "end": 80,
+      "language": "EN"
+    },
+    {
+      "id": "z92_x-BsNzA",
+      "title": "Yeni fonu göster",
+      "start": 105,
+      "end": 153,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    1,
+    2,
+    2,
+    3
+  ]
 }

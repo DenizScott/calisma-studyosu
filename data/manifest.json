@@ -1,7 +1,7 @@
 {
   "appName": "Çalışma Stüdyosu",
   "appSubtitle": "Sınav hazırlığı ve uygulamalı eğitimler",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "courses": [
     {
       "id": "tar2002",
@@ -9,7 +9,7 @@
       "name": "Atatürk İlkeleri ve İnkılap Tarihi",
       "fullTitle": "TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi",
       "icon": "🏛️",
-      "description": "10 ders sunumu (715 slayt) baz alınarak hazırlanmış uzun çalışma videoları, detaylı iki sesli podcastler, zihin haritaları, bilgi kartları ve gerçek sınav simülatörü.",
+      "description": "Ders videoları, podcastler, bilgi kartları ve deneme sınavlarıyla vizeye veya finale hazırlan.",
       "periods": [
         {
           "id": "final",
@@ -34,7 +34,7 @@
       "fullTitle": "GİT 305 İki Boyutlu Tasarım",
       "icon": "✦",
       "format": "practice",
-      "description": "Premiere Pro ile kurgu, After Effects ile animasyon ve efekt. 18 uygulama, örnek dosyalar ve bir eğitim videosu.",
+      "description": "18 uygulamada video kurgusu, efekt ve animasyon. Ekranda izle, örnek dosyalarla dene.",
       "periods": [
         {
           "id": "premiere-pro",

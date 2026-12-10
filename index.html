@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="theme-color" content="#f7f7f5">
+  <meta name="theme-color" content="#fafafa">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="description" content="Sınava hazırlan veya GİT 305 İki Boyutlu Tasarım dersinde örnek dosyalarla video kurgu ve animasyon çalış.">
   <title>Çalışma Stüdyosu</title>
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="css/styles.css?v=2.5">
+  <link rel="stylesheet" href="css/styles.css?v=2.6">
 </head>
 <body>
   <header class="topbar">
@@ -26,7 +26,7 @@
         </a>
         <div class="top-actions">
           <span id="globalMasteryBadge" class="badge badge-accent" style="display:none;">Hazırlık: %0</span>
-          <button class="icon-btn" id="themeToggle" type="button" title="Açık / Koyu Tema" aria-label="Tema değiştir">🌓</button>
+          <button class="icon-btn" id="themeToggle" type="button" title="Açık / Koyu Tema" aria-label="Tema değiştir">Tema</button>
         </div>
       </div>
 
@@ -38,20 +38,19 @@
 
       <!-- 3. Seviye (Masaüstü): Stüdyo Araç Sekmeleri -->
       <nav class="tabs desktop-tabs" id="desktopTabs" aria-label="Çalışma sekmeleri" style="display:none;">
-        <button class="tab-btn active" data-tab="dashboard" type="button">🎯 Rota</button>
-        <button class="tab-btn" data-tab="video" type="button">🎬 Çalışma Videoları</button>
-        <button class="tab-btn" data-tab="podcast" type="button">🎧 Podcastler</button>
-        <button class="tab-btn" data-tab="mindmap" type="button">🗺️ Harita &amp; Tablolar</button>
-        <button class="tab-btn" data-tab="flashcards" type="button">🃏 Kartlar</button>
-        <button class="tab-btn" data-tab="quiz" type="button">📝 Test &amp; Sınav</button>
-        <button class="tab-btn" data-tab="cheat" type="button">⚡ Hızlı Özet</button>
+        <button class="tab-btn active" data-tab="dashboard" type="button">Rota</button>
+        <button class="tab-btn" data-tab="video" type="button">Video</button>
+        <button class="tab-btn" data-tab="podcast" type="button">Podcast</button>
+        <button class="tab-btn" data-tab="mindmap" type="button">Harita</button>
+        <button class="tab-btn" data-tab="flashcards" type="button">Kartlar</button>
+        <button class="tab-btn" data-tab="quiz" type="button">Sınav</button>
+        <button class="tab-btn" data-tab="cheat" type="button">Hızlı Özet</button>
       </nav>
     </div>
   </header>
 
   <main class="container" id="appMain">
     <div id="loadingBanner" class="card" style="text-align:center; padding:36px 20px;">
-      <div style="font-size:28px; margin-bottom:8px;">📚</div>
       <h2>Çalışma Stüdyosu Yükleniyor...</h2>
       <p class="muted small">Ders listesi hazırlanıyor.</p>
     </div>
@@ -73,15 +72,15 @@
 
   <!-- Mobil Alt Gezinme Çubuğu (sadece dönem stüdyosundayken görünür) -->
   <nav class="mobile-nav" id="mobileTabs" aria-label="Mobil sekmeler" style="display:none;">
-    <button class="mnav-btn active" data-tab="dashboard" type="button"><span class="mnav-ico">🎯</span><span>Rota</span></button>
-    <button class="mnav-btn" data-tab="video" type="button"><span class="mnav-ico">🎬</span><span>Video</span></button>
-    <button class="mnav-btn" data-tab="podcast" type="button"><span class="mnav-ico">🎧</span><span>Ses</span></button>
-    <button class="mnav-btn" data-tab="mindmap" type="button"><span class="mnav-ico">🗺️</span><span>Harita</span></button>
-    <button class="mnav-btn" data-tab="flashcards" type="button"><span class="mnav-ico">🃏</span><span>Kart</span></button>
-    <button class="mnav-btn" data-tab="quiz" type="button"><span class="mnav-ico">📝</span><span>Sınav</span></button>
-    <button class="mnav-btn" data-tab="cheat" type="button"><span class="mnav-ico">⚡</span><span>Özet</span></button>
+    <button class="mnav-btn active" data-tab="dashboard" type="button"><span class="mnav-ico" aria-hidden="true">01</span><span>Rota</span></button>
+    <button class="mnav-btn" data-tab="video" type="button"><span class="mnav-ico" aria-hidden="true">02</span><span>Video</span></button>
+    <button class="mnav-btn" data-tab="podcast" type="button"><span class="mnav-ico" aria-hidden="true">03</span><span>Ses</span></button>
+    <button class="mnav-btn" data-tab="mindmap" type="button"><span class="mnav-ico" aria-hidden="true">04</span><span>Harita</span></button>
+    <button class="mnav-btn" data-tab="flashcards" type="button"><span class="mnav-ico" aria-hidden="true">05</span><span>Kart</span></button>
+    <button class="mnav-btn" data-tab="quiz" type="button"><span class="mnav-ico" aria-hidden="true">06</span><span>Sınav</span></button>
+    <button class="mnav-btn" data-tab="cheat" type="button"><span class="mnav-ico" aria-hidden="true">07</span><span>Özet</span></button>
   </nav>
 
-  <script type="module" src="js/main.js?v=2.5"></script>
+  <script type="module" src="js/main.js?v=2.6"></script>
 </body>
 </html>

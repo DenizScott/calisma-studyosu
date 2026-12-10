@@ -1,6 +1,6 @@
 {
   "id": "video-kirpma",
-  "title": "Klip kırpma ve kesme",
+  "title": "Klibi kısalt, kes ve kırp",
   "minutes": 8,
   "outcome": "Her plandan yaklaşık altışar saniye seçip iki planı arada boşluk kalmadan birleştireceksin.",
   "concept": "Kırpma klibin görünen başlangıç ve bitişini değiştirir. Kesme aynı klibi iki düzenlenebilir parçaya böler. Ripple düzenleme süreyi değiştirirken sonraki klipleri de kaydırır. Kadrajı kesen Crop ise ayrı bir işlemdir.",
@@ -9,11 +9,10 @@
     "plan-b"
   ],
   "steps": [
-    "Project panelinde Plan A’ya çift tıkla. Source Monitor’de yaklaşık 00:01 noktasında Mark In, 00:07 noktasında Mark Out seç. Plan B için de aynı aralığı işaretle.",
-    "İki seçili aralığı, sırayla boş bir sekansa ekle. Kaynaktaki baş ve son paylar ileride geçişte kullanılacak.",
-    "Timeline’da Selection Tool ile bir klibin kenarını bir miktar içeri sürükle. Boşluk oluşursa boşluğa sağ tıklayıp Ripple Delete seç veya Ripple Edit Tool ile kenarı yeniden ayarla.",
-    "Bir deneme kopyasında playhead’i Plan B’nin ortasına getirip Razor Tool ile klibe tıkla. İki parçadan birini seçip kesmenin farkını gör, sonra Undo ile eski hâline döndür.",
-    "Kadrajı da daraltman gerekiyorsa Effects kutusunda Crop ara, klibe uygula ve Effect Controls’ta Left, Right, Top veya Bottom değerini artır. Bu, görüntünün kenarını gizler; klibin süresi aynı kalır."
+    "V ile seçim aracına geç. Timeline’da A’nın sağ kenarını iki saniye sola, B’nin sol kenarını iki saniye sağa çek. Kliplerin ortasından tutarsan süreleri değişmez.",
+    "Aradaki boşluğa sağ tıkla ve Ripple Delete seç. B sola kayar. Birleşimi oynat. İki klip de altı saniye sürmeli.",
+    "Deneme için C ile Razor aracını aç. B’nin ortasına tıkla. V ile parçalardan birini seç. Toplam sürenin değişmediğini gör ve bölmeyi geri al.",
+    "Kadrajı da denemek için Effects panelinden Crop efektini B’ye sürükle. Effect Controls içinde Left değerini artır. Sol kenar gizlenir, süre aynı kalır. Sonraki ders için efekti geri al."
   ],
   "checks": [
     "Planlar yaklaşık 12 saniyelik bir sekans oluşturuyor ve arada siyah kare yok.",
@@ -21,8 +20,8 @@
   ],
   "fix": "Ripple bütün kurgunu kaydırıyorsa önce tek kanallı deneme sekansında çalış. Asıl kurguda kilitleri ve Sync Lock durumunu kontrol et.",
   "recall": {
-    "task": "Adımları açmadan Plan B’nin başından bir saniye çıkar ve sonraki klibi boşluk bırakmadan sola taşı.",
-    "hint": "Bir kenarı uzatıp kısaltmak trim. Boşluğu kapatmak için ripple kullan."
+    "task": "Bu kez B ile başla. İki çekimi arada siyah kare kalmadan toplam 10 saniyeye indir.",
+    "hint": "İki klibi beşer saniyeye kısalt. Aradaki boşluğu Ripple Delete ile kapat."
   },
   "sources": [
     {
@@ -34,5 +33,43 @@
       "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-ripple-edits.html"
     }
   ],
-  "order": 2
+  "order": 2,
+  "keywords": "trim razor ripple delete crop kadraj",
+  "setup": "İki klibi aynı kanala art arda koy. İlk üç adımda süreyle, son adımda görüntünün sınırlarıyla çalışacaksın.",
+  "clips": [
+    {
+      "id": "ox8bgOPL25U",
+      "title": "Kenarları kısalt",
+      "start": 0,
+      "end": 464,
+      "language": "EN"
+    },
+    {
+      "id": "bjLXlwz6htM",
+      "title": "Klibi kes",
+      "start": 882,
+      "end": 944,
+      "language": "TR"
+    },
+    {
+      "id": "cH0hPsY--rc",
+      "title": "Boşluğu kapat",
+      "start": 0,
+      "end": 668,
+      "language": "EN"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Kadrajı kırp",
+      "start": 3443,
+      "end": 3594,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    2,
+    1,
+    3
+  ]
 }

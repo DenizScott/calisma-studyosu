@@ -1,6 +1,6 @@
 {
   "id": "video-ekleme",
-  "title": "Video ekleme ve kompozisyon oluşturma",
+  "title": "Video ekle ve kompozisyon oluştur",
   "minutes": 6,
   "outcome": "Plan A’dan bir kompozisyon oluşturacak ve bir video kaynağının ne zaman katmana dönüştüğünü göreceksin.",
   "concept": "Project paneli içe aktarılan kaynakları tutar. Composition, görüntüyü oluşturan katmanların bulunduğu tuval ve zaman çizelgesidir. Üstteki opak katman, aynı anda alttakini örter.",
@@ -33,5 +33,36 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html"
     }
   ],
-  "order": 1
+  "order": 1,
+  "keywords": "composition import footage",
+  "setup": "After Effects’te boş bir proje aç. Project dosyaları tutar. Timeline ise hangi katmanın ne zaman göründüğünü belirler.",
+  "clips": [
+    {
+      "id": "WZukJJjuMC4",
+      "title": "Kompozisyon oluştur",
+      "start": 54,
+      "end": 93,
+      "language": "TR"
+    },
+    {
+      "id": "mc6fxwX-hAs",
+      "title": "Video dosyası ekle",
+      "start": 66,
+      "end": 124,
+      "language": "EN"
+    },
+    {
+      "id": "rG0mD74M9kI",
+      "title": "Klibin ölçülerini kullan",
+      "start": 0,
+      "end": 143,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    1,
+    2,
+    0,
+    0
+  ]
 }

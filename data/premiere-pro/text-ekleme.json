@@ -1,6 +1,6 @@
 {
   "id": "text-ekleme",
-  "title": "Video üzerine yazı ekleme",
+  "title": "Videoya başlık ekle",
   "minutes": 6,
   "outcome": "İlk planın üzerine 2–3 saniye duran, mobil ekranda da okunaklı bir başlık yerleştireceksin.",
   "concept": "Başlık kendi grafik klibinde durur. Grafik V2’de, görüntü V1’de olduğunda ikisi aynı saniyelerde görünür; başlığın zamanını görüntüden bağımsız ayarlayabilirsin.",
@@ -32,5 +32,36 @@
       "url": "https://helpx.adobe.com/in/premiere/desktop/add-text-images/stylize-text/about-properties-panel.html"
     }
   ],
-  "order": 3
+  "order": 3,
+  "keywords": "type tool text properties yazı",
+  "setup": "Plan A açıkken zaman çizelgesinin başına git. Eski videolardaki Essential Graphics ayarlarını yeni sürümlerde Properties içinde bulabilirsin.",
+  "clips": [
+    {
+      "id": "BEG7wUAft3s",
+      "title": "Yazı ekle",
+      "start": 0,
+      "end": 123,
+      "language": "TR"
+    },
+    {
+      "id": "bjLXlwz6htM",
+      "title": "Yazıyı yerleştir",
+      "start": 944,
+      "end": 1163,
+      "language": "TR"
+    },
+    {
+      "id": "IIc6smVHnno",
+      "title": "Yeni Properties paneli",
+      "start": 40,
+      "end": 60,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    2,
+    0,
+    0
+  ]
 }

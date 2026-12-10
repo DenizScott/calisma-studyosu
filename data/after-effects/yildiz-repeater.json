@@ -1,6 +1,6 @@
 {
   "id": "yildiz-repeater",
-  "title": "Yıldız çizme, çoğaltma ve döndürme",
+  "title": "Yıldızları çoğalt ve döndür",
   "minutes": 10,
   "outcome": "Tek bir yıldızdan ardışık yıldızlar oluşturup her yıldızı aynı anda döndürecek ve sıranın tamamını kaydıracaksın.",
   "concept": "Repeater tek şekli parametrelerle çoğaltır. Repeater dönüşü kopyalar arasındaki farkı, Polystar Path dönüşü her yıldızın kendi eksenindeki hareketini, katman dönüşü ise bütün sıranın birlikte dönüşünü belirler.",
@@ -8,6 +8,7 @@
   "steps": [
     "Boş bir kompozisyon aç. Seçili katman kalmasın. Araç çubuğunda Rectangle Tool’a basılı tutup Star Tool’u seç. Sol tarafa küçük bir beş köşeli yıldız çiz, Fill ver.",
     "Shape Layer > Contents satırının Add menüsünden Repeater ekle. Repeater 1 içinde Copies değerini 5 yap. Transform: Repeater 1 > Position değerini 105, 0 civarına getir; Rotation başlangıçta 0° olsun.",
+    "İlk kareye dön. Copies değerini 1 yap ve yanındaki saati aç. Sırayla 6, 12, 18 ve 24. karelerde 2, 3, 4 ve 5 gir. Beş anahtar kareyi seçip sağ tıkla ve Toggle Hold Keyframe uygula. Her altı karede bir tam yıldız belirir.",
     "Contents > Polystar 1 > Polystar Path 1 > Rotation’ı aç. 0. saniyede 0°, 2. saniyede 1 tam tur (1x + 0°) için iki anahtar kare koy. Konum hatalıysa tüm shape layer’ı biraz sola çek.",
     "Sıranın ekranda kayması için katmanın Transform > Position’ına başlangıç ve bitiş kareleri ekle. Ardından katman Rotation’da az bir değişim deneyip sıra dönüşüyle yıldızların kendi dönüşlerini karşılaştır."
   ],
@@ -17,8 +18,8 @@
   ],
   "fix": "Yıldız yerine maske oluştuysa önce katman seçimini boşalt. Kopyalar aynı noktadaysa Transform: Repeater içindeki Position’ın X değerini artır.",
   "recall": {
-    "task": "Tek yıldızdan 7 kopyalık dikey bir sıra kur. Yıldızlar yerinde dönsün, sıra sağa doğru aksın.",
-    "hint": "Repeater Position’da X sıfıra yakın, Y sıfırdan büyük. Path Rotation bireysel dönüş, katman Position toplu hareket."
+    "task": "Beş yıldızla başla. Yıldızları sırayla azalt ve dönüş yönünü tersine çevir.",
+    "hint": "Copies değerlerini 5’ten 1’e indir. Polystar Path içindeki son Rotation değerini −1 tam tur yap."
   },
   "sources": [
     {
@@ -30,5 +31,51 @@
       "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
     }
   ],
-  "order": 11
+  "order": 10,
+  "keywords": "polystar repeater copies rotation yıldız şekil",
+  "setup": "Yeni bir kompozisyon aç. 1280 × 720, 24 fps ve 4 saniye seç. Harici dosya veya eklenti gerekmiyor.",
+  "clips": [
+    {
+      "id": "06mMuJgiuJc",
+      "title": "Yıldızı çiz",
+      "start": 28,
+      "end": 89,
+      "language": "ZH"
+    },
+    {
+      "id": "0FvF2xb4Xes",
+      "title": "Kopyaları yerleştir",
+      "start": 12,
+      "end": 262,
+      "language": "ES"
+    },
+    {
+      "id": "0FvF2xb4Xes",
+      "title": "Sırayla göster",
+      "start": 262,
+      "end": 350,
+      "language": "ES"
+    },
+    {
+      "id": "0FvF2xb4Xes",
+      "title": "Dönüşleri karşılaştır",
+      "start": 427,
+      "end": 649,
+      "language": "ES"
+    },
+    {
+      "id": "PWhMLUC-BMU",
+      "title": "İngilizce çizim örneği",
+      "start": 277,
+      "end": 341,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    1,
+    2,
+    3,
+    3
+  ]
 }

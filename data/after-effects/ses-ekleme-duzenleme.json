@@ -1,6 +1,6 @@
 {
   "id": "ses-ekleme-duzenleme",
-  "title": "Ses ekleme, dalga biçimi ve fade",
+  "title": "Sesi görüntüyle eşle",
   "minutes": 8,
   "outcome": "Müziği ve ses işaretlerini ayrı katmanlarda zamanlayacak ve müziği son saniyede düşüreceksin.",
   "concept": "Dalga biçimi yüksek sesin hangi saniyede olduğunu gösterir. Audio Levels duyulan seviyeyi dB olarak değiştirir. Görüntü kesilmese bile bir ses katmanı zaman çizelgesinde kırpılabilir.",
@@ -34,5 +34,29 @@
       "url": "https://helpx.adobe.com/ie/after-effects/desktop/get-started/keyboard-shortcuts/keyboard-shortcuts-reference.html"
     }
   ],
-  "order": 8
+  "order": 8,
+  "keywords": "audio waveform fade müzik",
+  "setup": "Plan A’yı bir kompozisyona al. Ses işaretlerinden birini hareketli nesnenin ekranın ortasına geldiği anla eşleştir.",
+  "clips": [
+    {
+      "id": "N0mQ0yL8qp4",
+      "title": "Ses dosyasını ekle",
+      "start": 0,
+      "end": 158,
+      "language": "TR"
+    },
+    {
+      "id": "Rv6DKX7cvOc",
+      "title": "Sesi yavaşça kıs",
+      "start": 0,
+      "end": 118,
+      "language": "EN"
+    }
+  ],
+  "stepClips": [
+    0,
+    0,
+    1,
+    1
+  ]
 }

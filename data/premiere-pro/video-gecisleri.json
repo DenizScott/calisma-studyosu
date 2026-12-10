@@ -1,6 +1,6 @@
 {
   "id": "video-gecisleri",
-  "title": "İki video arasına geçiş ekleme",
+  "title": "İki klip arasına geçiş ekle",
   "minutes": 6,
   "outcome": "Plan A ile B arasına kısa bir Cross Dissolve uygulayacak ve geçişte gereken klip payını göreceksin.",
   "concept": "Geçiş iki planı bir süre üst üste gösterir. Keskiden sonra ilk planın, keskiden önce ikinci planın kaynakta kullanılmamış kareleri gerekir. Bu fazlalığa handle, yani klip payı denir.",
@@ -33,5 +33,36 @@
       "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-transitions/align-transitions.html"
     }
   ],
-  "order": 5
+  "order": 5,
+  "keywords": "transition cross dissolve",
+  "setup": "İki planı aynı video kanalına koy. Kesmenin her iki yanında kullanılmamış görüntü bırak.",
+  "clips": [
+    {
+      "id": "MtJYWrhKMYY",
+      "title": "İki klibi bağla",
+      "start": 0,
+      "end": 356,
+      "language": "EN"
+    },
+    {
+      "id": "3TFWHUPjJ3k",
+      "title": "Geçiş uygula",
+      "start": 3246,
+      "end": 3310,
+      "language": "TR"
+    },
+    {
+      "id": "bjLXlwz6htM",
+      "title": "Kesme noktasını hazırla",
+      "start": 882,
+      "end": 944,
+      "language": "TR"
+    }
+  ],
+  "stepClips": [
+    0,
+    1,
+    0,
+    0
+  ]
 }
