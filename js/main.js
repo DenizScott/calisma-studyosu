@@ -1,6 +1,5 @@
 /**
- * Uygulama giriş noktası v2.1:
- *   0) Giriş Ekranı ("Kim Çalışıyor?") -> Kullanıcı profili seç veya oluştur (herkesin ilerlemesi ayrı!)
+ * Uygulama giriş noktası v2.2:
  *   1) #home -> Ana Dersler Portalı (örn. TAR 2002 Atatürk İlkeleri ve İnkılap Tarihi)
  *   2) #<courseId> -> Ders içi Dönem Seçimi (örn. Final Dönemi / Vize Dönemi)
  *   3) #<courseId>/<periodId> -> Dönem Çalışma Stüdyosu (Rota, Video, Podcast, Harita, Kart, Sınav, Özet)
@@ -10,13 +9,10 @@ import { loadManifest, loadPeriodBundle } from './dataLoader.js';
 import {
   getTheme,
   setTheme,
-  getActiveProfile,
-  clearActiveProfile,
   loadCourseState,
   saveCourseState,
   resetCourseState
 } from './storage.js';
-import { renderProfileGate } from './ui/profiles.js';
 import { renderCoursesHome, renderPeriodPicker } from './ui/home.js';
 import { renderDashboard } from './ui/dashboard.js';
 import { createVideoController } from './ui/video.js';
@@ -40,15 +36,7 @@ document.getElementById('themeToggle').addEventListener('click', () => {
   setTheme(currentTheme);
 });
 
-document.getElementById('brandHomeTrigger').addEventListener('click', () => {
-  if (!getActiveProfile()) return;
-  navigateTo('#home');
-});
-
-document.getElementById('switchUserBtn').addEventListener('click', () => {
-  clearActiveProfile();
-  showProfileGate();
-});
+document.getElementById('brandHomeTrigger').addEventListener('click', () => navigateTo('#home'));
 
 function navigateTo(hash) {
   if (window.location.hash !== hash) {
@@ -79,24 +67,8 @@ document.querySelectorAll('[data-tab]').forEach((btn) => {
   btn.addEventListener('click', () => switchTab(btn.dataset.tab));
 });
 
-function syncUserPill() {
-  const btn = document.getElementById('switchUserBtn');
-  const prof = getActiveProfile();
-  if (!prof) {
-    btn.style.display = 'none';
-    return;
-  }
-  btn.style.display = 'inline-flex';
-  btn.textContent = `${prof.avatar} ${prof.name} ▾`;
-}
-
-function renderTopCourseBar(show = true) {
+function renderTopCourseBar() {
   const bar = document.getElementById('courseNavBar');
-  if (!show) {
-    bar.style.display = 'none';
-    bar.innerHTML = '';
-    return;
-  }
   bar.style.display = 'flex';
   bar.innerHTML = '';
 
@@ -153,35 +125,6 @@ function updateGlobalBadge(modules, state) {
   document.getElementById('globalMasteryBadge').textContent = `Hazırlık: %${pct}`;
 }
 
-function showProfileGate() {
-  stopActiveMedia();
-  currentCourseId = null;
-  currentPeriodId = null;
-  document.title = `Giriş | ${manifest?.appName || 'Çalışma Stüdyosu'}`;
-  document.getElementById('courseCodeBadge').textContent = 'STÜDYO';
-  document.getElementById('courseTitleHeading').textContent = manifest?.appName || 'Çalışma Stüdyosu';
-  document.getElementById('courseSubtitleHeading').textContent = 'Devam etmek için kullanıcı seç';
-
-  syncUserPill();
-  renderTopCourseBar(false);
-  renderPeriodBar(null);
-  setStudioChromeVisible(false);
-
-  document.getElementById('loadingBanner').style.display = 'none';
-  document.getElementById('view-portal').style.display = 'none';
-  document.getElementById('view-studio').style.display = 'none';
-  const profView = document.getElementById('view-profiles');
-  profView.style.display = 'block';
-
-  renderProfileGate(profView, {
-    onSelected: () => {
-      profView.style.display = 'none';
-      syncUserPill();
-      handleRoute();
-    }
-  });
-}
-
 function showPortalHome() {
   stopActiveMedia();
   currentCourseId = null;
@@ -191,13 +134,11 @@ function showPortalHome() {
   document.getElementById('courseTitleHeading').textContent = manifest.appName || 'Çalışma Stüdyosu';
   document.getElementById('courseSubtitleHeading').textContent = manifest.appSubtitle || '';
 
-  syncUserPill();
-  renderTopCourseBar(true);
+  renderTopCourseBar();
   renderPeriodBar(null);
   setStudioChromeVisible(false);
 
   document.getElementById('loadingBanner').style.display = 'none';
-  document.getElementById('view-profiles').style.display = 'none';
   document.getElementById('view-studio').style.display = 'none';
   const portal = document.getElementById('view-portal');
   portal.style.display = 'block';
@@ -217,13 +158,11 @@ function showCoursePeriods(course) {
   document.getElementById('courseTitleHeading').textContent = course.fullTitle || `${course.code} ${course.name}`;
   document.getElementById('courseSubtitleHeading').textContent = 'Çalışmak istediğin dönemi seç';
 
-  syncUserPill();
-  renderTopCourseBar(true);
+  renderTopCourseBar();
   renderPeriodBar(course);
   setStudioChromeVisible(false);
 
   document.getElementById('loadingBanner').style.display = 'none';
-  document.getElementById('view-profiles').style.display = 'none';
   document.getElementById('view-studio').style.display = 'none';
   const portal = document.getElementById('view-portal');
   portal.style.display = 'block';
@@ -236,20 +175,12 @@ function showCoursePeriods(course) {
 
 async function showPeriodStudio(courseMeta, periodMeta) {
   stopActiveMedia();
-  const activeProfile = getActiveProfile();
-  if (!activeProfile) {
-    showProfileGate();
-    return;
-  }
-
   currentCourseId = courseMeta.id;
   currentPeriodId = periodMeta.id;
 
-  syncUserPill();
-  renderTopCourseBar(true);
+  renderTopCourseBar();
   renderPeriodBar(courseMeta);
 
-  document.getElementById('view-profiles').style.display = 'none';
   document.getElementById('view-portal').style.display = 'none';
   document.getElementById('view-studio').style.display = 'none';
   const loading = document.getElementById('loadingBanner');
@@ -257,7 +188,7 @@ async function showPeriodStudio(courseMeta, periodMeta) {
   loading.innerHTML = `<div style="font-size:26px; margin-bottom:6px;">📚</div><h2>${periodMeta.label} Yükleniyor...</h2><p class="muted small">Videolar, podcastler, bilgi kartları ve soru havuzu hazırlanıyor.</p>`;
 
   const { course, modules } = await loadPeriodBundle(periodMeta);
-  const state = loadCourseState(course.id, activeProfile.id);
+  const state = loadCourseState(course.id);
 
   document.title = `${courseMeta.fullTitle} — ${periodMeta.label}`;
   document.getElementById('courseCodeBadge').textContent = course.code;
@@ -272,15 +203,14 @@ async function showPeriodStudio(courseMeta, periodMeta) {
     course,
     modules,
     state,
-    profile: activeProfile,
     onNavigate: switchTab,
     onSave: () => {
-      saveCourseState(course.id, ctx.state, activeProfile.id);
+      saveCourseState(course.id, ctx.state);
       updateGlobalBadge(ctx.modules, ctx.state);
     },
     onReset: () => {
-      if (!confirm(`"${activeProfile.name}" profiline ait bu dönem ilerlemesi sıfırlansın mı?`)) return;
-      ctx.state = resetCourseState(course.id, activeProfile.id);
+      if (!confirm('Bu döneme ait tüm çalışma ilerlemen, kartlar ve deneme puanların sıfırlansın mı?')) return;
+      ctx.state = resetCourseState(course.id);
       updateGlobalBadge(ctx.modules, ctx.state);
       renderAll();
     },
@@ -320,10 +250,6 @@ async function showPeriodStudio(courseMeta, periodMeta) {
 
 async function handleRoute() {
   if (!manifest) return;
-  if (!getActiveProfile()) {
-    showProfileGate();
-    return;
-  }
   const raw = (window.location.hash || '#home').replace(/^#/, '').trim();
   if (!raw || raw === 'home') {
     showPortalHome();
