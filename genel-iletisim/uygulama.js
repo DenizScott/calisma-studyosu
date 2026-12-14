@@ -140,9 +140,13 @@ function video() {
 }
 
 function podcast() {
-  main.innerHTML = `<section class="card lesson"><h2>Sesli tekrar</h2><p>Örneklerle kısa tekrar. Oynatmayı sen başlatırsın.</p>
+  main.innerHTML = `<section class="card lesson"><h2>Yolda final tekrarı · 12:11</h2>
+    <p>Elio ile konu anlatımı ve beş soru. Her sorunun ardından cevabı düşünmek için üç saniyen var.</p>
+    <audio id="yol" aria-label="Yolda final tekrarı" controls preload="metadata" style="width:100%" src="yol.mp3"></audio>
+    <p><a class="btn btn-primary" href="yol.mp3" download="Genel İletişim - Yolda Final Tekrarı.mp3">Çevrimdışı dinlemek için MP3 indir</a></p>
+    <h3>Kısa sesli tekrar</h3><p>Örneklerle kısa tekrar. Oynatmayı sen başlatırsın.</p>
     <audio controls preload="none" src="final-tekrar.mp3"></audio>
-    <details><summary>Sesli tekrarın metni</summary>${study.audio.map(text => `<p>${escape(text)}</p>`).join('')}</details></section>`;
+    <details><summary>Kısa tekrarın metni</summary>${study.audio.map(text => `<p>${escape(text)}</p>`).join('')}</details></section>`;
 }
 
 function harita() {
