@@ -1,871 +1,670 @@
 WEBVTT
 
-00:00:00.102 --> 00:00:03.286
-Sınıf grubuna bir mesaj geliyor.
+00:00:00.000 --> 00:00:01.260
+Yarınki sınav iptal!
 
-00:00:03.286 --> 00:00:05.812
-Sınav saati değişti.
+00:00:01.420 --> 00:00:04.800
+Bu mesajı sınıf grubunda görsen, alarmı kapatır mıydın?
 
-00:00:05.812 --> 00:00:08.441
-İlk tepkin ne olurdu?
+00:00:05.260 --> 00:00:06.840
+Dur, kim yazmış?
 
-00:00:08.441 --> 00:00:12.513
-Önce mesajın kimden geldiğine bakar, sonra doğru olup olmadığını
+00:00:07.140 --> 00:00:09.580
+Bir arkadaşın. Peki, hangi sınav?
 
-00:00:12.513 --> 00:00:14.497
-araştırırdın.
+00:00:09.860 --> 00:00:13.320
+İşte tek bir cümleden neredeyse bütün iletişim sürecini
 
-00:00:14.497 --> 00:00:18.930
-Şimdi bu küçük olaydan yola çıkarak iletişimin nasıl işlediğini, dijital
+00:00:13.320 --> 00:00:16.740
+çıkarabilirsin. Arkadaşın kaynak, düşüncesini kelimelere
 
-00:00:18.930 --> 00:00:23.003
-ortamda neyin değiştiğini ve paylaşırken hangi sorumlulukları aldığımızı
+00:00:16.740 --> 00:00:20.620
+dökmesi kodlama, yazdığı cümle mesaj, grup sohbeti kanal,
 
-00:00:23.003 --> 00:00:25.320
-birlikte inceleyelim.
+00:00:20.760 --> 00:00:23.720
+sen alıcısın, mesajı anlamlandırman kod açma.
 
-00:00:25.422 --> 00:00:28.864
-İletişimi başlatan öğe kaynaktır.
+00:00:24.240 --> 00:00:27.020
+Hangi sınav diye sorduğun an geri bildirim veriyorsun.
 
-00:00:28.864 --> 00:00:34.302
-Kaynak, düşünceyi sözcük, işaret veya görüntüye dönüştürür.
+00:00:27.280 --> 00:00:28.300
+Artık kaynak sensin.
 
-00:00:34.302 --> 00:00:36.609
-Bu kodlamadır.
+00:00:28.300 --> 00:00:30.160
+İletişim bu yüzden döngüsel.
 
-00:00:36.609 --> 00:00:39.856
-Ortaya çıkan içerik mesajdır.
+00:00:30.480 --> 00:00:33.860
+Sesli mesajın ortası kesilirse fiziksel gürültü var.
 
-00:00:39.856 --> 00:00:43.220
-Mesaj bir kanalla alıcıya ulaşır.
+00:00:34.000 --> 00:00:37.600
+Ses gayet net ama bölümün kısaltmasını bilmiyorsan anlam
 
-00:00:43.220 --> 00:00:47.369
-Alıcının içeriği anlamlandırması kod açmadır.
+00:00:37.600 --> 00:00:40.940
+sorunu var. Mesajın hangi gün hangi gruba atıldığı ise
 
-00:00:47.369 --> 00:00:50.539
-Alıcının yanıtı geri bildirimdir.
+00:00:40.940 --> 00:00:43.260
+bağlam. Şimdi üç harfi hatırla.
 
-00:00:50.539 --> 00:00:55.062
-Yanıt bir sonraki mesajı değiştirebildiği için hoca iletişimin dinamik ve
+00:00:43.520 --> 00:00:46.880
+Shannon ve Weaver modelinde A, sinyal doğru ulaştı mı?
 
-00:00:55.062 --> 00:00:57.744
-döngüsel yönünü vurguladı.
+00:00:47.000 --> 00:00:48.720
+B, anlam doğru kuruldu mu?
 
-00:00:57.846 --> 00:01:02.190
-Gürültü mesajın anlaşılmasını zorlaştıran etkidir.
+00:00:48.920 --> 00:00:50.600
+C, istenen etki oldu mu?
 
-00:01:02.190 --> 00:01:05.721
-Mikrofon paraziti fiziksel bir örnek.
+00:00:50.860 --> 00:00:53.260
+Alarmı kapattıysan işte o bir etki.
 
-00:01:05.721 --> 00:01:09.922
-Bilinmeyen bir kısaltma anlamla ilgili bir örnek.
+00:00:53.680 --> 00:00:55.180
+Lasswell de etkiyi sorar.
 
-00:01:09.922 --> 00:01:14.419
-Bağlam ise zaman, ortam, ilişki ve kültür gibi iletişimin nasıl
+00:00:55.240 --> 00:00:56.620
+Kim? Ne söylüyor?
 
-00:01:14.419 --> 00:01:17.760
-yorumlanacağını etkileyen koşullardır.
+00:00:56.620 --> 00:00:59.520
+hangi kanaldan, kime, hangi etkiyle.
 
-00:01:17.862 --> 00:01:20.440
-Mesaj nasıl verildi?
+00:00:59.600 --> 00:01:03.280
+Radyo ve propaganda tartışmalarını, mesajın kitle üzerinde
 
-00:01:20.440 --> 00:01:26.613
-Konuşma sözlü, e-posta yazılı, yüz ifadesi sözsüz iletişime örnektir.
+00:01:03.280 --> 00:01:06.400
+doğrudan ve güçlü etki yarattığını varsayan hipodermik
 
-00:01:26.613 --> 00:01:29.294
-Kimler arasında dolaştı?
+00:01:06.400 --> 00:01:07.900
+iğne yaklaşımını burada hatırla.
 
-00:01:29.294 --> 00:01:34.332
-İki kişi bireylerarası, ekip toplantısı grup, geniş ve dağınık izleyiciye
+00:01:08.220 --> 00:01:11.880
+Peki ya herkes sınav iptal derken sen tersini biliyorsan?
 
-00:01:34.332 --> 00:01:37.425
-yayın kitle iletişimidir.
+00:01:12.380 --> 00:01:15.640
+Dışlanmamak için susarsan, diğerleri de herkesin aynı
 
-00:01:37.425 --> 00:01:42.412
-Radyo, TV, gazete ve dergi geleneksel kitle iletişimi araçlarıdır.
+00:01:15.640 --> 00:01:16.840
+fikirde olduğunu sanabilir.
 
-00:01:42.412 --> 00:01:47.112
-İki kişinin telefon konuşmasında telefon teknik kanaldır.
+00:01:17.020 --> 00:01:18.920
+Böylece daha çok insan susar.
 
-00:01:47.214 --> 00:01:52.162
-Lasswell’in formülü beş sorudur: kim, ne söylüyor, hangi kanaldan, kime
+00:01:19.280 --> 00:01:21.420
+Neumann’ın suskunluk sarmalı tam olarak bu.
 
-00:01:52.162 --> 00:01:54.341
-ve hangi etkiyle?
+00:01:21.460 --> 00:01:24.480
+Medya da hangi görüşün çoğunlukta göründüğünü etkileyebilir.
 
-00:01:54.341 --> 00:01:58.774
-Hoca Lasswell’i propaganda, manipülasyon, radyo ve hipodermik iğne
+00:01:25.000 --> 00:01:27.080
+Bir arkadaşın sana kaşını kaldırdı.
 
-00:01:58.774 --> 00:02:03.156
-yaklaşımının tartışıldığı etki bağlamıyla ilişkilendirdi.
+00:01:27.120 --> 00:01:28.820
+Sonra bir fotoğraf yolladı.
 
-00:02:03.156 --> 00:02:07.847
-Shannon–Weaver’ın matematiksel modeli kanal ve sinyale bakar.
+00:01:29.100 --> 00:01:31.960
+Sonra aradı. Üç farklı kanal türü.
 
-00:02:07.847 --> 00:02:13.929
-A düzeyi teknik doğruluk, B düzeyi anlam, C düzeyi etkiyle ilgilidir.
+00:01:32.340 --> 00:01:35.560
+Kaş hareketi, ses tonu ve jestler bedenle sunulur.
 
-00:02:13.929 --> 00:02:18.813
-Örneğin ses kesilmesi teknik, yeterince açık bir işaret olmayınca mesajın
+00:01:35.600 --> 00:01:39.820
+Bunlar sunumsal. Fotoğraf, kitap, hatta mimari ve peyzaj
 
-00:02:18.813 --> 00:02:22.248
-yanlış anlaşılması anlamsal sorundur.
+00:01:39.820 --> 00:01:41.300
+bir düşünceyi temsil edebilir.
 
-00:02:22.350 --> 00:02:26.576
-Elisabeth Noelle-Neumann’ın yaklaşımında kişi, görüşünü azınlıkta sanıp
+00:01:41.440 --> 00:01:45.460
+Bunlar temsili. Telefon ve bilgisayar ise teknik kanal,
 
-00:02:26.576 --> 00:02:28.741
-dışlanmaktan çekinirse görüşünü söylemeyebilir.
+00:01:45.540 --> 00:01:49.220
+karıştırma. Telefonda konuşmanın biçimi sözlü, kullanılan
 
-00:02:28.741 --> 00:02:34.774
-Bu susma, öbür görüşü daha da baskın göstererek başkalarının
+00:01:49.220 --> 00:01:52.340
+cihaz teknik, iki kişi arasındaki iletişim de bireyler
 
-00:02:34.774 --> 00:02:37.454
-da susmasına yol açabilir.
+00:01:52.340 --> 00:01:53.860
+arası. Üçü birden doğru.
 
-00:02:37.454 --> 00:02:41.810
-Hoca, medyanın hangi görüşün çoğunlukta göründüğünü şekillendiren rolünü
+00:01:53.860 --> 00:01:56.580
+Ekip toplantısı grup iletişimi.
 
-00:02:41.810 --> 00:02:44.232
-özellikle vurguladı.
+00:01:56.840 --> 00:01:59.900
+Radyo, televizyon, gazete, dergi ve sinema ise geniş
 
-00:02:44.334 --> 00:02:48.612
-Yüz ifadesi, ses ve jest gibi bedenle sunulan biçimler sunumsal
+00:01:59.900 --> 00:02:01.520
+ve dağınık bir kitleye ulaşabilir.
 
-00:02:48.612 --> 00:02:50.572
-kanallardır.
+00:02:01.640 --> 00:02:05.040
+Haber, eğlence ve reklam bu araçların kullanım amaçlarından.
 
-00:02:50.572 --> 00:02:55.559
-Kitap, resim, mimari ve peyzaj duygu ve düşünceleri temsil edebilir, bu
+00:02:05.580 --> 00:02:09.040
+Tarih sıralaması sorulursa, yazıyla kaydet, matbaayla
 
-00:02:55.559 --> 00:02:59.580
-yüzden derste temsili kanal örneği olarak verildi.
+00:02:09.040 --> 00:02:11.420
+çoğalt, telgrafla uzağa hızla ilet.
 
-00:02:59.580 --> 00:03:04.967
-Telefon ve bilgisayar cihazla iletim sağlayan teknik kanallardır.
+00:02:11.740 --> 00:02:14.180
+Şimdi televizyondaki haberi telefonla taşı.
 
-00:03:04.967 --> 00:03:09.941
-Hocanın geleneksel kitle iletişimi örnekleri radyo, televizyon, gazete,
+00:02:14.460 --> 00:02:17.840
+Haberde yazı, ses, görüntü birleşti, çoklu ortam.
 
-00:03:09.941 --> 00:03:12.312
-dergi ve sinemadır.
+00:02:18.060 --> 00:02:20.180
+Altına yorum yazdın, etkileşim.
 
-00:03:12.312 --> 00:03:17.304
-Kullanım amaçları arasında haber, eğlence ve reklam sayıldı.
+00:02:20.520 --> 00:02:24.080
+Haberdeki bağlantıyla başka bir belgeye geçtin, hipermetinsellik.
 
-00:03:17.406 --> 00:03:22.199
-Yazı mesajı bellekten bağımsız olarak kaydetmeyi, matbaa metni çok sayıda
+00:02:24.300 --> 00:02:27.020
+Canlı yayını ertesi gün izledin, eş zamansızlık.
 
-00:03:22.199 --> 00:03:26.800
-kopya hâlinde yaymayı, telgraf elektriksel işaretlerle uzak mesafeye
+00:02:27.300 --> 00:02:29.820
+Peki, kendi yorumunu videoya çekip yükledin.
 
-00:03:26.800 --> 00:03:30.204
-hızlı mesaj göndermeyi mümkün kıldı.
+00:02:29.960 --> 00:02:31.360
+Şimdi sadece izleyici misin?
 
-00:03:30.204 --> 00:03:33.864
-Hoca bu sırayı vize tekrarında vurguladı.
+00:02:31.660 --> 00:02:33.380
+Hayır, aynı zamanda üreticisin.
 
-00:03:33.966 --> 00:03:39.405
-Bir model mesajın kaynaktan hedefe tek yönde geçişine odaklanabilir.
+00:02:33.960 --> 00:02:37.000
+Dijital kodlama sayesinde içeriği düzenlemek, kopyalamak
 
-00:03:39.405 --> 00:03:44.663
-Gündelik iletişimde alıcı yanıt verirse roller yer değiştirebilir.
+00:02:37.000 --> 00:02:38.680
+ve farklı kanallara taşımak kolay.
 
-00:03:44.663 --> 00:03:49.328
-Böylece her geri bildirim sıradaki mesajı etkileyebilir.
+00:02:38.780 --> 00:02:40.320
+Bu da yayılma hızını arttırıyor.
 
-00:03:49.328 --> 00:03:53.658
-Bir sınav sorusunda genel iletişimin özelliğiyle belirli bir modelin neyi
+00:02:40.460 --> 00:02:43.980
+Ama küçük bir arkadaş grubuna gönderdiğin şaka bağlamından
 
-00:03:53.658 --> 00:03:56.688
-öne çıkardığını ayrı değerlendir.
+00:02:43.980 --> 00:02:46.080
+koparılıp binlerce kişiye de ulaşabilir.
 
-00:03:56.790 --> 00:04:02.384
-Mini durak · Yazıyı okuyup “Hangi salı?” diye soran kişi ne
+00:02:46.625 --> 00:02:49.145
+Aynı ev, aynı internet, aynı platform.
 
-00:04:02.384 --> 00:04:03.015
-yapmıştır?
+00:02:49.285 --> 00:02:51.905
+Nasıl oluyor da iki kişinin karşısına bambaşka diziler
 
-00:04:03.015 --> 00:04:07.874
-Yazıyı yorumlayarak kod açmış, soru sorarak geri bildirim vermiştir.
+00:02:51.905 --> 00:02:55.665
+çıkıyor? İzleme süren, tıklamaların, hatta neleri hemen
 
-00:04:07.874 --> 00:04:12.288
-Sorunun kendisi mesajdaki bağlam eksikliğini gösterir.
+00:02:55.665 --> 00:02:58.105
+geçtiğin, öneri sistemi için birer ipucu.
 
-00:04:12.390 --> 00:04:16.940
-Televizyonda yayını çoğunlukla program akışında izlersin.
+00:02:58.305 --> 00:03:00.545
+Sistem içerikleri sana göre sıralıyor.
 
-00:04:16.940 --> 00:04:21.167
-Bir platformda videoyu istediğin zaman açabilir, durdurabilir,
+00:03:00.845 --> 00:03:02.965
+Netflix ve Disney profillerini düşün.
 
-00:04:21.167 --> 00:04:24.273
-yorumlayabilir ve paylaşabilirsin.
+00:03:03.205 --> 00:03:06.725
+Tek bir kitleye aynı akışı sunmaktan, kişiye özel seçime
 
-00:04:24.273 --> 00:04:29.256
-Bu farklar yeni medyanın nasıl çalıştığını anlamayı sağlar.
+00:03:06.725 --> 00:03:08.685
+geçişin adı kitlesizleştirme.
 
-00:04:29.358 --> 00:04:34.656
-Metin, fotoğraf, ses ve video dijital veriler olarak işlenebilir.
+00:03:08.945 --> 00:03:10.825
+Şimdi bir gönderini sildiğini düşün.
 
-00:04:34.656 --> 00:04:40.545
-Bunların tek içerikte birleşmesi multimedya veya çoklu ortam özelliğidir.
+00:03:10.905 --> 00:03:13.025
+Bir ay sonra tekrar karşına çıktı.
 
-00:04:40.545 --> 00:04:45.081
-Aynı içeriğin kolayca düzenlenebilmesi, kopyalanması ve başka kanallara
+00:03:13.525 --> 00:03:16.245
+Kopyasının hala var olması, dayanıklılık.
 
-00:04:45.081 --> 00:04:48.408
-aktarılması dijital yapıyla ilgilidir.
+00:03:16.625 --> 00:03:19.845
+Arama yaparak bulabilmen aranabilirlik, bir başkasının
 
-00:04:48.510 --> 00:04:52.968
-Tıklamak, yorumlamak, oylamak veya yayıncıya cevap vermek etkileşim
+00:03:19.845 --> 00:03:22.765
+kopyalayıp yeniden yayınlaması tekrarlanabilirlik.
 
-00:04:52.968 --> 00:04:54.735
-örneğidir.
+00:03:22.985 --> 00:03:24.425
+Üçünü bir fiille hatırla.
 
-00:04:54.735 --> 00:04:59.039
-Bir izleyicinin kendi videosunu üretip yüklemesi, izleyicinin aynı
+00:03:24.645 --> 00:03:26.765
+Kalır, bulunur, çoğalır.
 
-00:04:59.039 --> 00:05:02.789
-zamanda içerik üreticisi olabildiğini gösterir.
+00:03:26.885 --> 00:03:29.905
+Peki başka bir kıtadaki olayı anında izlemek.
 
-00:05:02.789 --> 00:05:07.661
-Hoca sosyal medyada aktif kullanıcı, gayriresmî ve doğrudan dil, canlı
+00:03:30.185 --> 00:03:32.885
+McLuhan buna küresel köy fikriyle yaklaşır.
 
-00:05:07.661 --> 00:05:12.210
-veya hızlı etkileşim ve çift yönlü geri bildirimi de vurguladı.
+00:03:33.065 --> 00:03:35.905
+Elektronik iletişim uzakları yakın hissettirir.
 
-00:05:12.210 --> 00:05:16.346
-Dijital medyada eşzamansızlık da mümkündür.
+00:03:36.105 --> 00:03:39.825
+Bu araçlarla büyüyen dijital yerli, sonradan uyum sağlayan
 
-00:05:16.346 --> 00:05:20.418
-Örneğin canlı yayına o anda yorum yazabilir, aynı kaydı sonra
+00:03:39.825 --> 00:03:42.605
+dijital göçmen. Bu ayrım beceriyi ölçmez.
 
-00:05:20.418 --> 00:05:22.512
-izleyebilirsin.
+00:03:43.065 --> 00:03:45.665
+Telefonda çok hızlı olabilirsin ve yine de sahte bir
 
-00:05:22.614 --> 00:05:27.214
-Bir bağlantıyla başka sayfaya veya bir içeriğin ilgili bölümüne ilerlemek
+00:03:45.665 --> 00:03:48.865
+habere inanabilirsin. Şimdi telefonunu masaya bıraktığını
 
-00:05:27.214 --> 00:05:29.716
-hipermetinselliktir.
+00:03:48.865 --> 00:03:51.665
+düşün. Bir bildirim geldi, bakmayacağım diyorsun.
 
-00:05:29.716 --> 00:05:33.698
-Bir içeriği istediğin saatte açabilmek zamandan bağımsız erişime
+00:03:51.945 --> 00:03:54.345
+Bir tane daha, bu kez isim tanıdık.
 
-00:05:33.698 --> 00:05:35.502
-örnektir.
+00:03:54.405 --> 00:03:57.965
+Peki sistem tam da o ismi sana göstermeyi niye seçti?
 
-00:05:35.502 --> 00:05:40.064
-Kolay kopyalama ve paylaşma ise yayılımı hızlandırır, bağlam kaybına ve
+00:03:58.500 --> 00:04:01.860
+Sosyal ikilem belgeselinde, Ben’in telefonuna ilgilendiği
 
-00:05:40.064 --> 00:05:43.200
-mahremiyet sorunlarına yol açabilir.
+00:04:01.860 --> 00:04:03.500
+Rebecca ile ilgili bir bildirim gelir.
 
-00:05:43.302 --> 00:05:47.863
-Öneri sistemleri izleme süresi, tıklama ve benzeri sinyalleri kullanarak
+00:04:03.900 --> 00:04:07.520
+Düşünsene, uygulamayı kapatmışsın, platformun o anda
 
-00:05:47.863 --> 00:05:51.525
-hangi içeriği önce göstereceğini seçebilir.
+00:04:07.520 --> 00:04:08.740
+senden istediği şey ne?
 
-00:05:51.525 --> 00:05:56.705
-İki kişinin aynı platformda farklı akışlar görmesi kitlesizleştirme, yani
+00:04:08.880 --> 00:04:12.560
+Geri dönmen. Bir sonraki hedefi, içeride kalman.
 
-00:05:56.705 --> 00:06:02.092
-ortak kitleye tek bir akış sunmaktan kişiye göre seçime geçme örneğidir.
+00:04:12.760 --> 00:04:15.900
+Reklam destekli bir hizmette, dikkatin ekonomik değer
 
-00:06:02.092 --> 00:06:07.392
-Hoca Netflix ve Disney profillerini bu kavramla ilişkilendirdi.
+00:04:15.900 --> 00:04:18.760
+taşır. Reklam veren, belli bir kitleye ulaşmak için
 
-00:06:07.494 --> 00:06:11.798
-Bir içerik yayımlandıktan sonra başka kopyalarda veya arşivlerde
+00:04:18.760 --> 00:04:21.560
+para öder. O yüzden şu üç hedefi ayır.
 
-00:06:11.798 --> 00:06:13.578
-kalabilir.
+00:04:21.860 --> 00:04:24.220
+Etkileşim, içeride ne kadar aktifsin?
 
-00:06:13.578 --> 00:06:16.052
-Bu dayanıklılıktır.
+00:04:24.560 --> 00:04:27.700
+Büyüme, geri geliyor musun, yeni kullanıcılar katılıyor
 
-00:06:16.052 --> 00:06:20.201
-Aramayla bulunabilmesi aranabilirlik, çoğaltılıp tekrar dolaşıma
+00:04:27.700 --> 00:04:31.120
+mu? Reklam, kaç gösterim ve ne kadar gelir oluşuyor.
 
-00:06:20.201 --> 00:06:23.436
-sokulabilmesi tekrarlanabilirliktir.
+00:04:31.540 --> 00:04:34.440
+Belgeselde teknoloji çalışanlarının röportajlarıyla
 
-00:06:23.436 --> 00:06:27.985
-Bir gönderiyi kendi hesabından silmek, başkalarının sakladığı kopyaları
+00:04:34.440 --> 00:04:36.300
+bir ailenin hikayesi iç içe.
 
-00:06:27.985 --> 00:06:30.192
-otomatik silmez.
+00:04:36.460 --> 00:04:39.140
+O kontrol odasındaki görevliler bir benzetme.
 
-00:06:30.294 --> 00:06:35.139
-Dijital yerli kavramı dijital teknolojilerle büyüyenleri, dijital göçmen
+00:04:39.340 --> 00:04:42.240
+Gerçekte sistem geçmiş davranışlarından hangi bildirime
 
-00:06:35.139 --> 00:06:38.631
-ise bu teknolojilere yaşamının daha sonraki dönemlerinde uyum
+00:04:42.240 --> 00:04:43.800
+tepki verebileceğini tahmin ediyor.
 
-00:06:38.631 --> 00:06:41.068
-sağlayanları anlatır.
+00:04:44.040 --> 00:04:47.940
+Şimdi parmağını bir kez kaydır, sıkıcı, bir daha, yine
 
-00:06:41.068 --> 00:06:45.205
-Bunlar tanışma deneyimiyle ilgili kavramlardır.
+00:04:47.940 --> 00:04:50.660
+sıkıcı, bir daha, işte tam aradığın video.
 
-00:06:45.205 --> 00:06:49.776
-Beceriyi kişiye göre ayrıca değerlendirmek gerekir.
+00:04:50.800 --> 00:04:53.740
+Ödül her seferinde gelmediği için bir sonraki deneme
 
-00:06:49.878 --> 00:06:53.731
-Uzakta yaşanan bir olayı başka bir kıtadan neredeyse anında
+00:04:53.740 --> 00:04:57.040
+cazip gelebilir. Skinner’ın pekiştirme kavramıyla bağlantı
 
-00:06:53.731 --> 00:06:56.116
-izleyebildiğini düşün.
+00:04:57.040 --> 00:05:00.180
+burada. Sonsuz akış duracağın yeri ortadan kaldırıyor.
 
-00:06:56.116 --> 00:07:00.356
-McLuhan’ın küresel köy düşüncesi, elektronik iletişim araçlarının mesafe
+00:05:00.300 --> 00:05:02.640
+Beğeniler de birer sosyal onay işareti.
 
-00:07:00.356 --> 00:07:05.008
-ve zaman algısını değiştirip dünyayı daha birbirine bağlı hissettirmesini
+00:05:02.880 --> 00:05:06.020
+Yemekte telefonlar kutuya kilitlendiğinde Isla’nın tepkisini
 
-00:07:05.008 --> 00:07:06.799
-açıklar.
+00:05:06.020 --> 00:05:09.320
+hatırla. Tasarımın etkisi yemek masasına kadar uzanıyor.
 
-00:07:06.799 --> 00:07:10.987
-Hoca vize tekrarında bilginin sınırlar arasında hızla hareket etmesini
+00:05:09.792 --> 00:05:13.152
+Bir sabah akışında sadece seninle aynı fikirde olanları
 
-00:07:10.987 --> 00:07:12.960
-örnek verdi.
+00:05:13.152 --> 00:05:16.792
+görüyorsun. Neden? Algoritma ilgini tahmin edip farklı
 
-00:07:13.062 --> 00:07:17.301
-Mini durak · Haberdeki videoya yorum yazmak ve başka belgeye tıklamak
+00:05:16.792 --> 00:05:19.392
+görüşleri önüne çıkarmıyorsa, filtre balonu.
 
-00:07:17.301 --> 00:07:19.442
-aynı özellik mi?
+00:05:19.512 --> 00:05:22.872
+Arkadaş grubun aynı görüşleri sürekli tekrarlayıp birbirini
 
-00:07:19.442 --> 00:07:22.316
-Yorum etkileşim örneğidir.
+00:05:22.872 --> 00:05:24.632
+onaylıyorsa, yankı odası.
 
-00:07:22.316 --> 00:07:27.336
-Başka belgeye bağlantıyla geçmek hipermetinsellik örneğidir.
+00:05:24.932 --> 00:05:28.012
+İlkinde seçimi, ikincisinde tekrarı yakala.
 
-00:07:27.438 --> 00:07:32.077
-Belgesel teknoloji çalışanlarıyla görüşmeleri, Ben ve ailesi üzerinden
+00:05:28.552 --> 00:05:32.332
+Öfke uyandıran içerik, daha çok tepki topladığında etkileşimi
 
-00:07:32.077 --> 00:07:35.532
-kurulan dramatik sahnelerle birleştirir.
+00:05:32.332 --> 00:05:35.412
+öne alan sistem ona daha fazla görünürlük verebilir.
 
-00:07:35.532 --> 00:07:39.759
-Bu sahneler, platformların dikkati nasıl ölçtüğünü ve kullanıcının
+00:05:35.692 --> 00:05:39.172
+Gruplar birbirinden uzaklaşırsa kutuplaşma artabilir.
 
-00:07:39.759 --> 00:07:44.952
-ekranda kalmasını sağlayacak kararları nasıl verebildiğini görünür kılar.
+00:05:39.172 --> 00:05:41.192
+Bu kaçınılmaz bir sonuç değil.
 
-00:07:45.054 --> 00:07:49.654
-Birçok reklam destekli platformun gelir kaynağı, reklamverene belli bir
+00:05:41.512 --> 00:05:44.192
+Şimdi sınavda bildirim örneği geldi diyelim.
 
-00:07:49.654 --> 00:07:53.534
-kitleye ulaşma ve etki etme imkânı sunmaktır.
+00:05:44.452 --> 00:05:45.712
+Cevabını şöyle kur.
 
-00:07:53.534 --> 00:07:58.199
-Belgeseldeki mantık üç hedefle okunabilir: etkileşim için kullanıcıyı
+00:05:45.912 --> 00:05:49.952
+Kişisel bildirim, geri dönüş, daha uzun etkileşim, daha
 
-00:07:58.199 --> 00:08:02.684
-oyalamak, büyüme için geri dönüşü ve yeni kullanıcıları artırmak, reklam
+00:05:49.952 --> 00:05:51.192
+çok reklam fırsatı.
 
-00:08:02.684 --> 00:08:05.944
-için gösterimleri ve geliri artırmak.
+00:05:51.332 --> 00:05:54.912
+Olaydan tasarıma, tasarımdan amaca ve sonuca geç.
 
-00:08:05.944 --> 00:08:10.152
-Dikkat, platform için ekonomik değer taşır.
+00:05:55.272 --> 00:05:57.412
+Peki biz bu düzeni nasıl sorgulayacağız?
 
-00:08:10.254 --> 00:08:14.339
-Ben’in ilgilendiği Rebecca ile bağlantılı bildirim örneğinde sistem,
+00:05:57.652 --> 00:05:59.472
+Hocanın buzdağı örneğini düşün.
 
-00:08:14.339 --> 00:08:17.844
-Ben’in tepki verme olasılığını kullanarak onu uygulamaya döndürmeye
+00:05:59.612 --> 00:06:02.852
+Belge açmak, yazı yazmak, çevrim içi toplantıya katılmak
 
-00:08:17.844 --> 00:08:19.572
-çalışır.
+00:06:02.852 --> 00:06:05.872
+suyun üstünde. Altında çok daha zor bir soru var.
 
-00:08:19.572 --> 00:08:24.972
-Ekrandaki yönetim odası bu kararların dramatize edilmiş bir temsili.
+00:06:05.872 --> 00:06:10.072
+Bu mesajı kim, kimin için, hangi çıkarla kurdu?
 
-00:08:24.972 --> 00:08:29.044
-Gerçekte öneri ve bildirim sistemleri veriler üzerinden sıralama ve
+00:06:10.772 --> 00:06:12.512
+Altının fiyatı yükseldi.
 
-00:08:29.044 --> 00:08:31.104
-tahmin yapar.
+00:06:12.572 --> 00:06:15.952
+Bir gazete yatırımcının yüzü güldü diyor, diğeri düğün
 
-00:08:31.206 --> 00:08:36.207
-Hoca kaydırmayı Skinner’ın pekiştirme kavramıyla ilişkilendirdi.
+00:06:15.952 --> 00:06:17.632
+hazırlığı yapanlar zor durumda diyor.
 
-00:08:36.207 --> 00:08:40.485
-Kaydırmanın ardından zaman zaman ilgi çekici bir sonuç gelmesi,
+00:06:17.832 --> 00:06:21.552
+Fiyat aynı, kelimeler ve öne çıkarılan insanlar değişti.
 
-00:08:40.485 --> 00:08:44.416
-kullanıcının yeniden kaydırmasını pekiştirebilir.
+00:06:21.672 --> 00:06:23.412
+Buna çerçeveleme diyoruz.
 
-00:08:44.416 --> 00:08:47.869
-Sonsuz akış doğal bir durak koymaz.
+00:06:23.792 --> 00:06:27.152
+Eleştirel okuma ortak olguyu bulup hangi bakış açısının
 
-00:08:47.869 --> 00:08:52.702
-Beğeni ve paylaşım tepkileri sosyal onay sinyali olabilir.
+00:06:27.152 --> 00:06:28.892
+seçildiğini fark etmekle başlıyor.
 
-00:08:52.702 --> 00:08:57.161
-Filmde telefonların yemekte bir kutuya kilitlenmesi ve Isla’nın tepkisi,
+00:06:29.333 --> 00:06:31.113
+Sınav iptal mesajına geri dönelim.
 
-00:08:57.161 --> 00:09:01.872
-tasarımın günlük alışkanlıklarla ilişkisini tartışmaya açar.
+00:06:31.173 --> 00:06:33.293
+Bu kez yanında bir ekran görüntüsü de var.
 
-00:09:01.974 --> 00:09:06.651
-Öneri sistemi etkileşime öncelik verdiğinde şaşırtıcı veya öfkelendirici
+00:06:33.493 --> 00:06:34.453
+İkna oldun mu?
 
-00:09:06.651 --> 00:09:10.158
-içerik daha fazla görünürlük kazanabilir.
+00:06:34.673 --> 00:06:35.793
+İlk duyuruya git.
 
-00:09:10.158 --> 00:09:15.158
-Kişiselleştirme insanları benzer içeriklere maruz bırakabilir.
+00:06:36.033 --> 00:06:38.533
+Tarihi ve hangi derse ait olduğunu kontrol et.
 
-00:09:15.158 --> 00:09:19.308
-Filtre balonu, otomatik seçimin farklı görüşleri görünmez kılabilmesini
+00:06:38.913 --> 00:06:42.113
+Bağımsız bir kaynakla ya da doğrudan yetkiliyle karşılaştır.
 
-00:09:19.308 --> 00:09:21.047
-anlatır.
+00:06:42.333 --> 00:06:45.313
+Eski bir görsel bugün yeniden dolaşıma girmiş olabilir.
 
-00:09:21.047 --> 00:09:26.537
-Yankı odasında benzer görüşler grup içinde tekrar edilerek pekişir.
+00:06:45.433 --> 00:06:49.093
+Doğrulamadan paylaşma. Burada dijital medya okuryazarlığının
 
-00:09:26.537 --> 00:09:32.208
-Bu mekanizmalar kutuplaşmayı artırabilir, fakat tek etken değildir.
+00:06:49.093 --> 00:06:53.293
+adımlarını kullandın. Erişim, kaynağı bulmak, çözümleme,
 
-00:09:32.310 --> 00:09:35.391
-Önce filmdeki olayı tarif et.
+00:06:53.573 --> 00:06:57.053
+dili görseli ve hedef kitleyi incelemek, değerlendirme,
 
-00:09:35.391 --> 00:09:38.471
-Sonra platformun hedefini ve kullanılan tasarımı yaz.
+00:06:57.213 --> 00:07:01.413
+kanıtı tartmak, Üretim ve katılım, kendi mesajını sorumlulukla
 
-00:09:38.471 --> 00:09:42.595
-En son kullanıcıya ve topluma olası sonucu bağla.
+00:07:01.413 --> 00:07:04.393
+paylaşmak. Mutlu Binark bize radyonun da bir zamanlar
 
-00:09:42.595 --> 00:09:48.252
-Örneğin: kişisel bildirim → geri dönme → daha çok etkileşim ve reklam
+00:07:04.393 --> 00:07:06.173
+gazeteye göre yeni olduğunu hatırlatıyor.
 
-00:09:48.252 --> 00:09:50.016
-fırsatı.
+00:07:06.293 --> 00:07:10.933
+O halde asıl soru şu, kim üretiyor, kim sahip, kim katılabiliyor?
 
-00:09:50.118 --> 00:09:55.635
-Mini durak · Rebecca bildirimi hangi tasarım ve hangi hedefle
+00:07:11.053 --> 00:07:14.213
+Bir etiketle farklı şehirlerden insanlar aynı tartışmaya
 
-00:09:55.635 --> 00:09:56.910
-açıklanır?
+00:07:14.213 --> 00:07:17.433
+katılabilir. Diziyi telefonda izlemek de eski içeriğin
 
-00:09:56.910 --> 00:10:00.068
-Kişiselleştirilmiş bildirim davranış tahminine dayanır.
+00:07:17.433 --> 00:07:18.893
+yeni bir deneyime dönüşmesidir.
 
-00:10:00.068 --> 00:10:04.333
-Öncelikli amaç Ben’i geri getirmek, devamındaki amaç etkileşimi
+00:07:19.073 --> 00:07:22.053
+Ama içeriği sen üretsen bile kimin göreceğini platform
 
-00:10:04.333 --> 00:10:06.360
-uzatmaktır.
+00:07:22.053 --> 00:07:24.973
+etkiler. Herkesin internete erişimi eşit mi?
 
-00:10:06.462 --> 00:10:10.754
-Bir platformu rahat kullanabilmek başlangıçtır.
+00:07:25.353 --> 00:07:27.993
+Peki erişen herkes aynı beceriye sahip mi?
 
-00:10:10.754 --> 00:10:15.741
-Dijital medya okuryazarı, karşılaştığı içeriği sorgular, platformun o
+00:07:28.073 --> 00:07:30.733
+Bu iki eşik dijital eşitsizliği açıklar.
 
-00:10:15.741 --> 00:10:19.788
-içeriği niçin öne çıkardığını düşünür, kendi verisini gözetir ve ürettiği
+00:07:30.753 --> 00:07:32.553
+Bir de arkanda bıraktıkların var.
 
-00:10:19.788 --> 00:10:24.384
-içeriğin başkalarını nasıl etkileyebileceğini hesaba katar.
+00:07:32.673 --> 00:07:36.513
+Yorumların, aramaların, izleme süren dijital ayak izin.
 
-00:10:24.486 --> 00:10:27.979
-İlk adım aradığın kaynağa ulaşmaktır.
+00:07:36.653 --> 00:07:40.293
+Bunlardan ilgi alanlarının tahmin edilmesi profil çıkarma.
 
-00:10:27.979 --> 00:10:31.987
-Çözümlemede mesajın kimin için, hangi dil ve görüntülerle kurulduğuna
+00:07:40.473 --> 00:07:43.593
+Ücretsiz hizmette bile verin ve dikkatin değer taşıyor.
 
-00:10:31.987 --> 00:10:33.817
-bakarsın.
+00:07:43.873 --> 00:07:46.893
+Öyleyse öneri sistemini tasarlayanların sorumluluğunu
 
-00:10:33.817 --> 00:10:39.848
-Değerlendirmede kanıt, doğruluk, bağlam ve çıkar ilişkisini incelersin.
+00:07:46.893 --> 00:07:47.573
+da sorgula.
 
-00:10:39.848 --> 00:10:44.758
-Üretim ve katılımda kendi mesajını kurar, doğruluk, telif, mahremiyet ve
+00:07:48.042 --> 00:07:51.242
+Sana özelden gelen bir metni izinsiz paylaştın, üstüne
 
-00:10:44.758 --> 00:10:47.280
-sorumluluğu gözetirsin.
+00:07:51.242 --> 00:07:52.502
+bir de kendi adını yazdın.
 
-00:10:47.382 --> 00:10:50.552
-Hocanın benzetmesinde Word, PDF ve toplantı uygulamalarını kullanabilmek
+00:07:52.562 --> 00:07:54.262
+Tek paylaşımda kaç sorun var?
 
-00:10:50.552 --> 00:10:52.523
-buzdağının görünen kısmıdır.
+00:07:54.322 --> 00:07:55.302
+En az iki.
 
-00:10:52.523 --> 00:10:58.478
-Derindeki beceri, mesajı kimin nasıl ve kimin yararına ürettiğini
+00:07:55.562 --> 00:07:58.322
+İzin almadan ifşa etmek, mahremiyet ihlali.
 
-00:10:58.478 --> 00:10:58.968
-sorgulamaktır.
+00:07:58.482 --> 00:08:01.782
+Başkasının metnini kendi eserin gibi göstermek, intihal.
 
-00:10:58.968 --> 00:11:04.935
-Aynı altın fiyatı artışı bir manşette ekonominin sorunu, başka
+00:08:02.162 --> 00:08:03.922
+Herkes yapıyor demek yetmez.
 
-00:11:04.935 --> 00:11:09.703
-manşette yatırımcı için iyi haber diye çerçevelenebilir.
+00:08:04.162 --> 00:08:06.502
+Ahlak, toplumda benimsenmiş kurallar.
 
-00:11:09.703 --> 00:11:15.480
-Ortak olguyu kelime seçimi ve bakış açısından ayırmak eleştirel okumadır.
+00:08:06.782 --> 00:08:10.102
+Etik ise, bir kararın hangi değerlerle savunulabileceğini
 
-00:11:15.582 --> 00:11:21.227
-Binark, radyonun da bir zamanlar gazeteye göre yeni olduğunu hatırlatır.
+00:08:10.102 --> 00:08:12.602
+sorgular. Meslek etiği bunu işe taşır.
 
-00:11:21.227 --> 00:11:25.493
-Asıl sorusu teknolojinin adından çok üretim, sahiplik ve katılım
+00:08:12.822 --> 00:08:16.922
+Bir gazeteci için doğruluk, bağımsızlık, adalet, mahremiyet
 
-00:11:25.493 --> 00:11:28.547
-ilişkilerinin ne yönde değiştiğidir.
+00:08:16.922 --> 00:08:18.042
+ve hesap verebilirlik.
 
-00:11:28.547 --> 00:11:31.975
-Sıradan kullanıcılar içerik üretebilir.
+00:08:18.042 --> 00:08:21.242
+İlk yayınlayan olmak uğruna doğrulamayı atlamak, yanlış
 
-00:11:31.975 --> 00:11:36.330
-Hashtag ortak bir tema etrafında farklı yerlerdeki insanları bir araya
+00:08:21.242 --> 00:08:24.422
+bilgiyi büyütür. Reklamı haber gibi sunup sponsorluğu
 
-00:11:36.330 --> 00:11:38.212
-getirebilir.
+00:08:24.422 --> 00:08:25.982
+saklamak, okuru yanıltır.
 
-00:11:38.212 --> 00:11:42.593
-Sürekli akış ve mobil bağlantı, içerikle temasın zamanını ve biçimini
+00:08:26.322 --> 00:08:29.562
+Dijital ortamda davranışların sürekli izlenmesi gözetim,
 
-00:11:42.593 --> 00:11:44.400
-değiştirir.
+00:08:29.682 --> 00:08:33.342
+veri yığınından anlamlı örüntüler çıkarılması veri madenciliğidir.
 
-00:11:44.502 --> 00:11:49.038
-Kullanıcı içerik ürettiği hâlde platformun sahibi, görünürlük ve verinin
+00:08:33.542 --> 00:08:35.462
+Amaç ne? Rıza var mı?
 
-00:11:49.038 --> 00:11:52.635
-işlenmesi üzerinde güçlü kararlar alabilir.
+00:08:35.502 --> 00:08:37.462
+Bu kadar veri gerçekten gerekli mi?
 
-00:11:52.635 --> 00:11:56.977
-Para ödemeden kullandığımız bir hizmette dikkatimiz ve verimiz ekonomik
+00:08:37.722 --> 00:08:39.242
+Yorumlarda da ayrım önemli.
 
-00:11:56.977 --> 00:11:59.116
-değer taşıyabilir.
+00:08:39.482 --> 00:08:42.042
+Sırf öfkelendirip tartışmaya çekmek trollük.
 
-00:11:59.116 --> 00:12:03.227
-Bir dizinin televizyondan telefona geçmesi de geleneksel içeriğin bir
+00:08:42.202 --> 00:08:44.962
+İnsanları kimlikleri üzerinden aşağılayıp düşmanlığı
 
-00:12:03.227 --> 00:12:08.448
-anda ortadan kalkmasından çok izleme deneyiminin dönüşmesine örnektir.
+00:08:44.962 --> 00:08:46.442
+körüklemek nefret söylemi.
 
-00:12:08.550 --> 00:12:12.881
-Bir cihaza veya internete erişmek ilk eşiktir.
+00:08:46.912 --> 00:08:48.622
+İkisi aynı olayda birleşebilir.
 
-00:12:12.881 --> 00:12:17.585
-Erişimi olan herkesin dijital hizmetleri aynı beceriyle ve aynı amaçlar
+00:08:48.922 --> 00:08:51.782
+Peki, kamu yararı olan bir haberde özel bilgiler varsa
 
-00:12:17.585 --> 00:12:20.832
-için kullanabilmesi garanti değildir.
+00:08:51.782 --> 00:08:54.322
+ne yaparsın? Önce kanıtı kontrol et.
 
-00:12:20.832 --> 00:12:25.613
-Binark platform sahiplerinin gücünü, benzer görüşlerin yankı odalarında
+00:08:54.522 --> 00:08:56.042
+Kim zarar görebilir, düşün.
 
-00:12:25.613 --> 00:12:29.659
-pekişmesini ve öneri sistemlerinin tasarımından kimin sorumlu olduğu
+00:08:56.362 --> 00:08:58.282
+Gereksiz kimlik bilgilerini kapat.
 
-00:12:29.659 --> 00:12:32.424
-sorusunu birlikte ele alır.
+00:08:58.562 --> 00:09:02.102
+Başkasının fotoğrafı için izin al, emeğin sahibini belirt.
 
-00:12:32.526 --> 00:12:35.066
-Kimin paylaştığına bak.
+00:09:02.322 --> 00:09:05.482
+Bir haberi duyurmakla birini gereksiz yere teşhir etmek
 
-00:12:35.066 --> 00:12:39.344
-İlk kaynağa git, tarihi ve bağlamı kontrol et.
+00:09:05.482 --> 00:09:06.922
+arasında seçim yapabilirsin.
 
-00:12:39.344 --> 00:12:43.532
-Aynı iddiayı bağımsız kaynaklarla karşılaştır.
+00:09:07.417 --> 00:09:09.297
+Şimdi sana tek kelime söyleyeceğim.
 
-00:12:43.532 --> 00:12:47.901
-Bir görsel şüpheliyse daha önce başka bir olay için kullanılmış mı diye
+00:09:09.497 --> 00:09:12.617
+Ağaç. Aklına dalları olan bir şey geldi mi?
 
-00:12:47.901 --> 00:12:49.640
-araştır.
+00:09:12.957 --> 00:09:16.517
+Duyduğun ses ya da yazıdaki harfler gösteren, zihninde
 
-00:12:49.640 --> 00:12:53.328
-İddia kanıtlanana kadar paylaşımı beklet.
+00:09:16.517 --> 00:09:18.057
+canlanan kavram gösterilen.
 
-00:12:53.430 --> 00:12:57.916
-Gönderi ve yorumların bıraktığı izler açıkça görülebilir.
+00:09:18.317 --> 00:09:20.057
+İkisi birlikte gösterge.
 
-00:12:57.916 --> 00:13:02.117
-İzleme süresi, arama geçmişi ve tıklama gibi davranışlar da veri
+00:09:20.557 --> 00:09:24.297
+Başka bir dilde aynı kavram farklı seslerle anlatılabilir.
 
-00:13:02.117 --> 00:13:03.972
-üretebilir.
+00:09:24.537 --> 00:09:27.457
+Sözcükle kavram arasında doğal bir zorunluluk yok.
 
-00:13:03.972 --> 00:13:08.367
-Algoritma bu sinyallerle içerikleri sıralayabilir.
+00:09:27.717 --> 00:09:29.857
+Anlamı ortak kullanımla öğreniyoruz.
 
-00:13:08.367 --> 00:13:12.928
-Ayak izi ortaya çıkan kayıtlar, profil çıkarma bu kayıtlarla kullanıcının
+00:09:30.437 --> 00:09:34.377
+Kültür de öğrendiğimiz ve paylaştığımız değerleri, kuralları
 
-00:13:12.928 --> 00:13:17.160
-özellikleri ve eğilimleri hakkında tahmin yürütmektir.
+00:09:34.377 --> 00:09:35.757
+ve davranışları kapsar.
 
-00:13:17.262 --> 00:13:21.321
-Hangi verinin toplandığını bilmek, paylaşım ayarlarını yönetmek,
+00:09:36.437 --> 00:09:39.997
+Ağız, lehçe, meslek jargonu ve hitap biçimleri topluluklara
 
-00:13:21.321 --> 00:13:25.625
-başkasının görüntüsünü paylaşmadan önce izin almak ve kullanılan içeriğin
+00:09:39.997 --> 00:09:43.557
+göre değişebilir. Birine soru sordun, sessiz kaldı.
 
-00:13:25.625 --> 00:13:30.356
-kaynağını doğru belirtmek sorumlu dijital katılım örnekleridir.
+00:09:43.737 --> 00:09:45.417
+Saygı mı, tereddüt mü?
 
-00:13:30.356 --> 00:13:34.712
-Eleştirel kullanıcı, “Kim yararlanıyor, kim görünmüyor, hangi veri
+00:09:45.777 --> 00:09:47.317
+Bağlamı bilmeden karar verme.
 
-00:13:34.712 --> 00:13:37.536
-kullanılıyor?” diye de sorar.
+00:09:47.617 --> 00:09:50.477
+Kişisel mesafe, bakış ve selamlaşma da böyle.
 
-00:13:37.638 --> 00:13:42.652
-Mini durak · Çok paylaşılan bir ekran görüntüsü doğru mu?
+00:09:50.837 --> 00:09:53.357
+Onların hepsi soğuk demek kalıp yargı.
 
-00:13:42.652 --> 00:13:45.178
-İlk üç kontrolün ne olur?
+00:09:53.657 --> 00:09:56.537
+Bizim gibi selamlaşmıyorlar, o yüzden kabalar demek
 
-00:13:45.178 --> 00:13:49.972
-İlk kaynağı bul, tarihi ve bağlamı kontrol et, iddiayı bağımsız veya
+00:09:56.537 --> 00:10:00.137
+etnik merkezcilik. Çünkü kendi kültürünü ölçü alıyorsun.
 
-00:13:49.972 --> 00:13:53.568
-doğrudan yetkili bir kaynakla karşılaştır.
+00:10:00.397 --> 00:10:02.577
+Peki iyi iletişim nasıl kurulur?
 
-00:13:53.670 --> 00:13:58.283
-Bir paylaşım yapılabiliyor ve hızla yayılabiliyor diye o paylaşımın haklı
+00:10:02.797 --> 00:10:04.637
+Önce anlamaya istekli ol.
 
-00:13:58.283 --> 00:14:01.828
-olup olmadığı kendiliğinden cevaplanmaz.
+00:10:04.637 --> 00:10:08.197
+Bu açıklık. Sessizliğin başka anlamlar olabileceğini
 
-00:14:01.828 --> 00:14:07.627
-Etik, davranışın hangi değer ve gerekçelerle savunulabileceğini sorgular.
+00:10:08.197 --> 00:10:09.577
+bil. Bu farkındalık.
 
-00:14:07.627 --> 00:14:12.120
-Meslek etiği bu sorguyu bir mesleğin ilkelerine bağlar.
+00:10:09.737 --> 00:10:12.617
+Sonra nazikçe sor ve davranışını uyarla.
 
-00:14:12.222 --> 00:14:17.520
-Ahlak, bir toplumda benimsenen davranış kuralları ve normlardır.
+00:10:12.697 --> 00:10:13.877
+İşte bu beceri.
 
-00:14:17.520 --> 00:14:22.648
-Etik, bu kuralların ve kararların arkasındaki değerleri tartışır.
+00:10:14.137 --> 00:10:17.817
+Son soru. Arkadaşına hangi sınav diye yazdın, ne yaptın?
 
-00:14:22.648 --> 00:14:27.313
-Meslek etiği doğruluk, bağımsızlık, adalet, mahremiyet ve hesap
+00:10:18.057 --> 00:10:20.097
+Mesajı yorumlayarak kod açtın.
 
-00:14:27.313 --> 00:14:31.347
-verebilirlik gibi ilkelerle uygulamada yol gösterir.
+00:10:20.257 --> 00:10:24.057
+Soru sorarak geri bildirim verdin ve o ekran görüntüsünün
 
-00:14:31.347 --> 00:14:36.216
-“Herkes yapıyor” bir davranışın etik gerekçesini vermez.
+00:10:24.057 --> 00:10:25.897
+geçen yıla ait olduğunu fark ettin.
 
-00:14:36.318 --> 00:14:41.139
-Özel mesajı izinsiz yayımlamak mahremiyet sorunu yaratır.
-
-00:14:41.139 --> 00:14:45.250
-Kullanıcı davranışlarını sürekli kaydedip profillemek dijital gözetim
-
-00:14:45.250 --> 00:14:47.311
-örneği olabilir.
-
-00:14:47.311 --> 00:14:50.881
-Verinin değer üretmek için çıkarılması ve kullanılması veri
-
-00:14:50.881 --> 00:14:53.432
-madenciliğiyle ilgilidir.
-
-00:14:53.432 --> 00:14:57.840
-Veri analizi kullanım amacına, bilgilendirmeye, rızaya ve toplanan
-
-00:14:57.840 --> 00:15:01.080
-verinin ölçüsüne göre değerlendirilir.
-
-00:15:01.182 --> 00:15:05.718
-Nefret söylemi, bir kişiyi ya da grubu kimliği üzerinden hedef alır,
-
-00:15:05.718 --> 00:15:09.469
-aşağılayabilir veya düşmanlığı körükleyebilir.
-
-00:15:09.469 --> 00:15:13.348
-Trollük kişiyi öfkelendirip tartışmaya çekmeye yönelik kışkırtıcı
-
-00:15:13.348 --> 00:15:15.307
-davranıştır.
-
-00:15:15.307 --> 00:15:20.423
-Kutuplaşma gruplar arasındaki mesafenin ve karşıtlığın artmasıdır.
-
-00:15:20.423 --> 00:15:24.792
-Bir vaka bu sorunların birkaçını birden içerebilir.
-
-00:15:24.894 --> 00:15:29.908
-Başkasının içeriğini kendi üretimin gibi göstermek intihaldir.
-
-00:15:29.908 --> 00:15:33.516
-Kopyalamanın kolaylığı bu riski artırır.
-
-00:15:33.516 --> 00:15:37.305
-Haber görünümündeki sponsorlu içerikte ticari amaç açıkça
-
-00:15:37.305 --> 00:15:39.405
-belirtilmelidir.
-
-00:15:39.405 --> 00:15:43.722
-İlk yayımlayan olma baskısı doğruluğu ve bağlamı ikinci plana iterse
-
-00:15:43.722 --> 00:15:46.560
-yanlış bilgi hızla yayılabilir.
-
-00:15:46.662 --> 00:15:51.805
-Önce kimlerin etkilendiğini ve hangi hakkın söz konusu olduğunu bul.
-
-00:15:51.805 --> 00:15:55.478
-Kanıtı, rızayı ve kamu yararını tart.
-
-00:15:55.478 --> 00:15:58.996
-Zararı azaltan bir seçenek düşün.
-
-00:15:58.996 --> 00:16:03.261
-Örneğin bir tehlikeyi haber verirken özel bilgileri maskeleyebilir ve
-
-00:16:03.261 --> 00:16:07.176
-iddia doğrulanmadan kimlik yayımlamayabilirsin.
-
-00:16:07.278 --> 00:16:11.930
-Mini durak · Birisi özel konuşmayı izin almadan yayımladı ve kendi metni
-
-00:16:11.930 --> 00:16:14.045
-gibi sundu.
-
-00:16:14.045 --> 00:16:16.055
-Hangi iki sorun var?
-
-00:16:16.055 --> 00:16:20.720
-Özel konuşmanın yayımlanması mahremiyet ihlali, başkasının metnini kendi
-
-00:16:20.720 --> 00:16:23.568
-eseri gibi sunmak intihaldir.
-
-00:16:23.670 --> 00:16:28.645
-Aynı söz veya jest iki farklı ortamda farklı yorumlanabilir.
-
-00:16:28.645 --> 00:16:33.156
-Bunun nedeni işaretlerin anlamı öğrenilmiş ortak kullanımlardan, ilişki
-
-00:16:33.156 --> 00:16:36.699
-biçimlerinden ve bağlamdan kazanmasıdır.
-
-00:16:36.699 --> 00:16:40.553
-Kültürlerarası iletişimde ilk adım kendi yorumunun tek olasılık
-
-00:16:40.553 --> 00:16:43.248
-olmadığını fark etmektir.
-
-00:16:43.350 --> 00:16:47.344
-Sözcüğün ses ya da yazı olarak gördüğümüz yüzü gösteren, zihinde
-
-00:16:47.344 --> 00:16:50.336
-çağırdığı kavram gösterilendir.
-
-00:16:50.336 --> 00:16:53.441
-İkisi bir göstergeyi oluşturur.
-
-00:16:53.441 --> 00:16:58.416
-Aynı kavramın dillerde farklı sözcüklerle anlatılması, dilsel göstergenin
-
-00:16:58.416 --> 00:17:03.377
-biçimiyle anlamı arasında doğal bir zorunluluk olmadığını örnekler.
-
-00:17:03.377 --> 00:17:07.224
-Anlaşmayı ortak kullanım mümkün kılar.
-
-00:17:07.326 --> 00:17:11.694
-Kültür, öğrenilen ve paylaşılan anlamları, değerleri, normları ve
-
-00:17:11.694 --> 00:17:14.556
-davranış örüntülerini içerir.
-
-00:17:14.556 --> 00:17:19.608
-Ağız, lehçe, jargon, hitap biçimi veya benzer işaretlerin topluluklara
-
-00:17:19.608 --> 00:17:22.546
-göre farklılaşması mümkündür.
-
-00:17:22.546 --> 00:17:26.657
-Tek bir kişinin davranışından tüm bir topluluğa ilişkin kesin sonuç
-
-00:17:26.657 --> 00:17:28.416
-çıkarma.
-
-00:17:28.518 --> 00:17:34.020
-Selamlaşma, kişisel mesafe, bakış süresi, sessizlik ve jestler ilişkiye
-
-00:17:34.020 --> 00:17:36.908
-ve bağlama göre anlam kazanır.
-
-00:17:36.908 --> 00:17:41.702
-Bir yerde saygı göstergesi olarak kullanılan sessizlik, başka bir yerde
-
-00:17:41.702 --> 00:17:44.383
-tereddüt gibi algılanabilir.
-
-00:17:44.383 --> 00:17:49.272
-Karşıdaki kişinin tepkisini izle ve gerektiğinde anlamı sor.
-
-00:17:49.374 --> 00:17:54.270
-Üç düzey düşün: İsteklilik ve açıklık, karşıdakini anlamaya hazır olmakla
-
-00:17:54.270 --> 00:17:56.063
-ilgilidir.
-
-00:17:56.063 --> 00:18:00.690
-Bilgi ve farkındalık, başkasının işaretleri nasıl yorumlayabileceğini ve
-
-00:18:00.690 --> 00:18:04.878
-kendi davranışının nasıl algılandığını fark etmektir.
-
-00:18:04.878 --> 00:18:09.607
-Beceriklilik, bu farkındalığı davranışa çevirmektir.
-
-00:18:09.607 --> 00:18:15.408
-Örneğin belirsizlikte nazikçe sormak ve selamlaşma biçimini uyarlamak.
-
-00:18:15.510 --> 00:18:19.698
-Kalıpyargı, bir gruptaki kişilerin tamamına aynı niteliği yükleyen
-
-00:18:19.698 --> 00:18:21.697
-genellemedir.
-
-00:18:21.697 --> 00:18:26.220
-Etnik merkezcilik, başkalarının kültürel davranışlarını kendi kültürünü
-
-00:18:26.220 --> 00:18:29.738
-merkez ve ölçüt alarak yargılamaktır.
-
-00:18:29.738 --> 00:18:33.771
-Kendi yorumunu bir olasılık saymak ve alternatifleri sormak yanlış
-
-00:18:33.771 --> 00:18:36.024
-anlamayı azaltır.
-
-00:18:36.126 --> 00:18:40.842
-Mini durak · Bir jestin başka anlam taşıyabildiğini bilmekle davranışını
-
-00:18:40.842 --> 00:18:43.859
-uyarlamak arasındaki fark ne?
-
-00:18:43.859 --> 00:18:46.501
-İlkinde bilgi ve farkındalık var.
-
-00:18:46.501 --> 00:18:50.689
-İkincisinde bu farkındalığı uygun davranış ve geri bildirimle uygulama
-
-00:18:50.689 --> 00:18:52.656
-becerisi var.
+00:10:26.057 --> 00:10:27.637
+İyi ki alarmı kapatmadın.

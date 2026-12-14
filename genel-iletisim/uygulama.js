@@ -69,7 +69,7 @@ function rota() {
     <section class="card exam-banner hero">
       <h2>Genel İletişim finaline hazırlan</h2>
       <p>${escape(study.scope)}</p>
-      <div class="tools"><a class="btn btn-primary" href="#video">Videoyu izle · 18:53</a>
+      <div class="tools"><a class="btn btn-primary" href="#video">Videoyu izle · 10:28</a>
         <a class="btn" href="#anlatim/${escape(state.lesson)}">Konu anlatımına geç</a>
         <a class="btn" href="#sinav">Denemeyi aç</a></div>
       <div class="grid-4">
@@ -114,19 +114,12 @@ function anlatim(id) {
 }
 
 function video() {
-  const chapters = [
-    [0, 'İletişim süreci'],
-    [252, 'Yeni medya'],
-    [447, 'Sosyal İkilem'],
-    [606, 'Dijital okuryazarlık'],
-    [833, 'Medya etiği'],
-    [983, 'Dil ve kültür']
-  ];
+  const chapters = [[0, "İletişim süreci"], [85.0, "Kanallar ve yeni medya"], [166.625, "Kişiselleştirme"], [238.5, "Sosyal İkilem"], [309.792, "Algoritmalar ve eleştirel okuma"], [389.333, "Dijital okuryazarlık"], [468.042, "Medya etiği"], [547.417, "Dil ve kültür"]];
   main.innerHTML = `<section class="card">
     <h2>Genel İletişim · Final anlatımı</h2>
-    <video controls playsinline preload="metadata" src="ders.mp4" aria-label="Genel İletişim konu anlatımı"
+    <video controls playsinline preload="metadata" src="ders.mp4?v=elio1" aria-label="Genel İletişim konu anlatımı"
       style="display:block;width:100%;max-width:1080px;aspect-ratio:16/9;background:#121927">
-      <track kind="captions" src="ders.vtt" srclang="tr" label="Türkçe" default>
+      <track kind="captions" src="ders.vtt?v=elio1" srclang="tr" label="Türkçe" default>
     </video>
     <div class="tools" aria-label="Video bölümleri">
       ${chapters.map(([start, title]) => {
@@ -134,7 +127,7 @@ function video() {
         return `<button type="button" class="btn btn-sm" data-start="${start}">${time} · ${escape(title)}</button>`;
       }).join('')}
     </div>
-    <a class="btn" href="ders.mp4" download="Genel İletişim - Final.mp4">Videoyu indir</a>
+    <a class="btn" href="ders.mp4?v=elio1" download="Genel İletişim - Final.mp4">Videoyu indir</a>
     <a class="btn" href="#sinav">Denemeye geç</a>
   </section>`;
   const player = main.querySelector('video');
