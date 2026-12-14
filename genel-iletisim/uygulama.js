@@ -69,7 +69,8 @@ function rota() {
     <section class="card exam-banner hero">
       <h2>Genel İletişim finaline hazırlan</h2>
       <p>${escape(study.scope)}</p>
-      <div class="tools"><a class="btn btn-primary" href="#anlatim/${escape(state.lesson)}">Konu anlatımına geç</a>
+      <div class="tools"><a class="btn btn-primary" href="#video">Videoyu izle · 18:53</a>
+        <a class="btn" href="#anlatim/${escape(state.lesson)}">Konu anlatımına geç</a>
         <a class="btn" href="#sinav">Denemeyi aç</a></div>
       <div class="grid-4">
         <div class="stat-box"><div class="stat-val">${lessons.filter(lesson => state.done[lesson.id]).length}/${lessons.length}</div><div class="stat-lbl">Tamamlanan konu</div></div>
@@ -110,6 +111,39 @@ function anlatim(id) {
         </div>
       </article>
     </div>`;
+}
+
+function video() {
+  const chapters = [
+    [0, 'İletişim süreci'],
+    [252, 'Yeni medya'],
+    [447, 'Sosyal İkilem'],
+    [606, 'Dijital okuryazarlık'],
+    [833, 'Medya etiği'],
+    [983, 'Dil ve kültür']
+  ];
+  main.innerHTML = `<section class="card">
+    <h2>Genel İletişim · Final anlatımı</h2>
+    <video controls playsinline preload="metadata" src="ders.mp4" aria-label="Genel İletişim konu anlatımı"
+      style="display:block;width:100%;max-width:1080px;aspect-ratio:16/9;background:#121927">
+      <track kind="captions" src="ders.vtt" srclang="tr" label="Türkçe" default>
+    </video>
+    <div class="tools" aria-label="Video bölümleri">
+      ${chapters.map(([start, title]) => {
+        const time = Math.floor(start / 60) + ':' + String(start % 60).padStart(2, '0');
+        return `<button type="button" class="btn btn-sm" data-start="${start}">${time} · ${escape(title)}</button>`;
+      }).join('')}
+    </div>
+    <a class="btn" href="ders.mp4" download="Genel İletişim - Final.mp4">Videoyu indir</a>
+    <a class="btn" href="#sinav">Denemeye geç</a>
+  </section>`;
+  const player = main.querySelector('video');
+  main.querySelectorAll('[data-start]').forEach(button => {
+    button.addEventListener('click', () => {
+      player.currentTime = Number(button.dataset.start);
+      player.focus();
+    });
+  });
 }
 
 function podcast() {
@@ -201,7 +235,7 @@ function ozet() {
     <div class="study-example"><strong>Son kontrol</strong><p>Her başlık için bir tanım, bir örnek ve karıştırılan bir kavramı kendi cümlenle söyle.</p></div></section>`;
 }
 
-const views = { rota, anlatim, podcast, harita, kartlar, sinav, ozet };
+const views = { rota, anlatim, video, podcast, harita, kartlar, sinav, ozet };
 
 main.addEventListener('change', event => {
   const input = event.target;
