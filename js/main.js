@@ -317,6 +317,11 @@ async function handleRoute() {
     showCoursePeriods(course);
     return;
   }
+  if (period.page) {
+    stopActiveMedia();
+    window.location.replace(period.page);
+    return;
+  }
   const route = window.location.hash;
   try {
     await showPeriodStudio(course, period);

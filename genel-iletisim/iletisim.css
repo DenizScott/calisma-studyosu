@@ -1,0 +1,42 @@
+.period-bar a { text-decoration: none; }
+.study-tabs { display: flex; flex-wrap: wrap; border-top: 1px solid var(--border-strong); }
+.study-tabs a, a.btn { text-decoration: none; }
+.study-tabs a { display: grid; place-items: center; color: var(--text); }
+.study-tabs a.active, .study-tabs a.active:hover { color: var(--bg); background: var(--text); }
+.study-tabs a:hover { color: var(--text); background: var(--surface-2); }
+.study-tabs a:focus-visible { z-index: 1; }
+.lesson a:not(.btn), .section-grid a:not(.btn), .mod-box a { color: var(--primary); }
+.hero { padding: clamp(1rem, 4vw, 2.5rem); }
+.hero h2 { font-size: clamp(1.6rem, 4vw, 2.8rem); max-width: 24ch; margin: .5rem 0; }
+.hero p { max-width: 70ch; }
+.tools { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; }
+.section-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 1rem; align-items: start; }
+.topic-list { display: grid; gap: .45rem; }
+.topic-list .btn { text-align: left; justify-content: flex-start; }
+.topic-list [aria-current="true"] { background: var(--primary); color: var(--on-primary); }
+.lesson { max-width: 82ch; }
+.lesson h3 { margin-top: 1.4rem; }
+.lesson p, .lesson li { max-width: 72ch; }
+.study-example { margin: 1.1rem 0; padding: .8rem 1rem; background: var(--surface-2); border-left: 3px solid var(--primary); }
+.study-example p { margin: .4rem 0; }
+details { margin: .65rem 0; padding: .65rem .85rem; border: 1px solid var(--border); }
+summary { cursor: pointer; font-weight: 650; }
+.answer-card { min-height: 13rem; display: grid; align-content: center; }
+.answer-card p { font-size: 1.15rem; }
+.quiz-choice { display: flex; gap: .65rem; align-items: baseline; margin: .55rem 0; padding: .55rem .7rem; border: 1px solid var(--border); cursor: pointer; }
+.quiz-choice:has(input:checked) { background: var(--primary-soft); border-color: var(--primary); }
+.quiz-choice input { accent-color: var(--primary); }
+.correct { border-left: 4px solid var(--success); }
+.incorrect { border-left: 4px solid var(--danger); }
+.score { font-size: 1.45rem; font-weight: 750; }
+audio { width: min(100%, 530px); }
+select { max-width: 100%; }
+@media (max-width: 760px) {
+  .section-grid { grid-template-columns: 1fr; gap: 0; }
+  .study-tabs .tab-btn { flex: 1 0 auto; font-size: .83rem; }
+}
+@media print {
+  .topbar, .tools, button { display: none !important; }
+  body, .card { background: white; color: black; }
+  .card { border: 0; padding: 0; }
+}

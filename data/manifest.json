@@ -1,7 +1,7 @@
 {
   "appName": "Çalışma Stüdyosu",
   "appSubtitle": "Sınav hazırlığı ve uygulamalı eğitimler",
-  "version": "2.6.0",
+  "version": "2.7.0",
   "courses": [
     {
       "id": "tar2002",
@@ -49,6 +49,22 @@
           "badge": "11 konu · Adım adım",
           "description": "Katmanlarla çalış, kar ve yağmur oluştur, yeşil perdeyi temizle, karakteri ve yıldızları hareketlendir.",
           "courseFile": "data/after-effects/uygulama.json"
+        }
+      ]
+    },
+    {
+      "id": "genel-iletisim",
+      "code": "İLB 105",
+      "name": "Genel İletişim",
+      "fullTitle": "İLB 105 Genel İletişim",
+      "description": "Vize tekrarından finale: Sosyal İkilem, dijital medya okuryazarlığı, etik ve kültürlerarası iletişim.",
+      "periods": [
+        {
+          "id": "final",
+          "label": "Final Dönemi",
+          "badge": "Vize sonrası ağırlıklı",
+          "description": "Altı konu anlatımı, sesli tekrar, bilgi kartları, yirmi soruluk deneme ve hızlı özet.",
+          "page": "genel-iletisim/"
         }
       ]
     }
