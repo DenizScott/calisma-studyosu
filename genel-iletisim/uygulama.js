@@ -69,7 +69,7 @@ function rota() {
     <section class="card exam-banner hero">
       <h2>Genel İletişim finaline hazırlan</h2>
       <p>${escape(study.scope)}</p>
-      <div class="tools"><a class="btn btn-primary" href="#video">Videoyu izle · 10:28</a>
+      <div class="tools"><a class="btn btn-primary" href="#video">Videoyu izle · 15:27</a>
         <a class="btn" href="#anlatim/${escape(state.lesson)}">Konu anlatımına geç</a>
         <a class="btn" href="#sinav">Denemeyi aç</a></div>
       <div class="grid-4">
@@ -113,13 +113,13 @@ function anlatim(id) {
     </div>`;
 }
 
-function video() {
-  const chapters = [[0, "İletişim süreci"], [85.0, "Kanallar ve yeni medya"], [166.625, "Kişiselleştirme"], [238.5, "Sosyal İkilem"], [309.792, "Algoritmalar ve eleştirel okuma"], [389.333, "Dijital okuryazarlık"], [468.042, "Medya etiği"], [547.417, "Dil ve kültür"]];
+function video(section) {
+  const chapters = [[0, "İletişim süreci"], [85.0, "Vize • A ve B kitapçıkları"], [155.958, "Kanallar ve yeni medya"], [237.583, "Kişiselleştirme"], [309.458, "Vize • Soru kökünü ayır"], [385.167, "Sosyal İkilem"], [456.458, "Sosyal İkilem ve Mutlu Binark"], [531.417, "Algoritmalar ve eleştirel okuma"], [610.958, "Dijital okuryazarlık"], [689.667, "Final • Üç konuyu bağla"], [767.042, "Medya etiği"], [846.417, "Dil ve kültür"]];
   main.innerHTML = `<section class="card">
     <h2>Genel İletişim · Final anlatımı</h2>
-    <video controls playsinline preload="metadata" src="ders.mp4?v=elio1" aria-label="Genel İletişim konu anlatımı"
+    <video controls playsinline preload="metadata" src="ders.mp4?v=elio3" aria-label="Genel İletişim konu anlatımı"
       style="display:block;width:100%;max-width:1080px;aspect-ratio:16/9;background:#121927">
-      <track kind="captions" src="ders.vtt?v=elio1" srclang="tr" label="Türkçe" default>
+      <track kind="captions" src="ders.vtt?v=elio3" srclang="tr" label="Türkçe" default>
     </video>
     <div class="tools" aria-label="Video bölümleri">
       ${chapters.map(([start, title]) => {
@@ -127,10 +127,17 @@ function video() {
         return `<button type="button" class="btn btn-sm" data-start="${start}">${time} · ${escape(title)}</button>`;
       }).join('')}
     </div>
-    <a class="btn" href="ders.mp4?v=elio1" download="Genel İletişim - Final.mp4">Videoyu indir</a>
+    <details class="study-example"><summary>Finalde hangi başlıklar var?</summary>
+      <p>Vize öncesinde başlayan yeni medya da kapsamda. A ve B vize çözümlerinden her gruba 5 soru gelecek. Sosyal İkilem, dijital medya okuryazarlığı ve Mutlu Binark, etik ve dil–kültür–iletişim gruplarının her biri için yaklaşık 5 soru bekleniyor. Sayılar bir iki soru değişebilir.</p>
+      <p><strong>Kanal mı, gürültü mü?</strong> A kitapçığında matematiksel modelin odağı sorulduğunda yanıt kanaldı. B kitapçığında kanal seçeneklerde yoktu ve hoca gürültüyü seçti. Kanal iletinin geçtiği yol, gürültü iletimi bozan etkidir. Soruyu seçeneklerle birlikte oku.</p>
+      <p><strong>Örnek olay</strong> Bir fotoğrafa gelen beğeniler seni tekrar uygulamaya çekiyorsa pekiştirmeyi, aynı etiketi kullananların ortak sesini düşünüyorsan katılımı, gönderilerin sırasını sorguluyorsan platformun gücünü anlat.</p>
+    </details>
+    <a class="btn" href="ders.mp4?v=elio3" download="Genel İletişim - Final.mp4">Videoyu indir</a>
     <a class="btn" href="#sinav">Denemeye geç</a>
   </section>`;
   const player = main.querySelector('video');
+  const point = chapters[Number(section) - 1]?.[0];
+  if (point) player.currentTime = point;
   main.querySelectorAll('[data-start]').forEach(button => {
     button.addEventListener('click', () => {
       player.currentTime = Number(button.dataset.start);
@@ -140,10 +147,10 @@ function video() {
 }
 
 function podcast() {
-  main.innerHTML = `<section class="card lesson"><h2>Yolda final tekrarı · 12:11</h2>
+  main.innerHTML = `<section class="card lesson"><h2>Yolda final tekrarı · 17:10</h2>
     <p>Elio ile konu anlatımı ve beş soru. Her sorunun ardından cevabı düşünmek için üç saniyen var.</p>
-    <audio id="yol" aria-label="Yolda final tekrarı" controls preload="metadata" style="width:100%" src="yol.mp3"></audio>
-    <p><a class="btn btn-primary" href="yol.mp3" download="Genel İletişim - Yolda Final Tekrarı.mp3">Çevrimdışı dinlemek için MP3 indir</a></p>
+    <audio id="yol" aria-label="Yolda final tekrarı" controls preload="metadata" style="width:100%" src="yol.mp3?v=elio3"></audio>
+    <p><a class="btn btn-primary" href="yol.mp3?v=elio3" download="Genel İletişim - Yolda Final Tekrarı.mp3">Çevrimdışı dinlemek için MP3 indir</a></p>
     <h3>Kısa sesli tekrar</h3><p>Örneklerle kısa tekrar. Oynatmayı sen başlatırsın.</p>
     <audio controls preload="none" src="final-tekrar.mp3"></audio>
     <details><summary>Kısa tekrarın metni</summary>${study.audio.map(text => `<p>${escape(text)}</p>`).join('')}</details></section>`;
