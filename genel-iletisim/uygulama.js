@@ -123,7 +123,7 @@ function video() {
     </video>
     <div class="tools" aria-label="Video bölümleri">
       ${chapters.map(([start, title]) => {
-        const time = Math.floor(start / 60) + ':' + String(start % 60).padStart(2, '0');
+        const time = Math.floor(start / 60) + ':' + String(Math.floor(start % 60)).padStart(2, '0');
         return `<button type="button" class="btn btn-sm" data-start="${start}">${time} · ${escape(title)}</button>`;
       }).join('')}
     </div>
